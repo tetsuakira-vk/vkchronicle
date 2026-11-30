@@ -1,33 +1,5 @@
 [
   {
-    "artist": "SUPERKNOVA",
-    "title": "Gedou Chikushou Shuudan Komaku Hakai Ongenshuu",
-    "date": "24 Nov",
-    "image": null,
-    "url": "https://vk.gy/releases/superknova/72932/gedou-chikushou-shuudan-komaku-hakai-ongenshuu/"
-  },
-  {
-    "artist": "BUCK∞TICK",
-    "title": "Sonzai riyuu Kai",
-    "date": "25 Nov",
-    "image": "https://vk.gy/images/181991-sonzai-riyuu-kai-picture.thumbnail.jpg",
-    "url": "https://vk.gy/releases/buck-tick/72748/sonzai-riyuu-kai-kanzen-seisan-genteiban-a/"
-  },
-  {
-    "artist": "Sharaku Kobayashi",
-    "title": "GOOD・SONGS",
-    "date": "25 Nov",
-    "image": "https://vk.gy/images/181999-good-songs-picture.thumbnail.jpg",
-    "url": "https://vk.gy/releases/sharaku-kobayashi/72752/good-songs/"
-  },
-  {
-    "artist": "DAMILA",
-    "title": "TOTAL ECLIPSE",
-    "date": "25 Nov",
-    "image": null,
-    "url": "https://vk.gy/releases/damila/72926/total-eclipse/"
-  },
-  {
     "artist": "DAMNED",
     "title": "Kokoro atari",
     "date": "30 Nov",
@@ -84,17 +56,24 @@
     "url": "https://vk.gy/releases/ta-rot/72839/celtic-file-ii/"
   },
   {
+    "artist": "UNDEMISE",
+    "title": "DAWN OF DYSTOPIA",
+    "date": "5 Dec",
+    "image": null,
+    "url": "https://vk.gy/releases/undemise/72953/dawn-of-dystopia/"
+  },
+  {
     "artist": "ASAGI",
     "title": "Madara ~Sono Ni~",
     "date": "9 Dec",
-    "image": null,
+    "image": "https://vk.gy/images/183011-madara-sono-ni-picture.thumbnail.jpg",
     "url": "https://vk.gy/releases/asagi/72734/madara-sono-ni-genteiban/"
   },
   {
     "artist": "ASAGI",
     "title": "TESTAMENT",
     "date": "9 Dec",
-    "image": null,
+    "image": "https://vk.gy/images/183012-testament-picture.thumbnail.jpg",
     "url": "https://vk.gy/releases/asagi/72800/testament-genteiban/"
   },
   {
@@ -117,5 +96,40 @@
     "date": "12 Dec",
     "image": "https://vk.gy/images/181841-shinu-made-damashite-ageru-picture.thumbnail.jpg",
     "url": "https://vk.gy/releases/amai-bouryoku/72699/shinu-made-damashite-ageru/"
+  },
+  {
+    "artist": "Deshabillz",
+    "title": "20261012",
+    "date": "12 Dec",
+    "image": "https://vk.gy/images/183050.thumbnail.jpg",
+    "url": "https://vk.gy/releases/deshabillz/72963/20261012/"
+  },
+  {
+    "artist": "Sakura Zensen",
+    "title": "Shimaomoi / AI no Ma SCENE",
+    "date": "15 Dec",
+    "image": null,
+    "url": "https://vk.gy/releases/sakura-zensen/72440/shimaomoi-ai-no-ma-scene-sakuraban/"
+  },
+  {
+    "artist": "(omnibus)",
+    "title": "NO VISUAL, NO LIFE~KYOUAI~",
+    "date": "19 Dec",
+    "image": null,
+    "url": "https://vk.gy/releases/omnibus/72894/no-visual-no-life-kyouai/"
+  },
+  {
+    "artist": "TECHNO DOKUTERO",
+    "title": "Hibaihin! TECHNO DOKUTERO-ban Dokusatsu TERRORIST Kaeuta SONG & RARE Kyokushuu",
+    "date": "19 Dec",
+    "image": null,
+    "url": "https://vk.gy/releases/techno-dokutero/72895/hibaihin-techno-dokutero-ban-dokusatsu-terrorist-kaeuta-song-rare-kyokushuu/"
+  },
+  {
+    "artist": "(omnibus)",
+    "title": "SAKURA~Kogetsu Oboroyo~ c/w Nanairo no Shikabane",
+    "date": "19 Dec",
+    "image": null,
+    "url": "https://vk.gy/releases/omnibus/72921/sakura-kogetsu-oboroyo-c-w-nanairo-no-shikabane/"
   }
 ]
