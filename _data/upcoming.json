@@ -1,68 +1,5 @@
 [
   {
-    "artist": "DAMNED",
-    "title": "Kokoro atari",
-    "date": "30 Nov",
-    "image": "https://vk.gy/images/182592-picture.thumbnail.jpg",
-    "url": "https://vk.gy/releases/damned/72892/kokoro-atari/"
-  },
-  {
-    "artist": "SHAZNA",
-    "title": "(TBA 6)",
-    "date": "Invalid Date",
-    "image": null,
-    "url": "https://vk.gy/releases/shazna/71426/tba-6/"
-  },
-  {
-    "artist": "DAT",
-    "title": "Yumeutsutsu、Itsuka no Shi",
-    "date": "Invalid Date",
-    "image": null,
-    "url": "https://vk.gy/releases/dat/72357/yumeutsutsu-itsuka-no-shi/"
-  },
-  {
-    "artist": "VARYL",
-    "title": "Gou-KARMA-",
-    "date": "Invalid Date",
-    "image": null,
-    "url": "https://vk.gy/releases/varyl/72431/gou-karma/"
-  },
-  {
-    "artist": "D†Cry",
-    "title": "Second†Cry",
-    "date": "Invalid Date",
-    "image": null,
-    "url": "https://vk.gy/releases/d-cry/72692/second-cry-tsuujouban/"
-  },
-  {
-    "artist": "NANA",
-    "title": "Emotional spear",
-    "date": "1 Dec",
-    "image": "https://vk.gy/images/182857-emotional-spear-picture.thumbnail.jpg",
-    "url": "https://vk.gy/releases/nana/72931/emotional-spear/"
-  },
-  {
-    "artist": "GOLDEN BOMBER",
-    "title": "Byoumei wo Tsukete Kure/Zandaka ZERO",
-    "date": "2 Dec",
-    "image": "https://vk.gy/images/182871-byoumei-wo-tsukete-kure-zandaka-zero-picture.thumbnail.jpg",
-    "url": "https://vk.gy/releases/golden-bomber/72934/byoumei-wo-tsukete-kure-zandaka-zero/"
-  },
-  {
-    "artist": "Tʌ́-rot",
-    "title": "CELTIC FILE Ⅱ",
-    "date": "5 Dec",
-    "image": "https://vk.gy/images/182759-celtic-file-ii-picture.thumbnail.png",
-    "url": "https://vk.gy/releases/ta-rot/72839/celtic-file-ii/"
-  },
-  {
-    "artist": "UNDEMISE",
-    "title": "DAWN OF DYSTOPIA",
-    "date": "5 Dec",
-    "image": null,
-    "url": "https://vk.gy/releases/undemise/72953/dawn-of-dystopia/"
-  },
-  {
     "artist": "ASAGI",
     "title": "Madara ~Sono Ni~",
     "date": "9 Dec",
@@ -84,6 +21,13 @@
     "url": "https://vk.gy/releases/asagi/72804/opera-omnia-goukaban/"
   },
   {
+    "artist": "SHAZNA",
+    "title": "White Cake",
+    "date": "12 Dec",
+    "image": "https://vk.gy/images/183217-white-cake-picture.thumbnail.jpg",
+    "url": "https://vk.gy/releases/shazna/71426/white-cake/"
+  },
+  {
     "artist": "NEiN",
     "title": "SAVAGE",
     "date": "12 Dec",
@@ -103,6 +47,13 @@
     "date": "12 Dec",
     "image": "https://vk.gy/images/183050.thumbnail.jpg",
     "url": "https://vk.gy/releases/deshabillz/72963/20261012/"
+  },
+  {
+    "artist": "ValhallA",
+    "title": "BLAZE",
+    "date": "12 Dec",
+    "image": null,
+    "url": "https://vk.gy/releases/valhalla-2024/73006/blaze/"
   },
   {
     "artist": "Sakura Zensen",
@@ -131,5 +82,19 @@
     "date": "19 Dec",
     "image": null,
     "url": "https://vk.gy/releases/omnibus/72921/sakura-kogetsu-oboroyo-c-w-nanairo-no-shikabane/"
+  },
+  {
+    "artist": "Sadie",
+    "title": "PANDRA",
+    "date": "23 Dec",
+    "image": "https://vk.gy/images/182497-pandra-picture.thumbnail.jpg",
+    "url": "https://vk.gy/releases/sadie/72863/pandra-genteiban/"
+  },
+  {
+    "artist": "Generich.",
+    "title": "MELINOE",
+    "date": "24 Dec",
+    "image": "https://vk.gy/images/183146-melinoe-picture.thumbnail.jpg",
+    "url": "https://vk.gy/releases/generich/72988/melinoe/"
   }
 ]
