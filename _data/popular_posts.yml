@@ -1,4 +1,4 @@
-updated: "2026-12-06T22:07:51.604Z"
+updated: "2026-12-07T03:51:55.059Z"
 posts:
   - url: "/2026/07/x-japan-jealousy-1991-classic-album-review/"
     title: "X Japan – Jealousy (1991): Classic Album Review"
@@ -15,6 +15,15 @@ posts:
     date_formatted: "Oct 8, 2026"
     date_iso: "2026-10-08"
     excerpt: "ずっと真夜中でいいのに。 has just pulled off a rare feat: completely selling out a massive outdoor festival before it even happens.…"
+    labels:
+      - "Visual Kei"
+      - "News"
+  - url: "/2026/12/kisaki-reflects-on-50-years-i-ll-be-a-musician-until-i-die/"
+    title: "KISAKI Reflects on 50 Years: \"I'll Be a Musician Until I Die\""
+    image: "https://images.weserv.nl/?url=https%3A%2F%2Fnew-img.barks.jp%2Fwp-content%2Fuploads%2F2026%2F12%2F02171230%2Fm-5.jpg&w=800&output=jpg"
+    date_formatted: "Dec 5, 2026"
+    date_iso: "2026-12-05"
+    excerpt: "After more than three decades anchoring the Visual Kei scene, KISAKI marked his 50th birthday in 2026 with a year-long…"
     labels:
       - "Visual Kei"
       - "News"
@@ -108,24 +117,6 @@ posts:
     labels:
       - "Interviews"
       - "Translated Interview"
-  - url: "/2026/08/sumika-release-umm-single-announce-fl-gel-letter-tour/"
-    title: "sumika Release \"Umm\" Single & Announce 'Flügel Letter' Tour"
-    image: "https://images.weserv.nl/?url=https%3A%2F%2Fnew-img.barks.jp%2Fwp-content%2Fuploads%2F2026%2F08%2F18110542%2Ftop-34.jpg&w=800&output=jpg"
-    date_formatted: "Aug 18, 2026"
-    date_iso: "2026-08-18"
-    excerpt: "sumika is gearing up for a major push into late 2026 with the digital release of their NHK-featured single \"Umm\" and an…"
-    labels:
-      - "Visual Kei"
-      - "News"
-  - url: "/2026/12/kisaki-reflects-on-50-years-i-ll-be-a-musician-until-i-die/"
-    title: "KISAKI Reflects on 50 Years: \"I'll Be a Musician Until I Die\""
-    image: "https://images.weserv.nl/?url=https%3A%2F%2Fnew-img.barks.jp%2Fwp-content%2Fuploads%2F2026%2F12%2F02171230%2Fm-5.jpg&w=800&output=jpg"
-    date_formatted: "Dec 5, 2026"
-    date_iso: "2026-12-05"
-    excerpt: "After more than three decades anchoring the Visual Kei scene, KISAKI marked his 50th birthday in 2026 with a year-long…"
-    labels:
-      - "Visual Kei"
-      - "News"
   - url: "/2022/03/sids-new-album-and-reiwa-enka-exploring-the-relationship-bet/"
     title: "Sid's New Album and \"Reiwa Enka\": Exploring the Relationship Between Sid and Enka Music"
     image: "https://www.thefirsttimes.jp/admin/wp-content/uploads/5000/03/20220322-ss-075501-1200x630.jpg"
@@ -135,6 +126,15 @@ posts:
     labels:
       - "Interviews"
       - "Translated Interview"
+  - url: "/2026/08/sumika-release-umm-single-announce-fl-gel-letter-tour/"
+    title: "sumika Release \"Umm\" Single & Announce 'Flügel Letter' Tour"
+    image: "https://images.weserv.nl/?url=https%3A%2F%2Fnew-img.barks.jp%2Fwp-content%2Fuploads%2F2026%2F08%2F18110542%2Ftop-34.jpg&w=800&output=jpg"
+    date_formatted: "Aug 18, 2026"
+    date_iso: "2026-08-18"
+    excerpt: "sumika is gearing up for a major push into late 2026 with the digital release of their NHK-featured single \"Umm\" and an…"
+    labels:
+      - "Visual Kei"
+      - "News"
   - url: "/2021/12/flows-first-code-geass-theme-song-in-15-years-dice-an-ambiti/"
     title: "FLOW's First Code Geass Theme Song in 15 Years: \"DICE,\" an Ambitious Work Connecting Past, Present, and Future as the Band Approaches Its 20th Anniversary"
     image: "https://www.thefirsttimes.jp/admin/wp-content/uploads/5000/12/20211214-ss-110504-1200x630.jpg"
