@@ -2,7 +2,7 @@
 layout: post
 title: "ZILLION Members' \"Other-Directed Introductions\": What Are the 9 Personalities of This Gen Z Representative Group Climbing to the Top?"
 date: 2022-04-15T12:00:45.000Z
-image: "https://www.thefirsttimes.jp/admin/wp-content/uploads/5000/04/20220414-ss-192511-1200x630.jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic126%2Fv4%2F12%2Faf%2Ff7%2F12aff7ae-0e02-f6ea-a347-663271259a42%2F4547366557527.jpg%2F600x600bb.jpg&w=800&output=jpg"
 labels: ["Interviews", "Translated Interview", "ZILLION"]
 source_url: "https://www.thefirsttimes.jp/interview/0000106698/"
 source_name: "thefirsttimes.jp"

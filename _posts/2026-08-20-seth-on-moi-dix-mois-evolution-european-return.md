@@ -4,7 +4,7 @@ title: "Seth on Moi dix Mois' Evolution & European Return"
 date: 2026-08-20T15:00:25.818Z
 labels: ["Visual Kei", "Interview", "Moi dix Mois", "Seth", "Live Report", "European Tour"]
 source: "https://www.jame-world.com/en/article/172136-interview-with-seth-about-moi-dix-mois.html"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvkchronicle.com%2Fassets%2Fimages%2Fplaceholder.jpg&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F1%2F14%2FMana_moi_dix_mois.jpg&w=800&output=jpg"
 related_posts:
   - title: "yutori Announce \"対 vol.2\" Two-Man Tour with Five Dynamic Guests"
     url: "https://vkchronicle.com/2026/08/yutori-announce-vol-2-two-man-tour-with-five-dynamic-guests/"

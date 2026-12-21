@@ -2,7 +2,7 @@
 layout: post
 title: "Koyugoe Yuuki's Connection to BOØWY Through His Father's Influence"
 date: 2022-03-26T13:00:13.000Z
-image: "https://www.thefirsttimes.jp/admin/wp-content/uploads/2022/03/20220326-ys-203101-1200x630.jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fvkchronicle.com%2Fassets%2Fimages%2Fplaceholder.jpg&w=800&output=jpg"
 labels: ["Interviews", "Translated Interview", "BOOWY"]
 source_url: "https://www.thefirsttimes.jp/interview/0000097010/"
 source_name: "thefirsttimes.jp"

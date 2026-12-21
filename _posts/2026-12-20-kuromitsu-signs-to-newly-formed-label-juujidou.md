@@ -4,7 +4,7 @@ title: "KUROMITSU Signs to Newly Formed Label Juujidou"
 date: 2026-12-20T21:11:59.267Z
 labels: ["Visual Kei", "News", "Label", "KUROMITSU", "Signings"]
 source: "https://vk.gy/blog/new-label-juujidou-has-formed-2/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvkchronicle.com%2Fassets%2Fimages%2Fplaceholder.jpg&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic221%2Fv4%2Fcb%2F7e%2Fce%2Fcb7ece28-a588-15d9-947b-c30c414349ca%2F4550756743363_cover.jpg%2F600x600bb.jpg&w=800&output=jpg"
 related_posts:
   - title: "ARGYROS Release \"Cistern\" Debut Coupling Single"
     url: "https://vkchronicle.com/2026/12/argyros-release-cistern-debut-coupling-single/"

@@ -2,7 +2,7 @@
 layout: post
 title: "ZILLION's Major Debut Track \"EMO\" Expresses Their Growth During the Pre-Debut Period. What Precious Thing Did the Members Gain?"
 date: 2023-05-15T09:00:45.000Z
-image: "https://www.thefirsttimes.jp/admin/wp-content/uploads/5000/05/20230515-ss-114501-1200x630.jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic126%2Fv4%2F61%2F0b%2F2a%2F610b2a1a-66ea-16fc-09a0-28cebc5d1c93%2F4547366617696.jpg%2F600x600bb.jpg&w=800&output=jpg"
 labels: ["Interviews", "Translated Interview", "ZILLION"]
 source_url: "https://www.thefirsttimes.jp/interview/0000278785/"
 source_name: "thefirsttimes.jp"

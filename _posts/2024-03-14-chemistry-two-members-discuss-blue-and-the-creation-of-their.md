@@ -2,7 +2,7 @@
 layout: post
 title: "CHEMISTRY: Two Members Discuss \"BLUE\" and the Creation of Their Latest Work as They Step Into Their 24th Year"
 date: 2024-03-14T09:00:50.000Z
-image: "https://www.thefirsttimes.jp/admin/wp-content/uploads/5000/03/20240314-ss-063501-1200x630.jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic122%2Fv4%2F34%2Fea%2F3e%2F34ea3e1c-f370-e228-1a05-c7b7e2298569%2F4547366591194.jpg%2F600x600bb.jpg&w=800&output=jpg"
 labels: ["Interviews", "Translated Interview", "CHEMISTRY"]
 source_url: "https://www.thefirsttimes.jp/interview/0000397140/"
 source_name: "thefirsttimes.jp"

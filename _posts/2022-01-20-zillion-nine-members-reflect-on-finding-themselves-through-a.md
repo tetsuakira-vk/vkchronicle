@@ -2,7 +2,7 @@
 layout: post
 title: "ZILLION: Nine Members Reflect on Finding Themselves Through a Year of Auditions and Their Future With Deeply Connected Bandmates"
 date: 2022-01-20T10:30:52.000Z
-image: "https://www.thefirsttimes.jp/admin/wp-content/uploads/5000/01/20220120-ss-060002-1200x630.jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic126%2Fv4%2Fb4%2F19%2Fe2%2Fb419e2bb-1ba4-5106-e7ad-d9bfe6380a54%2F4547366543001.jpg%2F600x600bb.jpg&w=800&output=jpg"
 labels: ["Interviews", "Translated Interview", "ZILLION"]
 source_url: "https://www.thefirsttimes.jp/interview/0000068679/"
 source_name: "thefirsttimes.jp"

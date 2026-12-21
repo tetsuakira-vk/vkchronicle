@@ -2,7 +2,7 @@
 layout: post
 title: "Sid's New Album and \"Reiwa Enka\": Exploring the Relationship Between Sid and Enka Music"
 date: 2022-03-22T10:00:22.000Z
-image: "https://www.thefirsttimes.jp/admin/wp-content/uploads/5000/03/20220322-ss-075501-1200x630.jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Flastfm.freetls.fastly.net%2Fi%2Fu%2Far0%2F2771402eee3ddbb0f0e886c85ef04479.jpg&w=800&output=jpg"
 labels: ["Interviews", "Translated Interview", "SID"]
 source_url: "https://www.thefirsttimes.jp/interview/0000093940/"
 source_name: "thefirsttimes.jp"

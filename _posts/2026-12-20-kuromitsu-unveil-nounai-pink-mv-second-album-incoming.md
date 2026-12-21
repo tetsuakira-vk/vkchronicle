@@ -4,7 +4,7 @@ title: "Kuromitsu Unveil \"Nounai PINK\" MV, Second Album Incoming"
 date: 2026-12-20T07:16:14.977Z
 labels: ["Visual Kei", "News", "Music Video", "Album Announcement", "Kuromitsu", "New Release"]
 source: "https://vk.gy/blog/kuromitsu-drops-nounai-pink-mv-2nd-album-announcement/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvkchronicle.com%2Fassets%2Fimages%2Fplaceholder.jpg&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic221%2Fv4%2F6c%2F08%2F96%2F6c089647-77fb-8087-3b7c-c113dd0b20a1%2F4550760704459_cover.jpg%2F600x600bb.jpg&w=800&output=jpg"
 related_posts:
   - title: "BUCK-TICK Unveil Futuristic \"Sonzai Riyu Kai\" Single"
     url: "https://vkchronicle.com/2026/12/buck-tick-unveil-futuristic-sonzai-riyu-kai-single/"

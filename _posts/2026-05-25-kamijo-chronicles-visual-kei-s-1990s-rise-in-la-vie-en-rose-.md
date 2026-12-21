@@ -4,7 +4,7 @@ title: "KAMIJO Chronicles Visual Kei's 1990s Rise in LA VIE EN ROSE Chapter 2"
 date: 2026-05-25T09:00:25.814Z
 labels: ["Visual Kei", "News", "KAMIJO", "LAREINE", "Visual Kei History", "1990s"]
 source: "https://www.jame-world.com/en/article/171373-la-vie-en-rose-by-kamijo-chapter-2.html"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvkchronicle.com%2Fassets%2Fimages%2Fplaceholder.jpg&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic211%2Fv4%2F0b%2Fd9%2F43%2F0bd9432e-016c-129d-1011-b506c4177b10%2F4529123353993.jpg%2F600x600bb.jpg&w=800&output=jpg"
 related_posts:
   - title: "Moi dix Mois, D=OUT, THE MICRO HEAD 4N'S Head to London"
     url: "https://vkchronicle.com/2026/05/moi-dix-mois-d-out-the-micro-head-4n-s-head-to-london/"

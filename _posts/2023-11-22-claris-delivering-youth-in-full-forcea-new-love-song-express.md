@@ -2,7 +2,7 @@
 layout: post
 title: "ClariS: Delivering Youth in Full Force—A New Love Song Expressing \"Love\" With Everything They've Got, As the Duo Opens Another New Door"
 date: 2023-11-22T10:00:34.000Z
-image: "https://www.thefirsttimes.jp/admin/wp-content/uploads/5000/11/20231121-ss-104501-1200x630.jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic116%2Fv4%2F1c%2Fc2%2F5b%2F1cc25b4e-a9a9-a233-b7a4-c184de5a96a7%2F4547366654561.jpg%2F600x600bb.jpg&w=800&output=jpg"
 labels: ["Interviews", "Translated Interview", "ClariS"]
 source_url: "https://www.thefirsttimes.jp/interview/0000352415/"
 source_name: "thefirsttimes.jp"

@@ -2,7 +2,7 @@
 layout: post
 title: "MACO on Her Musical Evolution: The Three-Year Album Journey and the Feelings Behind \"Yakusoku\""
 date: 2022-04-25T11:00:45.000Z
-image: "https://www.thefirsttimes.jp/admin/wp-content/uploads/5000/04/20220422-ss-094501-1200x630.jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic116%2Fv4%2F80%2Fe3%2F2a%2F80e32ab8-8168-f871-1290-9c1237658797%2F4547366555868.jpg%2F600x600bb.jpg&w=800&output=jpg"
 labels: ["Interviews", "Translated Interview", "MACO"]
 source_url: "https://www.thefirsttimes.jp/interview/0000102963/"
 source_name: "thefirsttimes.jp"

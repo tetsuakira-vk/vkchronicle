@@ -4,7 +4,7 @@ title: "DEXCORE Announce December Extra Shows Ahead of 10th Anniversary"
 date: 2026-09-17T13:51:23.678Z
 labels: ["Visual Kei", "News", "Live Dates", "DEXCORE", "Heavy Visual Kei"]
 source: "https://www.club-zy.com/contents/1111240"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvkchronicle.com%2Fassets%2Fimages%2Fplaceholder.jpg&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Flastfm.freetls.fastly.net%2Fi%2Fu%2Far0%2F58046d504d9e2cb12d0571977b5d1909.jpg&w=800&output=jpg"
 related_posts:
   - title: "Maki Announce 2027 Nationwide Tour + KUZIRA Festival Slot"
     url: "https://vkchronicle.com/2026/09/maki-announce-2027-nationwide-tour-kuzira-festival-slot/"

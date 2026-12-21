@@ -2,7 +2,7 @@
 layout: post
 title: "FLOW's First Code Geass Theme Song in 15 Years: \"DICE,\" an Ambitious Work Connecting Past, Present, and Future as the Band Approaches Its 20th Anniversary"
 date: 2021-12-15T10:00:34.000Z
-image: "https://www.thefirsttimes.jp/admin/wp-content/uploads/5000/12/20211214-ss-110504-1200x630.jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic125%2Fv4%2F92%2F37%2F31%2F923731df-3ae0-4987-883b-1de8bf6b076d%2F4547366530353.jpg%2F600x600bb.jpg&w=800&output=jpg"
 labels: ["Interviews", "Translated Interview", "FLOW"]
 source_url: "https://www.thefirsttimes.jp/interview/0000057332/"
 source_name: "thefirsttimes.jp"

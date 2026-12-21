@@ -4,7 +4,7 @@ title: "Ta-rot Revive Classic Tracks with 'PSYCHO' / 'Tsurushi-nin' Digital Rele
 date: 2026-09-04T06:43:20.566Z
 labels: ["Visual Kei", "News", "Digital Release", "Ta-rot", "Single Release", "Live Announcement"]
 source: "https://www.club-zy.com/contents/1107555"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvkchronicle.com%2Fassets%2Fimages%2Fplaceholder.jpg&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic221%2Fv4%2F41%2Fb0%2F9e%2F41b09e8e-3b8b-db13-7f3f-db9588103186%2F4500000034495.jpg%2F600x600bb.jpg&w=800&output=jpg"
 related_posts:
   - title: "Kousuke's Halloween Immersive Solo Show Lands Oct 23"
     url: "https://vkchronicle.com/2026/09/kousuke-s-halloween-immersive-solo-show-lands-oct-23/"

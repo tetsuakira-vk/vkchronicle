@@ -4,7 +4,7 @@ title: "HYDE Discusses JEKYLL Album in Vienna Interview"
 date: 2026-06-04T09:00:26.663Z
 labels: ["Visual Kei", "News", "Interview", "HYDE", "L'Arc~en~Ciel", "Solo Artist"]
 source: "https://www.jame-world.com/en/article/171420-interview-with-hyde-in-vienna.html"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvkchronicle.com%2Fassets%2Fimages%2Fplaceholder.jpg&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic221%2Fv4%2Fdf%2F94%2Fd0%2Fdf94d03f-7ff1-b29d-0037-9d93543377e4%2F26UMGIM19558.rgb.jpg%2F600x600bb.jpg&w=800&output=jpg"
 related_posts:
   - title: "Minus Jin-Say Orchestra Streams 109 Songs Across 5 Albums"
     url: "https://vkchronicle.com/2026/06/minus-jin-say-orchestra-streams-109-songs-across-5-albums/"

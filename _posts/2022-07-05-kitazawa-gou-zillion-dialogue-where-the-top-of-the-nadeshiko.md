@@ -2,7 +2,7 @@
 layout: post
 title: "Kitazawa Gou × ZILLION Dialogue: Where the Top of the Nadeshiko League and Nine Members of the Next Generation Group Resonate"
 date: 2022-07-05T09:30:18.000Z
-image: "https://www.thefirsttimes.jp/admin/wp-content/uploads/5000/06/20220703-ss-215005-1200x630.jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic122%2Fv4%2F6a%2F84%2Fde%2F6a84de5e-bdbe-949f-b23d-60083c8fe478%2F4547366567069.jpg%2F600x600bb.jpg&w=800&output=jpg"
 labels: ["Interviews", "Translated Interview", "ZILLION"]
 source_url: "https://www.thefirsttimes.jp/interview/0000141831/"
 source_name: "thefirsttimes.jp"

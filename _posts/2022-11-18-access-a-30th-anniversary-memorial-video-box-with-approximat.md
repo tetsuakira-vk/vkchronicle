@@ -2,7 +2,7 @@
 layout: post
 title: "access: A 30th Anniversary Memorial Video Box with Approximately 6 Hours of Footage — The Duo Reflects on Early Memories and What They See Anew in Their Work"
 date: 2022-11-18T08:00:20.000Z
-image: "https://www.thefirsttimes.jp/admin/wp-content/uploads/5000/11/20221116-ss-110001-1200x630.jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic114%2Fv4%2F7c%2F1b%2Fb0%2F7c1bb014-b372-fea4-3bbc-ba4845320305%2F859754734651_cover.jpg%2F600x600bb.jpg&w=800&output=jpg"
 labels: ["Interviews", "Translated Interview", "access"]
 source_url: "https://www.thefirsttimes.jp/interview/0000211494/"
 source_name: "thefirsttimes.jp"

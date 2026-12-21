@@ -4,7 +4,7 @@ title: "glamscure Heads to Latin America, Discusses New Album \"pilgrimage\""
 date: 2026-10-07T17:03:32.962Z
 labels: ["Visual Kei", "News", "Interview", "Live Tour", "glamscure", "Album Release"]
 source: "https://www.jame-world.com/en/article/172514-voices-of-visual-kei-glamscure.html"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvkchronicle.com%2Fassets%2Fimages%2Fplaceholder.jpg&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic211%2Fv4%2F15%2F19%2Fa1%2F1519a1e6-7b04-6e61-0a87-59ef4f7bf1d4%2F4948722902720_cover.png%2F600x600bb.jpg&w=800&output=jpg"
 related_review_url: "https://vkchronicle.com/2026/06/glamscure-9-05am-review-a-pivotal-moment/"
 related_review_title: "glamscure – 9:05AM Review: A Pivotal Moment"
 related_posts:

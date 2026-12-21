@@ -2,7 +2,7 @@
 layout: post
 title: "CHEMISTRY Collaborates with Da-iCE (Daio Yudai, Hanamura Sota) Across Generations: Four Stories Born from Four Voices"
 date: 2023-03-17T10:00:08.000Z
-image: "https://www.thefirsttimes.jp/admin/wp-content/uploads/5000/03/20230317-ss-094001-1200x630.jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic124%2Fv4%2Fd2%2Fcc%2F68%2Fd2cc6863-e148-7bf0-c411-29d7154a286c%2Fjacket_DFCL01234B00Z_550.jpg%2F600x600bb.jpg&w=800&output=jpg"
 labels: ["Interviews", "Translated Interview", "CHEMISTRY"]
 source_url: "https://www.thefirsttimes.jp/interview/0000258294/"
 source_name: "thefirsttimes.jp"

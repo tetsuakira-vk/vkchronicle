@@ -2,7 +2,7 @@
 layout: post
 title: "Chiba Shoya's Youth Colored by Janne Da Arc and Oku Hanako, and the Origins Seen as an Expressive Artist in Takarazuka Revue"
 date: 2021-12-28T09:00:05.000Z
-image: "https://www.thefirsttimes.jp/admin/wp-content/uploads/2021/12/20211228-ys-172303-1200x630.jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic221%2Fv4%2F6f%2F4a%2Fed%2F6f4aed29-3e76-42f3-203c-e7bee48ebd2a%2FNOPA-8874.jpg%2F600x600bb.jpg&w=800&output=jpg"
 labels: ["Interviews", "Translated Interview", "Janne Da Arc"]
 source_url: "https://www.thefirsttimes.jp/interview/0000057218/"
 source_name: "thefirsttimes.jp"

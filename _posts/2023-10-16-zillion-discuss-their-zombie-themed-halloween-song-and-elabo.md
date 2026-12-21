@@ -2,7 +2,7 @@
 layout: post
 title: "ZILLION Discuss Their Zombie-Themed Halloween Song and Elaborate Acting and Makeup in the Music Video"
 date: 2023-10-16T10:00:03.000Z
-image: "https://www.thefirsttimes.jp/admin/wp-content/uploads/5000/10/20231013-ss-033001-1200x630.jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic116%2Fv4%2F08%2Fa1%2Ffe%2F08a1fece-db85-6adf-318a-e376c8c34602%2F4547366649703.jpg%2F600x600bb.jpg&w=800&output=jpg"
 labels: ["Interviews", "Translated Interview", "ZILLION"]
 source_url: "https://www.thefirsttimes.jp/interview/0000336440/"
 source_name: "thefirsttimes.jp"

@@ -2,7 +2,6 @@
 layout: band
 name: "Razor"
 title: "Razor"
-photo: "https://lastfm.freetls.fastly.net/i/u/ar0/be5df8cb6070467ec69b83a7c889a152.jpg"
 tags: ["visual kei","loud kei","metal"]
 lastfm_slug: "Razor"
 cdjapan_url: "https://www.cdjapan.co.jp/searches?term.artist_name_search=Razor&genre=JPOP&subgenre_id=VK"
@@ -13,7 +12,6 @@ top_albums:
   - "INTENSITY"
   - "EARENDEL"
 status: "active"
-wiki_photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Quattro_Titanium_Energy.jpg/330px-Quattro_Titanium_Energy.jpg"
 discography:
   - title: "千年ノ調べ"
     type: "album"

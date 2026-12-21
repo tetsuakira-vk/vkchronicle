@@ -2,7 +2,7 @@
 layout: post
 title: "YOASOBI and the New Label \"Echoes\" Created by Staff Behind MAISON des — What Is It?"
 date: 2024-09-12T02:00:13.000Z
-image: "https://www.thefirsttimes.jp/admin/wp-content/uploads/5000/09/20240912-os-151309_main-1200x630.jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic221%2Fv4%2Fee%2F6d%2F6e%2Fee6d6e99-ffc6-d4b6-9b20-58dc7a092072%2F711641064473.jpg%2F600x600bb.jpg&w=800&output=jpg"
 labels: ["Interviews", "Translated Interview", "YOASOBI"]
 source_url: "https://www.thefirsttimes.jp/interview/0000480391/"
 source_name: "thefirsttimes.jp"

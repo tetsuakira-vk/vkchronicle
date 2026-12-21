@@ -2,7 +2,7 @@
 layout: post
 title: "Hong Kong's Top Group MIRROR: 4 Members Appear on 'THE FIRST TAKE' — Cantonese Pop and Global Aspirations Reflected in Their Song Selection"
 date: 2023-05-18T10:00:03.000Z
-image: "https://www.thefirsttimes.jp/admin/wp-content/uploads/5000/05/20230512-ss-10001-1200x630.jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fvkchronicle.com%2Fassets%2Fimages%2Fplaceholder.jpg&w=800&output=jpg"
 labels: ["Interviews", "Translated Interview", "MIRROR"]
 source_url: "https://www.thefirsttimes.jp/interview/0000277747/"
 source_name: "thefirsttimes.jp"

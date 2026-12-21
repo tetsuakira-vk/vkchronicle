@@ -4,7 +4,7 @@ title: "VIVARUSH's \"Emperor Time\" Lands Tasuketsu Anime Opening"
 date: 2026-11-06T08:40:26.114Z
 labels: ["Visual Kei", "News", "VIVARUSH", "Anime Tie-in"]
 source: "https://www.jame-world.com/en/article/166205-interview-with-ruimaru-from-vivarush.html"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvkchronicle.com%2Fassets%2Fimages%2Fplaceholder.jpg&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic221%2Fv4%2Fb2%2F35%2Fdd%2Fb235ddde-9d85-36c1-f8e8-c3864d250692%2F4988021039864.png%2F600x600bb.jpg&w=800&output=jpg"
 related_posts:
   - title: "XANVALA Unleashes Fourth Album CRITICAL"
     url: "https://vkchronicle.com/2026/11/xanvala-unleashes-fourth-album-critical/"

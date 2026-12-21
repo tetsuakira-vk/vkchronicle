@@ -2,7 +2,7 @@
 layout: post
 title: "Kazuhara Tatsutomo, Yamamoto Shogo, Nakashima Hayata, and Sunada Masahiro Discuss \"EXILE TRIBUTE,\" Their Greatest Expression of Respect for EXILE"
 date: 2021-12-24T08:00:22.000Z
-image: "https://www.thefirsttimes.jp/admin/wp-content/uploads/2021/12/20211224-ys-164801-1200x630.jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic221%2Fv4%2Fce%2Fa5%2F50%2Fcea550ad-3577-67d0-1a9c-8d71cde2d932%2FANTCD-A0000021408.jpg%2F600x600bb.jpg&w=800&output=jpg"
 labels: ["Interviews", "Translated Interview", "EXILE"]
 source_url: "https://www.thefirsttimes.jp/interview/0000061267/"
 source_name: "thefirsttimes.jp"

@@ -2,7 +2,7 @@
 layout: post
 title: "EXILE RESPECT Series Latest Work \"Michiji\": The Vivid Scenery TAKAHIRO Was Determined to Convey"
 date: 2022-11-22T08:30:39.000Z
-image: "https://www.thefirsttimes.jp/admin/wp-content/uploads/2022/11/20221121-ys-202101-1200x630.jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic211%2Fv4%2Fc1%2F96%2F36%2Fc196364e-da24-8003-4af7-e026c93de2ea%2FANTCD-A0000017692.jpg%2F600x600bb.jpg&w=800&output=jpg"
 labels: ["Interviews", "Translated Interview", "EXILE"]
 source_url: "https://www.thefirsttimes.jp/interview/0000213992/"
 source_name: "thefirsttimes.jp"

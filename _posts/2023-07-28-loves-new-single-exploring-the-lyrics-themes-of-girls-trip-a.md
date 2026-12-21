@@ -2,7 +2,7 @@
 layout: post
 title: "＝LOVE's New Single \"ナツマトペ\" — Exploring the Lyrics' Themes of \"Girls' Trip\" and \"Summer Sounds,\" Plus Behind-the-Scenes Stories from the Southern Island Music Video Shoot"
 date: 2023-07-28T11:00:06.000Z
-image: "https://www.thefirsttimes.jp/admin/wp-content/uploads/5000/07/20230727ss-143501-1200x630.jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic126%2Fv4%2F35%2F6b%2F6f%2F356b6f8a-21ef-d8d5-a1cf-a4c722f80ae5%2F4547366626674.jpg%2F600x600bb.jpg&w=800&output=jpg"
 labels: ["Interviews", "Translated Interview", "=LOVE"]
 source_url: "https://www.thefirsttimes.jp/interview/0000307984/"
 source_name: "thefirsttimes.jp"

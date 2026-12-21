@@ -2,7 +2,7 @@
 layout: post
 title: "ZILLION: Eight Members' Growth After One Year Pre-Debut—Feelings Behind Their Latest Work Expressing Human Emotion and Aspirations for Their February 2023 Live"
 date: 2022-12-26T08:00:49.000Z
-image: "https://www.thefirsttimes.jp/admin/wp-content/uploads/5000/12/20221224-ss-152521-1200x630.jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic112%2Fv4%2F35%2F39%2F8d%2F35398d79-9916-4bc5-dd2c-2fe9c9fbcd15%2F4547366594966.jpg%2F600x600bb.jpg&w=800&output=jpg"
 labels: ["Interviews", "Translated Interview", "ZILLION"]
 source_url: "https://www.thefirsttimes.jp/interview/0000228031/"
 source_name: "thefirsttimes.jp"

@@ -2,7 +2,6 @@
 layout: band
 name: "Umbrella"
 title: "Umbrella"
-photo: "https://lastfm.freetls.fastly.net/i/u/ar0/7f2422fc9ffbd8a163d36020649c934f.jpg"
 tags: ["visual kei","misshitsu kei"]
 lastfm_slug: "Umbrella"
 cdjapan_url: "https://www.cdjapan.co.jp/searches?term.artist_name_search=Umbrella&genre=JPOP&subgenre_id=VK"
@@ -13,7 +12,6 @@ top_albums:
   - "dilemma"
   - "vector"
 status: "active"
-wiki_photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/M0354_000727-005_1.jpg/330px-M0354_000727-005_1.jpg"
 discography:
   - title: "Paseo"
     type: "ep"

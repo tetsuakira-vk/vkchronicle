@@ -2,7 +2,7 @@
 layout: post
 title: "=LOVE Shows Deep Emotional Immersion in Title Track Depicting a Fleeting Heartbreak: The Latest Album's Promise as Seen in Interviews with All 11 Members"
 date: 2022-05-25T10:00:03.000Z
-image: "https://www.thefirsttimes.jp/admin/wp-content/uploads/5000/05/20220524-ss-213513-1200x630.jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic221%2Fv4%2F76%2Fbb%2F47%2F76bb47fa-b868-7805-665f-05e1b8c183d3%2F4547366871487.jpg%2F600x600bb.jpg&w=800&output=jpg"
 labels: ["Interviews", "Translated Interview", "=LOVE"]
 source_url: "https://www.thefirsttimes.jp/interview/0000124766/"
 source_name: "thefirsttimes.jp"

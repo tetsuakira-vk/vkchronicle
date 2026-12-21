@@ -2,7 +2,7 @@
 layout: post
 title: "the GazettE Celebrates 20 Years With Best Album: Three Discs Showcase the Band's Core Elements and the History Woven Through Years of Live Performance"
 date: 2023-01-26T09:00:38.000Z
-image: "https://www.thefirsttimes.jp/admin/wp-content/uploads/5000/01/20230125-SS-130001-1200x630.jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic112%2Fv4%2F0d%2F9b%2Fdd%2F0d9bdd97-702a-c61c-b118-9e03f9886ccd%2F4547366598926.jpg%2F600x600bb.jpg&w=800&output=jpg"
 labels: ["Interviews", "Translated Interview", "the GazettE"]
 source_url: "https://www.thefirsttimes.jp/interview/0000238592/"
 source_name: "thefirsttimes.jp"

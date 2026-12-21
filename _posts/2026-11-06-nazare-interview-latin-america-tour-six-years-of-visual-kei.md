@@ -4,7 +4,7 @@ title: "NAZARE Interview: Latin America Tour & Six Years of Visual Kei"
 date: 2026-11-06T08:40:13.206Z
 labels: ["Visual Kei", "News", "Interview", "Live Report", "NAZARE", "International Tours"]
 source: "https://www.jame-world.com/en/article/166494-interview-with-nazare-in-sao-paulo.html"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvkchronicle.com%2Fassets%2Fimages%2Fplaceholder.jpg&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic126%2Fv4%2Fda%2F53%2F3f%2Fda533ff8-87d0-7f3f-3f92-b9ff4ad29a8b%2F3617222255667_cover.jpg%2F600x600bb.jpg&w=800&output=jpg"
 related_review_url: "https://vknyusu.blogspot.com/2026/04/dir-en-grey-mortal-downer-review.html"
 related_review_title: "DIR EN GREY – MORTAL DOWNER Review: A Masterwork of Controlled Chaos"
 related_posts:

@@ -4,7 +4,7 @@ title: "Versailles Reflect on Their Return to the Stage"
 date: 2026-08-05T18:10:17.832Z
 labels: ["Visual Kei", "News", "Live Report", "Versailles", "Symphonic Metal"]
 source: "https://www.jame-world.com/en/article/171981-interview-with-versailles.html"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvkchronicle.com%2Fassets%2Fimages%2Fplaceholder.jpg&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Flastfm.freetls.fastly.net%2Fi%2Fu%2Far0%2F68399e609df0416287e21ec8aaee60c5.jpg&w=800&output=jpg"
 related_posts:
   - title: "龍宮城 Release 'MOTTO' EP, Land Drama Theme Song"
     url: "https://vkchronicle.com/2026/07/release-motto-ep-land-drama-theme-song/"

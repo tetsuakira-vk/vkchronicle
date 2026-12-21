@@ -2,7 +2,7 @@
 layout: post
 title: "ClariS's Third Winter-Themed Mini Album: The Impact of Distinctive Cover Song Selection, Vocal Performance, and New Original Tracks with Lyrical Contributions"
 date: 2022-12-07T11:00:49.000Z
-image: "https://www.thefirsttimes.jp/admin/wp-content/uploads/5000/12/20221207-ss-190501-1200x630.jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic112%2Fv4%2F95%2F72%2Fbc%2F9572bcfb-4dc2-de9c-ca7c-255dd6842906%2F4547366594669.jpg%2F600x600bb.jpg&w=800&output=jpg"
 labels: ["Interviews", "Translated Interview", "ClariS"]
 source_url: "https://www.thefirsttimes.jp/interview/0000220668/"
 source_name: "thefirsttimes.jp"

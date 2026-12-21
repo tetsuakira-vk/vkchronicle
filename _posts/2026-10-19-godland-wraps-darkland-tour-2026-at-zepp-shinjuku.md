@@ -4,7 +4,7 @@ title: "GODLAND Wraps \"Darkland Tour 2026\" at Zepp Shinjuku"
 date: 2026-10-19T02:04:59.924Z
 labels: ["Visual Kei", "News", "Live Report", "GODLAND", "MORRIE", "Experimental VK"]
 source: "https://www.jame-world.com/en/article/171191-godland-darkland-tour-2026-final-at-zepp-shinjuku.html"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvkchronicle.com%2Fassets%2Fimages%2Fplaceholder.jpg&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic221%2Fv4%2Fbe%2F3b%2Fb2%2Fbe3bb2b6-8b0e-7648-f1f2-0a1cc61d28f2%2F25UM1IM71977.rgb.jpg%2F600x600bb.jpg&w=800&output=jpg"
 related_review_url: "https://vknyusu.blogspot.com/2026/04/janne-da-arc-singles-2-cddvd-review.html"
 related_review_title: "Janne Da Arc – Singles 2 [CD+DVD] Review: Career Retrospective"
 related_posts:

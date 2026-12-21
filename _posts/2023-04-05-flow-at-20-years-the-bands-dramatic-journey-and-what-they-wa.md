@@ -2,7 +2,7 @@
 layout: post
 title: "FLOW at 20 Years: The Band's Dramatic Journey and What They Want to Convey Through Their Album Themed on Travel, the World, and Voyage"
 date: 2023-04-05T11:00:21.000Z
-image: "https://www.thefirsttimes.jp/admin/wp-content/uploads/5000/04/20230405-ss-081501-1200x630.jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic124%2Fv4%2Fcd%2Fca%2F89%2Fcdca8927-8181-fe15-976c-e4ece60f53ea%2Fjacket_KSCL03035B00Z_550.jpg%2F600x600bb.jpg&w=800&output=jpg"
 labels: ["Interviews", "Translated Interview", "FLOW"]
 source_url: "https://www.thefirsttimes.jp/interview/0000263247/"
 source_name: "thefirsttimes.jp"

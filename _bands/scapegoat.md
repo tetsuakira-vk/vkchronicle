@@ -2,7 +2,6 @@
 layout: band
 name: "Scapegoat"
 title: "Scapegoat"
-photo: "https://lastfm.freetls.fastly.net/i/u/ar0/0926914627b5436ba7cd98a008a4dd59.jpg"
 tags: ["visual kei","loud kei","menhera kei"]
 lastfm_slug: "Scapegoat"
 cdjapan_url: "https://www.cdjapan.co.jp/searches?term.artist_name_search=Scapegoat&genre=JPOP&subgenre_id=VK"
@@ -13,7 +12,6 @@ top_albums:
   - "Gekkou"
   - "En"
 status: "disbanded"
-wiki_photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Detail_of_East_Window%2C_Lincoln_Cathedral_%2814224253959%29.jpg/330px-Detail_of_East_Window%2C_Lincoln_Cathedral_%2814224253959%29.jpg"
 discography:
   - title: "大罪"
     type: "album"

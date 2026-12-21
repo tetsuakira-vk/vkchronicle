@@ -2,7 +2,7 @@
 layout: post
 title: "=LOVE on Their New Era: How Members Interpret the Unrequited Love Song in Different Ways"
 date: 2023-02-22T12:00:00.000Z
-image: "https://www.thefirsttimes.jp/admin/wp-content/uploads/2023/02/2023-221-ss-184501-1200x630.jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic221%2Fv4%2F11%2F17%2F79%2F111779e5-f7a9-caa3-3b78-5dc1f6ce40dc%2F4547366852592.jpg%2F600x600bb.jpg&w=800&output=jpg"
 labels: ["Interviews", "Translated Interview", "=LOVE"]
 source_url: "https://www.thefirsttimes.jp/interview/0000249252/"
 source_name: "thefirsttimes.jp"
