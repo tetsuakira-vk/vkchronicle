@@ -3,7 +3,7 @@ layout: post
 title: "Chanty Gears Up for Summer 2026 with New Mini Album and Oneman Tour"
 date: 2026-03-11T13:47:35.163Z
 labels: ["News", "Album Release", "Live Announcement", "Chanty", "Japanese Rock"]
-image: "https://vk.gy/images/172482-chanty-group-photo.jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic211%2Fv4%2Fdc%2F71%2Fed%2Fdc71ed6c-1e0d-4d5a-ac55-e2525cf034a5%2F4550760872516_cover.png%2F600x600bb.jpg&w=800&output=jpg"
 ---
 <p>Chanty is preparing to kick off summer 2026 in style with the announcement of *Shinshin Kokyu* (Deep Breathing), an upcoming mini album that promises to showcase the band's evolving sound. Even better news for devoted fans: tickets for the corresponding oneman tour are already available for preorder.</p>
 <p>For those new to Chanty, the Tokyo-based outfit has carved out a distinctive niche in the Visual Kei landscape with their blend of melodic sensibilities and theatrical presentation. Known for their dynamic live performances and thoughtfully crafted releases, the band continues to build momentum within both domestic and international fanbases.</p>

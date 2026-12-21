@@ -3,7 +3,7 @@ layout: post
 title: "Rorschach.inc Unveils Fresh Visual Identity Ahead of Massive Global Tour Blitz"
 date: 2026-03-11T13:47:58.040Z
 labels: ["News", "Live Report", "Rorschach.inc", "Visual Kei", "Tour Announcement", "International"]
-image: "https://vk.gy/images/173517--.jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic125%2Fv4%2Fa1%2F46%2F0a%2Fa1460a84-a703-5057-f4da-7ecace8df101%2Fbigup13231201.jpg%2F600x600bb.jpg&w=800&output=jpg"
 ---
 <p>Japanese Visual Kei outfit **Rorschach.inc** are gearing up for one of their most ambitious touring campaigns yet—and they're doing it with a striking new look to match.</p>
 <p>The band has just revealed their latest aesthetic direction as they prepare to hit the road for an extensive schedule of live dates stretching through November. This isn't just domestic activity either: Rorschach.inc are expanding their international footprint significantly, with a Latin American tour confirmed for April and May. Fans across Brazil, Argentina, Chile, Peru, and Mexico should mark their calendars—this is a rare opportunity to catch the band in person outside Japan.</p>

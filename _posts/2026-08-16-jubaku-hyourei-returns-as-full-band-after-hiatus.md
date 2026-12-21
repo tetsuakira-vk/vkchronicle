@@ -4,7 +4,7 @@ title: "Jubaku Hyourei Returns as Full Band After Hiatus"
 date: 2026-08-16T10:00:24.722Z
 labels: ["Visual Kei", "News", "Band Reunion", "DazzlingBAD"]
 source: "https://vk.gy/blog/jubaku-hyourei-restarts-activities/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F180004-multiple-people.jpg&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic211%2Fv4%2F63%2F56%2Fc4%2F6356c4db-e58c-3907-7544-3d2c93649ddb%2F4550758530466_cover.png%2F600x600bb.jpg&w=800&output=jpg"
 related_posts:
   - title: "sugar Announce 6th Single Amagami for November 2026"
     url: "https://vkchronicle.com/2026/08/sugar-announce-6th-single-amagami-for-november-2026/"

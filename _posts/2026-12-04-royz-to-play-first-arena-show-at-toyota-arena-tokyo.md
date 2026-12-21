@@ -4,7 +4,7 @@ title: "Royz to Play First Arena Show at Toyota Arena Tokyo"
 date: 2026-12-04T08:28:03.311Z
 labels: ["Visual Kei", "News", "Live Shows", "Royz", "Tokyo", "2027"]
 source: "https://vk.gy/blog/royz-gears-up-for-first-arena-performance-in-september-2027/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F183172.jpg&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic221%2Fv4%2Fd9%2Fc9%2F51%2Fd9c95162-6f1d-b99d-0a66-d96721ca8b2a%2FPA00245017_0_259203_jacket.jpg%2F600x600bb.jpg&w=800&output=jpg"
 related_review_url: "https://vkchronicle.com/2026/05/royz-transform-review-evolution-through-sonic-chaos/"
 related_review_title: "Royz – TRANSFORM Review: Evolution Through Sonic Chaos"
 related_posts:

@@ -4,7 +4,7 @@ title: "NANA – Emotional spear Review: Raw Catharsis in 2026"
 date: 2026-12-20T15:34:55.566Z
 labels: ["Visual Kei", "Reviews", "New Releases", "Album Review", "NANA", "Emotional Hardcore", "Modern Visual Kei", "Cathartic Rock"]
 source: "https://vk.gy/releases/nana/72931/emotional-spear/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F182857-emotional-spear-picture.thumbnail.jpg&w=1200&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic211%2Fv4%2F14%2F30%2Ff9%2F1430f907-883d-d30b-a037-d77a11ec3719%2F4550796843115_cover.jpg%2F600x600bb.jpg&w=1200&output=jpg"
 ---
 
 NANA's Emotional spear arrives as a potent reminder that Visual Kei's capacity for raw, unfiltered emotion remains unmatched in contemporary rock. This 2026 release sees the band distilling years of artistic evolution into a focused statement that refuses compromise—a spear aimed directly at the listener's chest.

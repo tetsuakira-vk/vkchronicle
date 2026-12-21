@@ -3,7 +3,7 @@ layout: post
 title: "Visual Kei May 2026: Month in Review"
 date: 2026-06-01T08:00:15.478Z
 labels: ["Month in Review", "Visual Kei", "News"]
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F178214-multiple-people.jpg&w=1200&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fvkchronicle.com%2Fassets%2Fimages%2Fplaceholder.jpg&w=1200&output=jpg"
 ---
 
 <h2>VK Chronicle's May 2026 Month in Review</h2>

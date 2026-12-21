@@ -4,7 +4,7 @@ title: "XAA-XAA – Keshou Review: A Bold New Chapter"
 date: 2026-10-04T15:10:57.358Z
 labels: ["Visual Kei", "Reviews", "New Releases", "Single Review", "XAA-XAA", "Experimental Visual Kei", "Dark Electro"]
 source: "https://vk.gy/releases/xaa-xaa/72556/keshou/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F181583-keshou-picture.thumbnail.png&w=1200&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Flastfm.freetls.fastly.net%2Fi%2Fu%2Far0%2F33930370f4b34a54ee165b86a4c52518.jpg&w=1200&output=jpg"
 ---
 
 XAA-XAA have never been a band to tread familiar ground, and Keshou—their latest single—proves they're not about to start. The title itself, meaning "makeup" or "adornment" in Japanese, signals a project concerned with transformation and surface-level subversion, a thematic thread that bleeds through every second of this release.

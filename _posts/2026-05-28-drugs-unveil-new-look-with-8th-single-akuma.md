@@ -4,7 +4,7 @@ title: "DRUGS Unveil New Look with 8th Single \"Akuma\""
 date: 2026-05-28T05:00:34.651Z
 labels: ["Visual Kei", "News", "Single Release", "DRUGS"]
 source: "https://vk.gy/blog/drugs-drops-new-artist-pictures-alongside-8th-single-and-tour-a/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F178056--.png&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FkAur0GBObmY%2Fmaxresdefault.jpg&w=800&output=jpg"
 youtube_id: "kAur0GBObmY"
 related_posts:
   - title: "Fukuro Release CHOCOLATE WAR Single and Music Video"

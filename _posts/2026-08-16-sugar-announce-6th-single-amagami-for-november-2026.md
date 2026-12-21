@@ -4,7 +4,7 @@ title: "sugar Announce 6th Single Amagami for November 2026"
 date: 2026-08-16T05:00:25.595Z
 labels: ["Visual Kei", "News", "Album Release", "sugar", "Single"]
 source: "https://vk.gy/blog/sugar-to-release-6th-single-in-nove/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fstyle%2Fcard.png%3Fv%3D20260607&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fvkchronicle.com%2Fassets%2Fimages%2Fplaceholder.jpg&w=800&output=jpg"
 related_posts:
   - title: "Quattro Cantare Announces Debut Live with Star-Studded Guest Lineup"
     url: "https://vkchronicle.com/2026/08/quattro-cantare-announces-debut-live-with-star-studded-guest/"

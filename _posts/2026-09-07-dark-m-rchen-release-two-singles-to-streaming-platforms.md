@@ -4,7 +4,7 @@ title: "Dark Märchen Release Two Singles to Streaming Platforms"
 date: 2026-09-07T20:14:08.247Z
 labels: ["Visual Kei", "News", "Single Release", "Dark Märchen", "Streaming"]
 source: "https://vk.gy/blog/dark-m-rchen-adds-two-singles-to-streaming-services/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F172430-dark-m-rchen-group-photo.jpg&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic211%2Fv4%2Fde%2Fcb%2F98%2Fdecb98e8-4f4b-43fc-e6f7-58ff64a6398c%2F4550760204904_cover.png%2F600x600bb.jpg&w=800&output=jpg"
 related_posts:
   - title: "ano Completes Hall Tour, Drops \"Love Dive\" Single"
     url: "https://vkchronicle.com/2026/09/ano-completes-hall-tour-drops-love-dive-single/"

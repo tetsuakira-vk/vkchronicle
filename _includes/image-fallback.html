@@ -1,0 +1,26 @@
+<script>
+// Swaps out pictures that fail to load. Runs before any <img>, so it catches them all,
+// including ones added later by script. Layouts that set their own onerror are left alone.
+document.addEventListener('error', function (e) {
+  var img = e.target;
+  if (!img || img.tagName !== 'IMG' || img.hasAttribute('onerror')) return;
+
+  function swapFor(cls, text) {
+    var box = document.createElement('div');
+    box.className = cls;
+    box.textContent = text;
+    img.replaceWith(box);
+  }
+
+  if (img.classList.contains('sb-band-photo')) {
+    swapFor('sb-band-photo sb-band-photo--placeholder', '♪');
+  } else if (img.classList.contains('upcoming-cover')) {
+    swapFor('upcoming-cover upcoming-cover--placeholder', '💿');
+  } else if (img.closest('.post-body') || img.dataset.fallback) {
+    img.remove(); // a picture inside an article: better gone than broken
+  } else {
+    img.dataset.fallback = '1';
+    img.src = '/assets/images/placeholder.jpg';
+  }
+}, true);
+</script>

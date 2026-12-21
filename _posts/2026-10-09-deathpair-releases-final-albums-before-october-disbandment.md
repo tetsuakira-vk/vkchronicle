@@ -4,7 +4,7 @@ title: "Deathpair Releases Final Albums Before October Disbandment"
 date: 2026-10-09T09:44:12.239Z
 labels: ["Visual Kei", "News", "Band Disbandment", "Album Release", "Deathpair", "Japanese Visual Kei"]
 source: "https://vk.gy/blog/deathpair-drops-3-new-releases-before-disbanding/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F153399-deathpair-group-photo.jpg&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic221%2Fv4%2Fd1%2F20%2F23%2Fd12023b0-5037-063f-f0d6-1aad0fbff0ed%2F4550795259153_cover.png%2F600x600bb.jpg&w=800&output=jpg"
 related_posts:
   - title: "ずっと真夜中でいいのに。Drops Theme Track for Historic 2026 Nara Festival"
     url: "https://vkchronicle.com/2026/10/drops-theme-track-for-historic-2026-nara-festival/"

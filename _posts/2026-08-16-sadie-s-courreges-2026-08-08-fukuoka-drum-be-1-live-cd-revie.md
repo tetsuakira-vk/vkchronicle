@@ -4,7 +4,7 @@ title: "Sadie's Courreges – 2026-08-08 Fukuoka DRUM Be-1 LIVE CD Review"
 date: 2026-08-16T10:00:11.510Z
 labels: ["Visual Kei", "Reviews", "New Releases", "Review", "Sadie's Courreges", "Live Recording", "Japanese Rock"]
 source: "https://vk.gy/releases/sadies-courreges/72156/2026-08-08-fukuoka-drum-be-1-live-cd/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F180014-2026-08-08-fukuoka-drum-be-1-live-cd-photo.thumbnail.jpg&w=1200&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fvkchronicle.com%2Fassets%2Fimages%2Fplaceholder.jpg&w=1200&output=jpg"
 ---
 
 Sadie's Courreges has always inhabited the intersection of theatrical ambition and sonic experimentation within Visual Kei's ever-evolving landscape. Their August 2026 Fukuoka performance, now immortalized on this live CD, captures a band operating at peak confidence—one that understands both the visual spectacle and visceral musicianship that define the genre at its best.

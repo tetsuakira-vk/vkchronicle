@@ -4,7 +4,7 @@ title: "GOLDEN BOMBER – Byoumei wo Tsukete Kure/Zandaka ZERO Review"
 date: 2026-12-14T01:37:20.544Z
 labels: ["Visual Kei", "Reviews", "New Releases", "Album Review", "GOLDEN BOMBER", "J-Rock", "Theatrical Rock"]
 source: "https://vk.gy/releases/golden-bomber/72934/byoumei-wo-tsukete-kure-zandaka-zero/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F182871-byoumei-wo-tsukete-kure-zandaka-zero-picture.thumbnail.jpg&w=1200&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic221%2Fv4%2Fe9%2F78%2F7d%2Fe9787d26-86e6-b313-f6fb-284a0da65782%2FPA00244390_1_259392_jacket.jpg%2F600x600bb.jpg&w=1200&output=jpg"
 ---
 
 After nearly two decades of defying categorization, GOLDEN BOMBER returns with Byoumei wo Tsukete Kure/Zandaka ZERO—a release that proves the theatrical rock legends haven't lost their edge. This isn't just another record drop; it's a statement from a band that invented their own lane in Visual Kei and continues to own it completely.

@@ -4,7 +4,7 @@ title: "CORPSE ANOTHER PERSON Reunites After 30-Year Hiatus"
 date: 2026-05-12T17:17:06.070Z
 labels: ["Visual Kei", "News", "Band Reunion", "Japanese Rock", "Comeback"]
 source: "https://vk.gy/blog/corpse-another-person-returns-after-30-years/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F26093-omnibus-multiple-people-for-cosmic-fields.jpeg&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic221%2Fv4%2Ff1%2Fd3%2F9b%2Ff1d39b9e-7ec9-c4ea-c8bc-7fe7a5b5535b%2F4550755974171_cover.png%2F600x600bb.jpg&w=800&output=jpg"
 related_posts:
   - title: "MUCC to Appear on いじくりROCKS! + Quest Live Plans"
     url: "https://vkchronicle.com/2026/05/mucc-to-appear-on-rocks-quest-live-plans/"

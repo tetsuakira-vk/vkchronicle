@@ -4,7 +4,7 @@ title: "sugar – Amagami Review: Sweet Darkness Returns"
 date: 2026-11-08T16:31:57.843Z
 labels: ["Visual Kei", "Reviews", "New Releases", "Single Review", "sugar", "Dark Romance", "2026 Releases"]
 source: "https://vk.gy/releases/sugar-2024/72153/amagami/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F181848-amagami-tsuujouban.thumbnail.jpg&w=1200&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic221%2Fv4%2F7d%2F3b%2F7b%2F7d3b7bce-0866-a00f-e9c3-6dbfc52eb13e%2F4529123134325.jpg%2F600x600bb.jpg&w=1200&output=jpg"
 ---
 
 Sugar has never been a band to rest on their laurels, and Amagami—arriving in 2026—proves they're still hungry to challenge themselves and their audience. This single marks a pivotal moment for the outfit, signaling a band unafraid to deepen their already compelling sonic palette while staying true to the theatrical DNA that's defined their Visual Kei identity.

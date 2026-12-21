@@ -3,7 +3,7 @@ layout: post
 title: "MATSUTAKE WORKS and TERESA Team Up for \"Hen na Ningen\" Two-Man Live This April"
 date: 2026-03-11T13:48:10.937Z
 labels: ["News", "Live Announcement", "MATSUTAKE WORKS", "TERESA", "Two-Man Live"]
-image: "https://vk.gy/images/173491--.jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic211%2Fv4%2Fef%2F1e%2F48%2Fef1e48b6-d8d3-5ae0-7112-07a722289129%2F15799600.jpg%2F600x600bb.jpg&w=800&output=jpg"
 ---
 <p>Two distinctive Visual Kei acts are joining forces for an upcoming two-man live that promises to be a must-see event for fans of Japan's underground rock scene.</p>
 <p>**MATSUTAKE WORKS** and **TERESA** have announced *Hen na Ningen* (Strange Human), a joint live performance scheduled for **April 5th**. The title translates to "Strange Human"—a fitting name for what should be an intriguing collision of two unique musical aesthetics.</p>

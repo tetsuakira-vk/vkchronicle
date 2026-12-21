@@ -3,7 +3,7 @@ layout: post
 title: "Royz Unveil \"START LINE\" Music Video – A Bold New Chapter"
 date: 2026-03-11T13:44:49.348Z
 labels: ["News", "Music Video", "Royz", "Album Release", "New Single"]
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2Fcards%2Fblog-7997.jpeg&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Flastfm.freetls.fastly.net%2Fi%2Fu%2Far0%2Fd85cf1a08b3b401f87d4e6c3341d94b6.jpg&w=800&output=jpg"
 ---
 <p>Japanese Visual Kei outfit Royz is pushing forward with fresh momentum, dropping the official music video for their latest single, "START LINE." The track marks an exciting new direction for the band, and the accompanying visual is well worth your attention.</p>
 <p>For those unfamiliar with Royz, the Tokyo-based group has spent years building a devoted fanbase through their dynamic blend of Visual Kei theatricality and rock-solid musicianship. They're known for their polished production values and emotionally charged performances—qualities that shine through in their newest release.</p>

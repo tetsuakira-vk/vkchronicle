@@ -4,7 +4,7 @@ title: "KAMIJO Plans New York Show, Europe Tour & Special Guest"
 date: 2026-07-04T18:00:35.364Z
 labels: ["Visual Kei", "News", "Live Shows", "KAMIJO", "Aristocracy"]
 source: "https://vk.gy/blog/kamijo-ny-show-with-masashi-and-canary-kasey-to-support-mana-to-appear-europe-tour/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F178879-photo.jpg&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Flastfm.freetls.fastly.net%2Fi%2Fu%2Far0%2Ffbe5c1f83b5a2bdb144db34ce7a8242d.jpg&w=800&output=jpg"
 related_review_url: "https://vknyusu.blogspot.com/2026/05/malice-mizer-merveilles-lespace-review.html"
 related_review_title: "MALICE MIZER – merveilles l'espace Review: Gothic Elegance Captured"
 related_posts:

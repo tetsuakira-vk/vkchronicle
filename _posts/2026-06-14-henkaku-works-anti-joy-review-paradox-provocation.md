@@ -4,7 +4,7 @@ title: "Henkaku WORKS – ANTI JOY Review: Paradox & Provocation"
 date: 2026-06-14T10:00:10.556Z
 labels: ["Visual Kei", "Reviews", "New Releases", "Single Review", "Henkaku WORKS", "Experimental Rock", "Philosophical Theatricality"]
 source: "https://vk.gy/releases/henkaku-works/71621/anti-joy-no-kyogen-to-non-sad-no-shinjitsu/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F178242-anti-joy-no-kyogen-to-non-sad-no-shinjitsu-photo.thumbnail.jpg&w=1200&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic211%2Fv4%2Ff6%2F8e%2F62%2Ff68e6265-9143-a0c0-8010-ea5831242a37%2F4550757228043_cover.png%2F600x600bb.jpg&w=1200&output=jpg"
 ---
 
 Henkaku WORKS has never been a band to accept easy answers, and ANTI JOY no Kyogen to NON SAD no Shinjitsu arrives as their most deliberately contradictory statement yet. The title itself—translating roughly to "The Theater of Anti-Joy and the Truth of Non-Sadness"—signals a band wrestling with emotional binaries, rejecting the false dichotomy between happiness and sorrow. For a visual kei act, this philosophical ambition paired with sonic execution is precisely what separates transcendent releases from mere spectacle.

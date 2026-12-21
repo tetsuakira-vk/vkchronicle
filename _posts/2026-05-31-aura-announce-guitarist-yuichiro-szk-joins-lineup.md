@@ -4,7 +4,7 @@ title: "AURA Announce Guitarist Yuichiro Szk Joins Lineup"
 date: 2026-05-31T18:00:32.215Z
 labels: ["Visual Kei", "News", "AURA", "Band Lineup"]
 source: "https://vk.gy/blog/pioneering-visual-kei-band-aura-officially-welcomes-new-guitarist/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F178214-multiple-people.jpg&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fvkchronicle.com%2Fassets%2Fimages%2Fplaceholder.jpg&w=800&output=jpg"
 related_posts:
   - title: "闇雲-yamikumo- \"Hatred\" Lands TV Tokyo ED Theme"
     url: "https://vkchronicle.com/2026/05/yamikumo-hatred-lands-tv-tokyo-ed-theme/"

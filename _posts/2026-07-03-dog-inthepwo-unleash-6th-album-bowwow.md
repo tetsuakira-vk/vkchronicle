@@ -4,7 +4,7 @@ title: "DOG inThePWO Unleash 6th Album BOWWOW"
 date: 2026-07-03T06:00:22.779Z
 labels: ["Visual Kei", "News", "Album Release", "DOG inThePWO", "Digital Release"]
 source: "https://vk.gy/blog/dog-inthepwo-releases-6th-full-album-bowwow/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F178855--.jpg&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic221%2Fv4%2F46%2Fe0%2F1f%2F46e01f24-deea-1312-7c92-bac9ee389816%2F4550757813850_cover.jpg%2F600x600bb.jpg&w=800&output=jpg"
 related_posts:
   - title: "The Benjamin Announce 12th Anniversary Tour \"BECOME THE BORDER\""
     url: "https://vkchronicle.com/2026/07/the-benjamin-announce-12th-anniversary-tour-become-the-borde/"

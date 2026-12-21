@@ -4,7 +4,7 @@ title: "LUNA SEA – FOREVER Review: Icons Return with Purpose"
 date: 2026-05-31T10:00:14.243Z
 labels: ["Visual Kei", "Reviews", "New Releases", "Single Review", "LUNA SEA", "Visual Kei Legacy", "Alternative Rock"]
 source: "https://vk.gy/releases/luna-sea/71404/forever/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F177188-forever-photo.thumbnail.jpg&w=1200&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic211%2Fv4%2Fa2%2F57%2Ff3%2Fa257f3b8-6cc0-b95b-4ecc-304088212e40%2FANTCD-A0000020051.jpg%2F600x600bb.jpg&w=1200&output=jpg"
 ---
 
 When LUNA SEA disbanded in 2000, they left behind a crater in the visual kei landscape—one that, two decades later, remains largely unfilled. The architects of the movement's golden age, the band that proved makeup and melody weren't mutually exclusive, have finally broken their extended silence with FOREVER, and the weight of that title feels intentional. This isn't a nostalgia play. This is a statement.

@@ -4,7 +4,7 @@ title: "UNDEMISE Reveal DAWN OF DYSTOPIA EP and New Music Video"
 date: 2026-12-02T11:24:56.640Z
 labels: ["Visual Kei", "News", "Album Release", "UNDEMISE", "New Music Video"]
 source: "https://vk.gy/blog/undemise-announces-first-ep-and-accompanying-music-video-for-dominator/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F183109.jpg&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FbSSXJYNUrpk%2Fmaxresdefault.jpg&w=800&output=jpg"
 youtube_id: "bSSXJYNUrpk"
 related_posts:
   - title: "LM.C Mark 20 Years with 'POWER' Album (Jan 2027)"

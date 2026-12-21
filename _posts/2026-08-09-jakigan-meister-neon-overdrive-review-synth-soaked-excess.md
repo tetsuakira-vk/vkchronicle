@@ -4,7 +4,7 @@ title: "JAKIGAN MEISTER – Neon Overdrive Review: Synth-Soaked Excess"
 date: 2026-08-09T10:00:08.816Z
 labels: ["Visual Kei", "Reviews", "New Releases", "Single Review", "JAKIGAN MEISTER", "Synth Metal", "Cyberpunk Visual Kei", "2026 Releases"]
 source: "https://vk.gy/releases/jakigan-meister/72060/neon-overdrive/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F179726-neon-overdrive-photo.thumbnail.jpg&w=1200&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic211%2Fv4%2F92%2Fd8%2F4b%2F92d84ba2-d8ec-2032-706e-683f3fa64b79%2F4550759063796_cover.png%2F600x600bb.jpg&w=1200&output=jpg"
 ---
 
 JAKIGAN MEISTER has always thrived in excess—theatricality cranked to eleven, aesthetics wielded like weaponry. With Neon Overdrive, the band doubles down on their most provocative impulses, delivering a single that feels less like a measured step forward and more like a neon-drenched fever dream executed at full volume.

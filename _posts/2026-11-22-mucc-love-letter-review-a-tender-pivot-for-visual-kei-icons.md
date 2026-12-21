@@ -4,7 +4,7 @@ title: "MUCC – LOVE LETTER Review: A Tender Pivot for Visual Kei Icons"
 date: 2026-11-22T17:39:34.895Z
 labels: ["Visual Kei", "Reviews", "New Releases", "Single Review", "MUCC", "Emotional Rock", "2026 Release"]
 source: "https://vk.gy/releases/mucc/72018/love-letter-shokai-genteiban/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F181963-love-letter-shokai-genteiban.thumbnail.jpg&w=1200&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Flastfm.freetls.fastly.net%2Fi%2Fu%2Far0%2Fe8f15a35ee034cefeb950d979e0a9cbf.jpg&w=1200&output=jpg"
 ---
 
 Nearly three decades into their career, MUCC remains one of visual kei's most restless architects—and LOVE LETTER proves they're not content to calcify into nostalgia. This new single marks a deliberate tonal shift for the Ibaraki legends, one that finds the band embracing vulnerability without surrendering the melodic weight that defined their 1990s ascent.

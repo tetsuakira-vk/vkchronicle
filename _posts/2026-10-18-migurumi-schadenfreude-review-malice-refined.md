@@ -4,7 +4,7 @@ title: "MIGURUMI。 – SCHADENFREUDE Review: Malice Refined"
 date: 2026-10-18T13:48:38.670Z
 labels: ["Visual Kei", "Reviews", "New Releases", "Single Review", "MIGURUMI。", "Experimental Visual Kei", "Psychological Darkness"]
 source: "https://vk.gy/releases/migurumi/72710/schadenfreude/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F181886-schadenfreude-picture.thumbnail.jpg&w=1200&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic211%2Fv4%2Fb4%2F44%2Fb9%2Fb444b9aa-4f12-4b6a-8f2e-c5b81f7da4a3%2F4550795298961_cover.png%2F600x600bb.jpg&w=1200&output=jpg"
 ---
 
 MIGURUMI。 has always thrived in discomfort. The Tokyo collective's reputation for psychologically destabilizing visuals and sonically abrasive compositions precedes them, but SCHADENFREUDE—their latest single—suggests a band refining malice into something almost elegant. The title itself is provocative: German for the pleasure derived from others' misfortune. It's a fitting thesis for where this project currently stands.

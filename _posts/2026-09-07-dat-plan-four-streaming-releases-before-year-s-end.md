@@ -4,7 +4,7 @@ title: "DAT Plan Four Streaming Releases Before Year's End"
 date: 2026-09-07T20:13:55.684Z
 labels: ["Visual Kei", "News", "Album Release", "DAT", "Streaming"]
 source: "https://vk.gy/blog/dat-announce-4-new-releases/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F150778-dat-group-photo.jpg&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fvkchronicle.com%2Fassets%2Fimages%2Fplaceholder.jpg&w=800&output=jpg"
 related_posts:
   - title: "Kuroyume Completes Arena Circuit with \"Perfect\" Tokyo Finale"
     url: "https://vkchronicle.com/2026/09/kuroyume-completes-arena-circuit-with-perfect-tokyo-finale/"

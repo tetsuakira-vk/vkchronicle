@@ -4,7 +4,7 @@ title: "D'ESPAIRSRAY – RAPTURE Review: Darkness Reborn"
 date: 2026-05-17T10:00:13.987Z
 labels: ["Visual Kei", "Reviews", "New Releases", "Single Review", "D'ESPAIRSRAY", "Symphonic Metal", "Dark Alternative"]
 source: "https://vk.gy/releases/despairsray/71374/rapture/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F175965-rapture-photo.thumbnail.jpg&w=1200&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic221%2Fv4%2F85%2F8d%2F2a%2F858d2a06-ec7d-1271-b398-a58cdb88b695%2F4007400.jpg%2F600x600bb.jpg&w=1200&output=jpg"
 ---
 
 D'ESPAIRSRAY's return with RAPTURE is nothing short of a cultural event for Visual Kei. After years navigating the industry's shifting tides, the band emerges not as a relic of their peak era, but as architects of a sound that feels both unmistakably theirs and refreshingly evolved. A single release, but one that carries the weight of a statement.

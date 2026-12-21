@@ -4,7 +4,7 @@ title: "LUNA SEA Release 35th Anniversary Tour Final Live Blu-ray/DVD"
 date: 2026-05-06T15:18:00.543Z
 labels: ["Visual Kei", "News", "Live Release", "LUNA SEA", "Anniversary", "Home Video"]
 source: "http://www.vkdb.jp/NEWS_7528"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F176046-luna-sea-multiple-people.medium.jpg&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic126%2Fv4%2Fa3%2Ff7%2F28%2Fa3f728d3-e2d3-82c5-bcc8-844e649e0a9b%2FANTCD-A0000012017.jpg%2F600x600bb.jpg&w=800&output=jpg"
 related_posts:
   - title: "Unlucky Morpheus Return with \"Gate of Hell\" Album"
     url: "https://vkchronicle.com/2026/05/unlucky-morpheus-return-with-gate-of-hell-album/"

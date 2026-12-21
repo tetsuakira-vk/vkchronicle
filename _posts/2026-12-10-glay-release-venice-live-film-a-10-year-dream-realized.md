@@ -5,6 +5,8 @@ date: 2026-12-10T20:23:53.645Z
 labels: ["Visual Kei", "News", "Live Release", "GLAY", "International Dates"]
 source: "https://barks.jp/news/1109422"
 image: "https://images.weserv.nl/?url=https%3A%2F%2Fnew-img.barks.jp%2Fwp-content%2Fuploads%2F2026%2F12%2F09194714%2Ftop-64.jpg&w=800&output=jpg"
+redirect_from:
+  - /2026/12/glay-s-historic-venice-concert-heads-to-home-video-in-march/
 related_posts:
   - title: "D'ESPAIRSRAY Release \"RAPTURE\" Live DVD, Plan Member Events"
     url: "https://vkchronicle.com/2026/12/d-espairsray-release-rapture-live-dvd-plan-member-events/"

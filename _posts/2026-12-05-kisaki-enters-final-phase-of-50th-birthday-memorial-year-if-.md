@@ -6,6 +6,8 @@ image: "https://new-img.barks.jp/wp-content/uploads/2026/12/02171230/m-5.jpg"
 labels: ["Interviews", "Translated Interview", "KISAKI"]
 source_url: "https://barks.jp/news/1108068"
 source_name: "barks.jp"
+redirect_from:
+  - /2026/12/kisaki-reflects-on-50-years-i-ll-be-a-musician-until-i-die/
 ---
 
 *This interview was originally published in Japanese on [barks.jp](https://barks.jp/news/1108068). Translated by VK Chronicle.*

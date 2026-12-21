@@ -4,7 +4,7 @@ title: "Sadie's Courreges – 2026-08-09 Kumamoto B.9 V1 LIVE CD Review"
 date: 2026-08-22T15:47:54.696Z
 labels: ["Visual Kei", "Reviews", "New Releases", "Review", "Sadie's Courreges", "Live Recording", "Japanese Rock"]
 source: "https://vk.gy/releases/sadies-courreges/72157/2026-08-09-kumamoto-b-9-v1-live-cd/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F180015-2026-08-09-kumamoto-b-9-v1-live-cd-photo.thumbnail.jpg&w=1200&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fvkchronicle.com%2Fassets%2Fimages%2Fplaceholder.jpg&w=1200&output=jpg"
 ---
 
 Sadie's Courreges has long occupied a fascinating space within visual kei—a band unafraid to push sonic boundaries while maintaining the theatrical DNA that defines the genre. Their 2026-08-09 Kumamoto B.9 V1 live recording arrives as a vital document of where they stand artistically, and it's a release that demands attention from anyone tracking the genre's current trajectory.

@@ -3,7 +3,7 @@ layout: post
 title: "MATSUTAKE WORKS Reveal Fresh New Look with Updated Visual Photos"
 date: 2026-03-11T13:44:39.292Z
 labels: ["News", "Visual Kei", "Band Updates", "MATSUTAKE WORKS"]
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2Fcards%2Fblog-7996.jpeg&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic221%2Fv4%2Ff1%2Fab%2Fcf%2Ff1abcf8d-03b6-08bd-661d-58a9ac8cbca4%2F15639300.jpg%2F600x600bb.jpg&w=800&output=jpg"
 ---
 <p>MATSUTAKE WORKS (マツタケワークス) is serving up a striking visual refresh, and the band has just shared an exclusive gallery of group and solo shots showcasing their new aesthetic.</p>
 <p>For those unfamiliar with the outfit, MATSUTAKE WORKS is a Visual Kei act that's been building momentum within the Japanese underground scene. Like many VK bands, they're known for pushing theatrical presentation alongside their music—and judging by these fresh photos, they're doubling down on the visual impact that defines the genre.</p>

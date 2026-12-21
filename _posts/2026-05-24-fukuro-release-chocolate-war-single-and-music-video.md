@@ -4,7 +4,7 @@ title: "Fukuro Release CHOCOLATE WAR Single and Music Video"
 date: 2026-05-24T06:00:27.102Z
 labels: ["Visual Kei", "News", "Single Release", "Music Video", "Fukuro"]
 source: "https://vk.gy/blog/fukuro-releases-chocolate-war-single-and-mus/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F177783--.jpg&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FgtbxBITpttw%2Fmaxresdefault.jpg&w=800&output=jpg"
 youtube_id: "gtbxBITpttw"
 related_posts:
   - title: "un autre éden Announces Second Single \"conte de fées\""

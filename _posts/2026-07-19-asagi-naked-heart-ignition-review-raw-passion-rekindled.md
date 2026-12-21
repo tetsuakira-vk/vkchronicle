@@ -4,7 +4,7 @@ title: "ASAGI – NAKED HEART IGNITION Review: Raw Passion Rekindled"
 date: 2026-07-19T10:00:11.626Z
 labels: ["Visual Kei", "Reviews", "New Releases", "Single Review", "ASAGI", "Melodic Metal", "2026 Releases"]
 source: "https://vk.gy/releases/asagi/71929/naked-heart-ignition/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F178992-asagi-release-for-naked-heart-ignition.thumbnail.jpg&w=1200&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fvkchronicle.com%2Fassets%2Fimages%2Fplaceholder.jpg&w=1200&output=jpg"
 ---
 
 ASAGI has never been a band content to rest on legacy, and NAKED HEART IGNITION proves they're still hungry in 2026. The Tokyo melodic metal outfit returns with a single that feels less like a victory lap and more like a deliberate statement: this is a band reexamining what raw emotional authenticity means in their music.

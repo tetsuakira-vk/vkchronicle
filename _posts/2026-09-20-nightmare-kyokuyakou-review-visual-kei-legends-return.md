@@ -4,7 +4,7 @@ title: "NIGHTMARE – Kyokuyakou Review: Visual Kei Legends Return"
 date: 2026-09-20T13:59:51.574Z
 labels: ["Visual Kei", "Reviews", "New Releases", "Single Review", "NIGHTMARE", "Melodic Rock", "2026 Releases"]
 source: "https://vk.gy/releases/nightmare/71862/kyokuyakou-genteiban/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F180719-kyokuyakou-genteiban.thumbnail.jpg&w=1200&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Flastfm.freetls.fastly.net%2Fi%2Fu%2Far0%2Fcca302f32a2042548660d2bbda039d6d.jpg&w=1200&output=jpg"
 ---
 
 After a quarter-century anchoring the visual kei landscape, NIGHTMARE refuses to fade into nostalgia. *Kyokuyakou* arrives as proof that the Sendai legends remain a vital force—not resting on the laurels of "The World" and "Alumina," but pushing forward with the restless energy that defined their peak years.

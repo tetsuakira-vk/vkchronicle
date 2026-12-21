@@ -4,7 +4,7 @@ title: "Moi dix Mois, D=OUT, THE MICRO HEAD 4N'S Head to London"
 date: 2026-05-25T02:00:24.846Z
 labels: ["Visual Kei", "News", "Live Shows", "Moi dix Mois", "D=OUT", "THE MICRO HEAD 4N'S", "Sakura Zensen"]
 source: "https://vk.gy/blog/seth-kouki-and-tsukasa-come-to-london/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F177887-photo.jpg&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Flastfm.freetls.fastly.net%2Fi%2Fu%2Far0%2F4245f5d2fb5046fbb6882513f83a446b.jpg&w=800&output=jpg"
 related_posts:
   - title: "Age Factory, ENTH, Paledusk Launch GOBLIN Zepp Tour 2026"
     url: "https://vkchronicle.com/2026/05/age-factory-enth-paledusk-launch-goblin-zepp-tour-2026/"

@@ -4,7 +4,7 @@ title: "Puppet†Dim – DEMO Review: A Haunting Return to Form"
 date: 2026-08-30T14:43:10.188Z
 labels: ["Visual Kei", "Reviews", "New Releases", "Review", "Puppet†Dim", "Dark Visual Kei", "Experimental Rock", "2026 Releases"]
 source: "https://vk.gy/releases/puppet-dim/72251/demo/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F180307-picture.thumbnail.jpg&w=1200&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic211%2Fv4%2F0b%2Fec%2F29%2F0bec293e-75d1-525a-a7c0-87b7bddad38f%2F4550759927081_cover.png%2F600x600bb.jpg&w=1200&output=jpg"
 ---
 
 When a band chooses to release a demo in 2026, it's rarely an accident—and Puppet†Dim's decision to return with DEMO feels deliberately provocative. After years of relative silence, this project arrives as both a statement and a question: what happens when a Visual Kei act strips away production polish and returns to raw fundamentals? The answer is unsettling, ambitious, and utterly essential listening.

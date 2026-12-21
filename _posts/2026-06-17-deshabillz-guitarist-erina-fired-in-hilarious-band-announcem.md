@@ -4,7 +4,7 @@ title: "Deshabillz Guitarist Erina \"Fired\" in Hilarious Band Announcement"
 date: 2026-06-17T19:00:26.014Z
 labels: ["Visual Kei", "News", "Deshabillz", "Band Updates", "Visual Kei Humor"]
 source: "https://vk.gy/blog/deshabillz-fires-erina/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F178454-multiple-people.jpg&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic126%2Fv4%2F54%2F1f%2Fd9%2F541fd9b1-2a2f-1180-d28f-219601dc4587%2F3617222427163_cover.png%2F600x600bb.jpg&w=800&output=jpg"
 related_posts:
   - title: "Project U.D.M: Fresh Energy in Visual Kei's Live Scene"
     url: "https://vkchronicle.com/2026/06/project-u-d-m-fresh-energy-in-visual-kei-s-live-scene/"

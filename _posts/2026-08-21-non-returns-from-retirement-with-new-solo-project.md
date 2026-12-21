@@ -4,7 +4,7 @@ title: "NON Returns From Retirement With New Solo Project"
 date: 2026-08-21T07:00:34.119Z
 labels: ["Visual Kei", "News", "Solo Project", "2000s Visual Kei", "Artist Comeback"]
 source: "https://vk.gy/blog/non-begins-new-solo-project/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F180103-non-multiple-people.jpg&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fvkchronicle.com%2Fassets%2Fimages%2Fplaceholder.jpg&w=800&output=jpg"
 youtube_id: "nqJp9lK_VTM"
 related_posts:
   - title: "Crack6 Complete \"Insane Silentia\" Tour; Chisato Announces Solo 30th Anniversary Project"

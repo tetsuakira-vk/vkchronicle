@@ -4,7 +4,7 @@ title: "Terra. – Return of the Dark Lørd ~2nd strife~ Review: Darkness Ascend
 date: 2026-11-01T16:37:12.964Z
 labels: ["Visual Kei", "Reviews", "New Releases", "Album Review", "Terra.", "Dark Visual Kei", "Symphonic Metal", "2026 Releases"]
 source: "https://vk.gy/releases/terra-bm/72553/return-of-the-dark-l-rd-2nd-strife/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F181573-return-of-the-dark-l-rd-2nd-strife-picture.thumbnail.jpg&w=1200&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic221%2Fv4%2Fc6%2F3b%2Fd7%2Fc63bd77b-f335-8a0f-7287-cc83de8f2f74%2F4550795170380_cover.jpg%2F600x600bb.jpg&w=1200&output=jpg"
 ---
 
 When Terra. announced a sequel to their landmark "Return of the Dark Lørd," the Visual Kei community collectively held its breath. The original wasn't just an album—it was a statement, a baroque reimagining of metal extremity that proved the genre could marry theatrical grandeur with genuine compositional ambition. Now, in 2026, the band returns to that conceptual universe with ~2nd strife~, and the result is both a confident escalation and a meditation on what darkness means after a decade of cultural shifts.

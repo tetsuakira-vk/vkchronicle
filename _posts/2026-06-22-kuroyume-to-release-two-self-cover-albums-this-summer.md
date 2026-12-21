@@ -4,7 +4,7 @@ title: "Kuroyume to Release Two Self-Cover Albums This Summer"
 date: 2026-06-22T22:00:37.884Z
 labels: ["Visual Kei", "News", "Album Release", "Kuroyume", "Re-recordings"]
 source: "https://vk.gy/blog/kuroyume-announces-two-self-cover-albums/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F178605-kuroyume-multiple-people-for-corkscrew-2026-tsuujouban.jpg&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FuX4UwEM11Bc%2Fmaxresdefault.jpg&w=800&output=jpg"
 youtube_id: "uX4UwEM11Bc"
 related_posts:
   - title: "SID's Akki Announces Bass Clinic Dates for September 2026"

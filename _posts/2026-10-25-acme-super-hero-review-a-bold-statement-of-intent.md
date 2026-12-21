@@ -4,7 +4,7 @@ title: "ACME – SUPER HERO Review: A Bold Statement of Intent"
 date: 2026-10-25T14:08:50.068Z
 labels: ["Visual Kei", "Reviews", "New Releases", "Single Review", "ACME", "Rock", "2026 Releases"]
 source: "https://vk.gy/releases/acme/72708/super-hero/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F181877-super-hero-picture.thumbnail.jpg&w=1200&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic211%2Fv4%2Fcb%2Fd5%2F79%2Fcbd57962-b970-51f7-da80-cd67f90e1f3b%2Fbigup14600183.jpg%2F600x600bb.jpg&w=1200&output=jpg"
 ---
 
 ACME's return with "SUPER HERO" arrives as a decisive moment—a single that doesn't whisper but declares. After years of navigating the shifting landscape of modern Visual Kei, the band has crystallized their sonic vision into something unmistakably theirs: ambitious, unapologetic, and defiantly theatrical.

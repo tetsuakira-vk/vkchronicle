@@ -4,7 +4,7 @@ title: "HUMAN ERROR – STRANGE・ROMANCE Review: A Haunting New Direction"
 date: 2026-05-24T10:00:09.225Z
 labels: ["Visual Kei", "Reviews", "New Releases", "Single Review", "HUMAN ERROR", "Darkwave", "Experimental Visual Kei", "2026 Releases"]
 source: "https://vk.gy/releases/human-error/71607/strange-romance/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F177476-photo.thumbnail.jpg&w=1200&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic211%2Fv4%2Ffd%2Fe6%2Fd1%2Ffde6d16d-86a9-11e5-f3f8-11fe6bcb4ddb%2F4550756264721_cover.png%2F600x600bb.jpg&w=1200&output=jpg"
 ---
 
 HUMAN ERROR have always operated in the shadows of Visual Kei—never quite fitting the mold, always pushing toward something darker and more fractured. With STRANGE・ROMANCE, their latest single, the band signals a deliberate pivot into territory that feels both devastatingly intimate and sonically uncompromising.

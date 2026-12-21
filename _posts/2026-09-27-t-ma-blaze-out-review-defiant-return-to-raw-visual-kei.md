@@ -4,7 +4,7 @@ title: "TØ-MA – BLAZE OUT Review: Defiant Return to Raw Visual Kei"
 date: 2026-09-27T15:01:12.158Z
 labels: ["Visual Kei", "Reviews", "New Releases", "Single Review", "TØ-MA", "Industrial Rock", "2026"]
 source: "https://vk.gy/releases/toma/72393/blaze-out/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F181019-blaze-out-picture.thumbnail.jpg&w=1200&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic211%2Fv4%2F5e%2Fd5%2F0d%2F5ed50dd6-1bfe-21e0-288c-8660699114c2%2F4988021079808.png%2F600x600bb.jpg&w=1200&output=jpg"
 ---
 
 TØ-MA's return with BLAZE OUT feels less like a comeback and more like a declaration of intent. For a band that has navigated the unpredictable terrain of modern visual kei, this single signals a deliberate pivot toward uncompromising sonic aggression—a stark contrast to the more introspective directions some peers have taken in recent years.

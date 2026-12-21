@@ -4,7 +4,7 @@ title: "Minus Jin-Say Orchestra Streams 109 Songs Across 5 Albums"
 date: 2026-06-03T21:00:22.952Z
 labels: ["Visual Kei", "News", "Album Release", "Streaming", "Minus Jin-Say Orchestra"]
 source: "https://vk.gy/blog/minus-jin-say-orchestra-to-add-5-compilation-albums-on-streaming-platforms-june-6th/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F178288-minus-jin-say-orchestra-multiple-people.jpg&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fvkchronicle.com%2Fassets%2Fimages%2Fplaceholder.jpg&w=800&output=jpg"
 related_posts:
   - title: "SIX LOUNGE Announce Free Streaming Studio Live & 2026 Tour Dates"
     url: "https://vkchronicle.com/2026/06/six-lounge-announce-free-streaming-studio-live-2026-tour-dat/"

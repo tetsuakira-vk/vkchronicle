@@ -3,7 +3,7 @@ layout: post
 title: "NIGHTMARE Unveils Fresh Visual Style and Announces 33rd Single \"Reach for\""
 date: 2026-03-11T13:47:46.789Z
 labels: ["News", "Single Release", "NIGHTMARE", "Visual Kei", "2026 Tour"]
-image: "https://vk.gy/images/173605--.jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic221%2Fv4%2F6f%2Fcb%2F20%2F6fcb2091-7d61-8bce-f9cb-d4521ac651b6%2FCRCP-10498.jpg%2F600x600bb.jpg&w=800&output=jpg"
 ---
 <p>After nearly two decades in the Visual Kei scene, NIGHTMARE continues to evolve—and their latest announcement proves they're far from resting on their laurels.</p>
 <p>The Tokyo-based band has unveiled a striking new look alongside the reveal of their 33rd single, "Reach for," dropping March 25, 2026. For those unfamiliar with NIGHTMARE, the group has long been a fixture in the darker corners of Visual Kei, blending symphonic elements with heavy guitars and theatrical aesthetics. Their longevity and consistent output have made them stalwarts for fans who appreciate melodic yet aggressive soundscapes.</p>

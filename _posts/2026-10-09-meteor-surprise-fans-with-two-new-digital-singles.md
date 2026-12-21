@@ -4,7 +4,7 @@ title: "Meteor Surprise Fans With Two New Digital Singles"
 date: 2026-10-09T09:44:26.390Z
 labels: ["Visual Kei", "News", "Digital Release", "Meteor", "Band Reunion"]
 source: "https://vk.gy/blog/meteor-releases-new-digital-singles/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F169104-meteor-group-photo.jpg&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fvkchronicle.com%2Fassets%2Fimages%2Fplaceholder.jpg&w=800&output=jpg"
 related_posts:
   - title: "Ta-rot Revive Classic Tracks with 'PSYCHO' / 'Tsurushi-nin' Digital Release"
     url: "https://vkchronicle.com/2026/09/ta-rot-revive-classic-tracks-with-psycho-tsurushi-nin-digita/"

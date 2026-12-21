@@ -4,7 +4,7 @@ title: "E.T – Tribe Review: Dark Synth Fury Returns in 2026"
 date: 2026-06-07T10:00:09.610Z
 labels: ["Visual Kei", "Reviews", "New Releases", "Single Review", "E.T", "Dark Synth", "Electronic"]
 source: "https://vk.gy/releases/e-t/71727/tribe/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F178216-tribe-photo.thumbnail.jpg&w=1200&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic211%2Fv4%2F30%2Faa%2Fe5%2F30aae5a5-0407-48c2-0341-ccc10805735e%2F4550757147801_cover.png%2F600x600bb.jpg&w=1200&output=jpg"
 ---
 
 E.T's return with "Tribe" marks a significant moment for the project—a statement of intent that arrives with the weight of anticipation behind it. This single doesn't just announce the band's continued existence; it signals a recalibration, a pivot into territory that feels both familiar and dangerously new.

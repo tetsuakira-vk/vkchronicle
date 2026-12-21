@@ -4,7 +4,7 @@ title: "VALHALLA Announce Year-Long Release Campaign & First Oneman Tour"
 date: 2026-05-12T17:17:19.421Z
 labels: ["Visual Kei", "News", "Album Release", "Live Tour", "VALHALLA"]
 source: "https://vk.gy/blog/new-releases-and-first-oneman-tour-for-valhalla/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F176554-valhalla-multiple-people.jpg&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FT1GtbzVzYvc%2Fmaxresdefault.jpg&w=800&output=jpg"
 youtube_id: "T1GtbzVzYvc"
 related_posts:
   - title: "MUCC to Appear on いじくりROCKS! + Quest Live Plans"

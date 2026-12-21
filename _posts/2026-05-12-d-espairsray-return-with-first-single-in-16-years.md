@@ -4,7 +4,7 @@ title: "D'ESPAIRSRAY Return With First Single in 16 Years"
 date: 2026-05-12T17:17:43.276Z
 labels: ["Visual Kei", "News", "Album Release", "D'ESPAIRSRAY", "Comeback", "Gothic Metal"]
 source: "https://vk.gy/blog/despairsray-announces-new-return-single/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F172893-despairsray-group-photo.jpg&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Flastfm.freetls.fastly.net%2Fi%2Fu%2Far0%2F8fd720ba29744eb1bdd18268b7fea0da.jpg&w=800&output=jpg"
 related_posts:
   - title: "MUCC to Appear on いじくりROCKS! + Quest Live Plans"
     url: "https://vkchronicle.com/2026/05/mucc-to-appear-on-rocks-quest-live-plans/"

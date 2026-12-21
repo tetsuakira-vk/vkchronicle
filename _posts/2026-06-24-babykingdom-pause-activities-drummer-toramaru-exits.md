@@ -4,7 +4,7 @@ title: "BabyKingdom Pause Activities, Drummer Toramaru Exits"
 date: 2026-06-24T14:00:28.151Z
 labels: ["Visual Kei", "News", "Band Changes", "BabyKingdom"]
 source: "https://vk.gy/blog/babykingdom-announce-activity-pause-and-drummer-toramaru-will-depart-the-band/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F178623-multiple-people.jpg&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic221%2Fv4%2Faa%2F16%2Fd9%2Faa16d950-b798-5b3c-b115-108e9b23f99f%2F4550757276716_cover.jpg%2F600x600bb.jpg&w=800&output=jpg"
 related_posts:
   - title: "indigo la End Announce Largest Venue Show at K Arena Yokohama 2027"
     url: "https://vkchronicle.com/2026/06/indigo-la-end-announce-largest-venue-show-at-k-arena-yokoham/"

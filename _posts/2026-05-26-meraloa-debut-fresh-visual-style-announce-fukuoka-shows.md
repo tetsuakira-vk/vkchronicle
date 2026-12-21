@@ -4,7 +4,7 @@ title: "MERALOA Debut Fresh Visual Style, Announce Fukuoka Shows"
 date: 2026-05-26T20:00:35.229Z
 labels: ["Visual Kei", "News", "Live Shows", "MERALOA"]
 source: "https://vk.gy/blog/meraloa-new-look-upcoming-fukuoka-tour/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F177987-multiple-people.jpg&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic221%2Fv4%2F39%2F0c%2Fee%2F390cee1c-1bce-5a53-fed3-bf7980765a02%2Fbigup14490224.jpg%2F600x600bb.jpg&w=800&output=jpg"
 related_posts:
   - title: "Moi dix Mois, D=OUT, THE MICRO HEAD 4N'S Head to London"
     url: "https://vkchronicle.com/2026/05/moi-dix-mois-d-out-the-micro-head-4n-s-head-to-london/"

@@ -4,7 +4,7 @@ title: "Sadie Reveal Fresh Visuals for Upcoming Album PANDRA"
 date: 2026-12-04T08:28:15.878Z
 labels: ["Visual Kei", "News", "Album Release", "Sadie"]
 source: "https://vk.gy/blog/sadie-unveils-new-visuals-and-upcoming-album-pandra/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F183168--.jpg&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fcoverartarchive.org%2Frelease-group%2F36827515-ca83-4b45-865e-0e3e23d2da7c%2Ffront-500&w=800&output=jpg"
 related_posts:
   - title: "SCLATCH 30th Anniversary Vol.3 Live in Osaka, April 2027"
     url: "https://vkchronicle.com/2026/12/sclatch-30th-anniversary-vol-3-live-in-osaka-april-2027/"

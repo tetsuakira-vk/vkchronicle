@@ -4,7 +4,7 @@ title: "9GOATS BLACK OUT Announce 20th Anniversary Revival Live in May 2027"
 date: 2026-09-09T10:15:17.695Z
 labels: ["Visual Kei", "News", "Live Announcement", "9GOATS BLACK OUT", "Band Reunion"]
 source: "https://vk.gy/blog/9goats-black-out-will-hold-a-one-day-revival-live-in-may-2027-and-open-official-fanclub/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F153057-9goats-black-out-group-photo-for-draw.jpg&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic%2Fv4%2F5e%2Fba%2Fd4%2F5ebad414-4b60-31f0-4d3e-f505c3e1b715%2F1400CALLING_JKsample2.jpg%2F600x600bb.jpg&w=800&output=jpg"
 related_posts:
   - title: "Ta-rot Revive Classic Tracks with 'PSYCHO' / 'Tsurushi-nin' Digital Release"
     url: "https://vkchronicle.com/2026/09/ta-rot-revive-classic-tracks-with-psycho-tsurushi-nin-digita/"

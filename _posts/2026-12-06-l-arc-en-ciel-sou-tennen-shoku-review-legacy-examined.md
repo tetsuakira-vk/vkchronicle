@@ -4,7 +4,7 @@ title: "L'Arc~en~Ciel – Sou Tennen Shoku Review: Legacy Examined"
 date: 2026-12-06T18:35:07.093Z
 labels: ["Visual Kei", "Reviews", "New Releases", "Review", "L'Arc~en~Ciel", "Documentary", "Rock History"]
 source: "https://vk.gy/releases/larc-en-ciel/72995/sou-tennen-shoku-shokai-seisan-genteiban/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F183194-sou-tennen-shoku-picture.thumbnail.jpg&w=1200&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2F9ldkLpy1oBA%2Fmaxresdefault.jpg&w=1200&output=jpg"
 ---
 
 After more than three decades of defying categorization, L'Arc~en~Ciel have finally granted us the retrospective they've earned. Sou Tennen Shoku arrives in 2026 as a documentary that feels less like a farewell and more like a necessary reckoning—a band's honest examination of how they transformed from visual kei pioneers into something far larger and more complex than their genre ever intended.

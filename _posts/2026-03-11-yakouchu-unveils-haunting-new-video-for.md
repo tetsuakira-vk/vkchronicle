@@ -3,7 +3,7 @@ layout: post
 title: "Yakouchu Unveils Haunting New Video for \"adora\""
 date: 2026-03-11T15:48:07.385Z
 labels: ["Visual Kei", "News", "Music Video", "Yakouchu", "Single Release"]
-image: "https://vk.gy/images/173448--.jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fvkchronicle.com%2Fassets%2Fimages%2Fplaceholder.jpg&w=800&output=jpg"
 ---
 <p>Japanese Visual Kei act Yakouchu (夜光蟲) is back with fresh material, dropping a brand-new music video for their latest single "adora"—and it's already making waves across streaming platforms worldwide.</p>
 <p>The track marks another compelling addition to Yakouchu's discography, showcasing the band's signature blend of atmospheric soundscapes and dramatic Visual Kei aesthetics. For those newly discovering the group, Yakouchu has built a reputation for crafting introspective, moody compositions that balance delicate melodies with darker instrumental textures—a hallmark of the more experimental side of the VK scene.</p>

@@ -4,7 +4,7 @@ title: "XANVALA Unleashes Fourth Album CRITICAL"
 date: 2026-11-05T20:51:52.883Z
 labels: ["Visual Kei", "Album Release", "XANVALA", "News", "Japanese Rock"]
 source: "https://vk.gy/blog/xanvala-releases-4th-album-critical/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F182361-group-photo.jpg&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FFGGl-5zIBPM%2Fmaxresdefault.jpg&w=800&output=jpg"
 youtube_id: "FGGl-5zIBPM"
 related_posts:
   - title: "XANVALA's Tatsumi Celebrates Birthday with Hamamatsu Hometown Show"

@@ -4,7 +4,7 @@ title: "BUCK∞TICK – Sonzai riyuu Kai Review: Legacy Reborn"
 date: 2026-11-29T18:34:00.146Z
 labels: ["Visual Kei", "Reviews", "New Releases", "Album Review", "BUCK∞TICK", "Symphonic Visual Kei", "Experimental Rock"]
 source: "https://vk.gy/releases/buck-tick/72748/sonzai-riyuu-kai-kanzen-seisan-genteiban-a/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F181991-sonzai-riyuu-kai-picture.thumbnail.jpg&w=1200&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic221%2Fv4%2F72%2F9e%2F0c%2F729e0cef-3263-bf1c-a1d6-5e79f0f6ec30%2FVICL-79012.jpg%2F600x600bb.jpg&w=1200&output=jpg"
 ---
 
 After nearly four decades of artistic evolution, BUCK∞TICK refuses to become a museum piece. Sonzai riyuu Kai ("Reason for Existence") arrives as a statement that the godfathers of Visual Kei remain dangerously vital—not by chasing trends, but by deepening their signature sound into something simultaneously more avant-garde and more introspective than ever.

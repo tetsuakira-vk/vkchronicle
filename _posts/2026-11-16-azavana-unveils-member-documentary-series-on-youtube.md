@@ -4,7 +4,7 @@ title: "Azavana Unveils Member Documentary Series on YouTube"
 date: 2026-11-16T07:26:30.087Z
 labels: ["Visual Kei", "News", "Azavana", "Behind-the-Scenes", "YouTube"]
 source: "https://vk.gy/blog/azavana-launches-member-documentary-series-on-youtube/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F181813--.jpg&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fimg.youtube.com%2Fvi%2F9ZckzyMeZWk%2Fmaxresdefault.jpg&w=800&output=jpg"
 youtube_id: "9ZckzyMeZWk"
 related_posts:
   - title: "Azavana Release \"ALIVE,\" Weaving 5 Previous Singles Into One"

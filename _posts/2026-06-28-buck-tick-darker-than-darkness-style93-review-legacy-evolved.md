@@ -4,7 +4,7 @@ title: "BUCK∞TICK – darker than darkness -style93- Review: Legacy Evolved"
 date: 2026-06-28T10:00:14.252Z
 labels: ["Visual Kei", "Reviews", "New Releases", "Album Review", "BUCK∞TICK", "Industrial Rock", "Darkwave"]
 source: "https://vk.gy/releases/buck-tick/70615/darker-than-darkness-style93-kanzen-seisan-gentei-analog-ban/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F171215-photo.thumbnail.jpg&w=1200&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Flastfm.freetls.fastly.net%2Fi%2Fu%2Far0%2Fa692d8b2a74f46050295ea83cf9114ea.jpg&w=1200&output=jpg"
 ---
 
 When a band has been defining the Visual Kei landscape for over three decades, a new album isn't just a release—it's a cultural event. BUCK∞TICK's darker than darkness -style93- arrives in 2026 as proof that Sakurai Atsushi and company remain vital forces in a genre they helped pioneer, delivering a record that respects their legacy while refusing to rest on it.

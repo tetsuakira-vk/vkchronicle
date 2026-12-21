@@ -4,7 +4,7 @@ title: "VKDJ Returns for Vol.2 Visual Rock Streaming Party"
 date: 2026-09-23T08:01:52.499Z
 labels: ["Visual Kei", "News", "Live Streaming", "Visual Rock", "Community Event"]
 source: "https://vk.gy/blog/vkdj-vol-2-visual-rock-streaming-party-on-twitch/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F181305-picture.png&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fvkchronicle.com%2Fassets%2Fimages%2Fplaceholder.jpg&w=800&output=jpg"
 related_posts:
   - title: "Four Bands Launch \"Reiwa Sofubi\" Movement with Autumn Tour"
     url: "https://vkchronicle.com/2026/09/four-bands-launch-reiwa-sofubi-movement-with-autumn-tour/"

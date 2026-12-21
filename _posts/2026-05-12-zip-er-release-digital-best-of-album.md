@@ -4,7 +4,7 @@ title: "Zip.er Release Digital Best-Of Album"
 date: 2026-05-12T17:17:30.798Z
 labels: ["Visual Kei", "News", "Album Release", "Zip.er", "Digital Release"]
 source: "https://vk.gy/blog/zip-er-have-released-digital-best-of-album/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F175841-zip-er-multiple-people.jpg&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fvkchronicle.com%2Fassets%2Fimages%2Fplaceholder.jpg&w=800&output=jpg"
 related_posts:
   - title: "MUCC to Appear on いじくりROCKS! + Quest Live Plans"
     url: "https://vkchronicle.com/2026/05/mucc-to-appear-on-rocks-quest-live-plans/"

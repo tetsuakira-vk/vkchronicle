@@ -3,7 +3,7 @@ layout: post
 title: "MASKED 2026 Unveils 57 Visual Kei Vocalists in Epic Photoshoot"
 date: 2026-03-16T08:38:47.099Z
 labels: ["Visual Kei", "News", "Live Event", "Visual Kei Circuit", "Japan Tour", "Multi-Venue Festival"]
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F174304-flyer.jpg&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fvkchronicle.com%2Fassets%2Fimages%2Fplaceholder.jpg&w=800&output=jpg"
 ---
 <p>One of Japan's most anticipated visual kei festivals is back—and bigger than ever. MASKED 2026 has officially revealed its full lineup and released a stunning custom photoshoot featuring all 57 participating vocalists, giving fans an exclusive glimpse at the sheer scale of this year's event.</p>
 <p>Building on last year's successful inaugural run, MASKED 2026 expands dramatically across three Tokyo venues—Spotify O-EAST, Spotify O-WEST, and duo MUSIC EXCHANGE—over May 22nd and 23rd. The lineup reads like a who's who of the contemporary visual kei scene, blending established legends with rising acts that define where the genre is headed.</p>

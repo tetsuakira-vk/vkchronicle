@@ -3,7 +3,7 @@ layout: post
 title: "THE_PiTY. Say Goodbye to Drummer LEN as Band Enters New Chapter"
 date: 2026-03-12T08:20:01.036Z
 labels: ["Visual Kei", "News", "Band Changes", "THE_PiTY."]
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F166873-i-d-a-group-photo.jpg&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic211%2Fv4%2F3e%2F73%2F8c%2F3e738c90-bad8-4527-5f63-5c02ba4c444c%2F4550796223344_cover.jpg%2F600x600bb.jpg&w=800&output=jpg"
 ---
 <p>THE_PiTY. is moving forward as a three-piece. The Tokyo-based visual kei outfit announced this morning that drummer LEN (レン) will be departing the group effective April 1st, marking a significant shift for the band as they prepare for what comes next.</p>
 <p>For those unfamiliar with THE_PiTY., the group has established themselves within the visual kei scene with their theatrical aesthetic and dynamic sound. The departure of any core member is always a pivotal moment, but the band's official statement emphasizes continuity—the remaining three members are committed to carrying the project forward.</p>

@@ -4,7 +4,7 @@ title: "Henkaku WORKS Drop Anticipated Second Single"
 date: 2026-06-15T05:00:38.073Z
 labels: ["Visual Kei", "News", "Album Release", "Rock Opera", "Henkaku WORKS"]
 source: "https://vk.gy/blog/henkaku-works-2nd-single-now-on-sale/"
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fvk.gy%2Fimages%2F178410-photo.jpg&w=800&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic211%2Fv4%2F61%2Fce%2F80%2F61ce80db-fbfe-7ad0-8954-58639e908e1d%2F4550756754925_cover.jpg%2F600x600bb.jpg&w=800&output=jpg"
 related_review_url: "https://vkchronicle.com/2026/06/henkaku-works-anti-joy-review-paradox-provocation/"
 related_review_title: "Henkaku WORKS – ANTI JOY Review: Paradox & Provocation"
 related_posts:
