@@ -1,1 +1,51 @@
-[]
+[
+  {
+    "artist": "NICHE",
+    "title": "RESSENTIMENT",
+    "date": "6 Jan",
+    "image": "https://images.weserv.nl/?url=https%3A%2F%2Fst.cdjapan.co.jp%2Fpictures%2Fl%2F04%2F22%2FABT-1.jpg&w=120&output=jpg",
+    "url": "https://www.cdjapan.co.jp/product/ABT-1"
+  },
+  {
+    "artist": "Zeke Deux",
+    "title": "Zeke Deux III",
+    "date": "6 Jan",
+    "image": "https://images.weserv.nl/?url=https%3A%2F%2Fst.cdjapan.co.jp%2Fpictures%2Fl%2F10%2F30%2FSWZD-51.jpg&w=120&output=jpg",
+    "url": "https://www.cdjapan.co.jp/product/SWZD-51"
+  },
+  {
+    "artist": "Arlequin",
+    "title": "2026.09.06 Arlequin LIVE TOUR 2026 \"imagine\" at Zepp Haneda",
+    "date": "8 Jan",
+    "image": "https://images.weserv.nl/?url=https%3A%2F%2Flastfm.freetls.fastly.net%2Fi%2Fu%2Far0%2Faffa2a084b7c2418a99835dc214e5de8.jpg&w=120&output=jpg",
+    "url": "https://www.cdjapan.co.jp/product/ANMA-30"
+  },
+  {
+    "artist": "Caligari",
+    "title": "Lorem ipsum dolor sit amet,",
+    "date": "11 Jan",
+    "image": null,
+    "url": "https://www.cdjapan.co.jp/product/MSNB-170"
+  },
+  {
+    "artist": "Magistina Saga",
+    "title": "Waltz of Hollowever",
+    "date": "13 Jan",
+    "image": "https://images.weserv.nl/?url=https%3A%2F%2Fst.cdjapan.co.jp%2Fpictures%2Fl%2F08%2F34%2FSWMS-13.jpg&w=120&output=jpg",
+    "url": "https://www.cdjapan.co.jp/product/SWMS-13"
+  },
+  {
+    "artist": "ORSEAS",
+    "title": "AQUAISM 2",
+    "date": "20 Jan",
+    "image": null,
+    "url": "https://www.cdjapan.co.jp/product/BLML-55"
+  },
+  {
+    "artist": "DIR EN GREY",
+    "title": "MORTAL DOWNER AT TOKYO GARDEN THEATER 2026.07.18 - 07.19",
+    "date": "27 Jan",
+    "image": "https://images.weserv.nl/?url=https%3A%2F%2Fst.cdjapan.co.jp%2Fpictures%2Fl%2F08%2F41%2FSFBD-83.jpg&w=120&output=jpg",
+    "url": "https://www.cdjapan.co.jp/product/SFBD-83"
+  }
+]
