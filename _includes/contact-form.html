@@ -1,0 +1,137 @@
+{%- comment -%}
+  The site's one contact form. Sends through Web3Forms to the site inbox, with
+  the topic (and band, if given) in the email subject so messages arrive sorted.
+
+  {% include contact-form.html id="contact" topic="news" %}
+    id:    unique per page (default "contact")
+    topic: preselected topic: news, band, interview or other (default "news").
+           A ?topic= or ?band= in the page address overrides it.
+{%- endcomment -%}
+{%- assign fid = include.id | default: "contact" -%}
+{%- assign ftopic = include.topic | default: "news" -%}
+<form action="https://api.web3forms.com/submit" method="POST" id="{{ fid }}-form" class="cf-form" data-topic="{{ ftopic }}">
+  <input type="hidden" name="access_key" value="908029ae-f4be-4dbc-8e5d-8c63bbd1430c">
+  <input type="hidden" name="subject" value="VK Chronicle — Contact">
+  <input type="hidden" name="from_name" value="VK Chronicle website">
+  <input type="checkbox" name="botcheck" class="cf-botcheck" tabindex="-1" autocomplete="off">
+
+  <div class="cf-field">
+    <label for="{{ fid }}-topic" class="cf-label">What's it about?</label>
+    <select id="{{ fid }}-topic" name="topic" class="cf-input">
+      <option value="News to share">News to share: release, tour, MV, line-up</option>
+      <option value="Band missing or info wrong">Band missing or info wrong</option>
+      <option value="Interview or feature request">Interview or feature request</option>
+      <option value="Something else">Something else</option>
+    </select>
+  </div>
+
+  <div class="cf-row">
+    <div class="cf-field">
+      <label for="{{ fid }}-name" class="cf-label">Name</label>
+      <input type="text" id="{{ fid }}-name" name="name" required placeholder="Your name" class="cf-input">
+    </div>
+    <div class="cf-field">
+      <label for="{{ fid }}-email" class="cf-label">Email</label>
+      <input type="email" id="{{ fid }}-email" name="email" required placeholder="So we can reply" class="cf-input">
+    </div>
+  </div>
+
+  <div class="cf-row">
+    <div class="cf-field">
+      <label for="{{ fid }}-band" class="cf-label">Band or artist</label>
+      <input type="text" id="{{ fid }}-band" name="band" placeholder="Optional" class="cf-input">
+    </div>
+    <div class="cf-field">
+      <label for="{{ fid }}-link" class="cf-label">Link</label>
+      <input type="url" id="{{ fid }}-link" name="link" placeholder="Official announcement, site or socials" class="cf-input">
+    </div>
+  </div>
+
+  <div class="cf-field">
+    <label for="{{ fid }}-message" class="cf-label">Message</label>
+    <textarea id="{{ fid }}-message" name="message" required rows="6" class="cf-input" style="resize:vertical;"></textarea>
+  </div>
+
+  <button type="submit" class="cf-submit">Send</button>
+  <p class="cf-result" role="status" style="display:none;"></p>
+</form>
+
+{%- unless cf_styles_done %}
+{%- assign cf_styles_done = true %}
+<style>
+  .cf-form { display: flex; flex-direction: column; gap: 14px; }
+  .cf-row { display: flex; gap: 14px; flex-wrap: wrap; }
+  .cf-row .cf-field { flex: 1; min-width: 200px; }
+  .cf-field { display: flex; flex-direction: column; gap: 6px; }
+  .cf-label { font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(255,255,255,0.45); }
+  .cf-botcheck { display: none; }
+  .cf-input {
+    background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.12); border-radius: 8px;
+    color: #fff; font-family: 'Inter', sans-serif; font-size: 0.95rem; padding: 12px 14px;
+    transition: border-color 0.2s; width: 100%; box-sizing: border-box;
+  }
+  select.cf-input { appearance: auto; }
+  select.cf-input option { background: #141414; color: #fff; }
+  .cf-input::placeholder { color: rgba(255,255,255,0.25); }
+  .cf-input:focus { border-color: rgba(236,172,13,0.5); outline: none; }
+  .cf-submit {
+    align-self: flex-start; background: #ecac0d; border: none; border-radius: 8px; color: #0a0a0a;
+    cursor: pointer; font-family: 'Inter', sans-serif; font-size: 0.88rem; font-weight: 700;
+    letter-spacing: 0.04em; padding: 12px 28px; text-transform: uppercase; transition: opacity 0.2s;
+  }
+  .cf-submit:hover { opacity: 0.85; }
+  .cf-submit:disabled { opacity: 0.5; cursor: default; }
+  .cf-result { font-size: 0.9rem; padding: 12px 16px; border-radius: 8px; margin: 0; }
+  .cf-result.ok  { background: rgba(60,180,80,0.12); border: 1px solid rgba(60,180,80,0.3); color: #6ddc8b; }
+  .cf-result.err { background: rgba(220,60,60,0.12); border: 1px solid rgba(220,60,60,0.3); color: #f08080; }
+</style>
+{%- endunless %}
+
+<script>
+(function () {
+  var form = document.getElementById('{{ fid }}-form');
+  var topic = form.querySelector('select[name=topic]');
+  var band = form.querySelector('input[name=band]');
+  var msg = form.querySelector('textarea[name=message]');
+  var keys = { news: 0, band: 1, interview: 2, other: 3 };
+  var hints = [
+    "What's happening and when? Dates, venues, release details. A press photo link helps too.",
+    'Which band is missing, or what needs fixing on their page?',
+    'Who, and what would you like to talk about?',
+    "What's on your mind?"
+  ];
+  var params = new URLSearchParams(location.search);
+  var start = params.get('topic') || form.dataset.topic;
+  if (start in keys) topic.selectedIndex = keys[start];
+  if (params.get('band') && !band.value) band.value = params.get('band');
+  function hint() { msg.placeholder = hints[topic.selectedIndex]; }
+  topic.addEventListener('change', hint);
+  hint();
+
+  form.addEventListener('submit', async function (e) {
+    e.preventDefault();
+    var btn = form.querySelector('.cf-submit');
+    var result = form.querySelector('.cf-result');
+    form.querySelector('input[name=subject]').value =
+      'VK Chronicle — ' + topic.value + (band.value.trim() ? ': ' + band.value.trim() : '');
+    btn.disabled = true;
+    btn.textContent = 'Sending…';
+    try {
+      var res = await fetch('https://api.web3forms.com/submit', { method: 'POST', body: new FormData(form) });
+      var data = await res.json();
+      if (!data.success) throw new Error(data.message);
+      result.className = 'cf-result ok';
+      result.textContent = "Sent, thanks! We read everything and reply when we can.";
+      form.reset();
+      if (start in keys) topic.selectedIndex = keys[start];
+      hint();
+    } catch (err) {
+      result.className = 'cf-result err';
+      result.textContent = 'Something went wrong. Please try again.';
+    }
+    result.style.display = 'block';
+    btn.disabled = false;
+    btn.textContent = 'Send';
+  });
+})();
+</script>

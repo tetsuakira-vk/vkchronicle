@@ -584,6 +584,8 @@ img { max-width: 100%; height: auto; display: block; }
   transition: border-color 0.2s, color 0.2s;
 }
 .band-link-btn:hover { border-color: var(--accent-border); color: var(--accent); text-decoration: none; }
+.band-contact { margin-top: 2em; font-size: 0.9rem; color: var(--text-muted); }
+.band-contact a { color: var(--accent); }
 .band-back { margin-top: 2.5em; font-size: 0.85rem; }
 .band-back a { color: var(--text-faint); }
 .band-back a:hover { color: var(--accent); }

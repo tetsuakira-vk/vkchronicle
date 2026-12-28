@@ -156,29 +156,9 @@ image: /assets/images/placeholder.jpg
   </div>
 
   <div class="bd-form-section">
-    <h2>Band missing or info incorrect?</h2>
-    <p>Let us know and we'll get it sorted.</p>
-    <form action="https://api.web3forms.com/submit" method="POST" id="bands-contact-form" style="display:flex; flex-direction:column; gap:14px;">
-      <input type="hidden" name="access_key" value="908029ae-f4be-4dbc-8e5d-8c63bbd1430c">
-      <input type="hidden" name="subject" value="VK Chronicle — Band Directory Feedback">
-      <input type="hidden" name="redirect" value="false">
-      <div class="bd-row">
-        <div class="bd-field">
-          <label for="bd-name" class="bd-label">Name</label>
-          <input type="text" id="bd-name" name="name" placeholder="Your name" class="cf-input">
-        </div>
-        <div class="bd-field">
-          <label for="bd-email" class="bd-label">Email</label>
-          <input type="email" id="bd-email" name="email" placeholder="your@email.com" class="cf-input">
-        </div>
-      </div>
-      <div class="bd-field">
-        <label for="bd-message" class="bd-label">Message</label>
-        <textarea id="bd-message" name="message" required placeholder="Which band is missing, or what needs fixing?" rows="4" class="cf-input" style="resize:vertical;"></textarea>
-      </div>
-      <button type="submit" class="cf-submit">Send</button>
-      <p id="bd-result" style="display:none; font-size:0.88rem; padding:10px 14px; border-radius:8px;"></p>
-    </form>
+    <h2>Band missing, info wrong, or news to share?</h2>
+    <p>Let us know and we'll get it sorted. Bands and labels: send us your releases, tours and announcements too.</p>
+    {% include contact-form.html id="bands" topic="band" %}
   </div>
 
 </div>
@@ -254,27 +234,4 @@ image: /assets/images/placeholder.jpg
 
   updateCount();
 })();
-</script>
-
-<script>
-  document.getElementById('bands-contact-form').addEventListener('submit', async function(e) {
-    e.preventDefault();
-    var btn = this.querySelector('.cf-submit');
-    var result = document.getElementById('bd-result');
-    btn.disabled = true; btn.textContent = 'Sending…';
-    try {
-      var res = await fetch('https://api.web3forms.com/submit', { method: 'POST', body: new FormData(this) });
-      var data = await res.json();
-      result.style.display = 'block';
-      if (data.success) {
-        result.style.cssText = 'display:block;background:rgba(60,180,80,0.12);border:1px solid rgba(60,180,80,0.3);color:#6ddc8b;font-size:0.88rem;padding:10px 14px;border-radius:8px;';
-        result.textContent = 'Thanks — we\'ll look into it!';
-        this.reset();
-      } else { throw new Error(); }
-    } catch(e) {
-      result.style.cssText = 'display:block;background:rgba(220,60,60,0.12);border:1px solid rgba(220,60,60,0.3);color:#f08080;font-size:0.88rem;padding:10px 14px;border-radius:8px;';
-      result.textContent = 'Something went wrong — please try again.';
-    }
-    btn.disabled = false; btn.textContent = 'Send';
-  });
 </script>
