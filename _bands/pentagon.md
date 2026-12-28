@@ -2,7 +2,6 @@
 layout: band
 name: "Pentagon"
 title: "Pentagon"
-photo: "https://vk.gy/images/25228-pentagon-group-photo.jpg"
 tags: ["visual kei","oshare kei"]
 lastfm_slug: "Pentagon"
 cdjapan_url: "https://www.cdjapan.co.jp/searches?term.artist_name_search=Pentagon&genre=JPOP&subgenre_id=VK"
@@ -13,7 +12,6 @@ top_albums:
   - "MANTRA"
   - "Hankou Seimei"
 status: "disbanded"
-wiki_photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/5-gon_cyclic_01.svg/330px-5-gon_cyclic_01.svg.png"
 discography:
   - title: "ICO 〜霧の中の旋律〜"
     type: "album"

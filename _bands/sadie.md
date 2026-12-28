@@ -2,7 +2,7 @@
 layout: band
 name: "Sadie"
 title: "Sadie"
-photo: "https://vk.gy/images/173881-sadie-group-photo.medium.jpg"
+photo: "https://www.club-zy.com/s3/skiyaki/uploads/ckeditor/pictures/901763/content_ph5shot_PANDRA.jpg"
 tags: ["visual kei","koteosa kei","loud kei","metal"]
 lastfm_slug: "Sadie"
 cdjapan_url: "https://www.cdjapan.co.jp/searches?term.artist_name_search=Sadie&genre=JPOP&subgenre_id=VK"

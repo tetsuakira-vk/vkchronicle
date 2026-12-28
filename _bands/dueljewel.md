@@ -2,7 +2,7 @@
 layout: band
 name: "DuelJewel"
 title: "DuelJewel"
-photo: "https://vk.gy/artists/dueljewel/main.jpg"
+photo: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/50/2b/82/502b82db-5062-dae6-5857-2b6c11765fe5/dj.rapngcie.jpg/600x600bb.jpg"
 tags: ["visual kei"]
 lastfm_slug: "DuelJewel"
 cdjapan_url: "https://www.cdjapan.co.jp/searches?term.artist_name_search=DuelJewel&genre=JPOP&subgenre_id=VK"
