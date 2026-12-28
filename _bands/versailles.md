@@ -17,7 +17,6 @@ top_tracks:
   - "Masquerade"
   - "Noble"
 status: "semi-active"
-wiki_photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Versailles-Chateau-Jardins02.jpg/330px-Versailles-Chateau-Jardins02.jpg"
 discography:
   - title: "Lyrical Sympathy"
     type: "ep"

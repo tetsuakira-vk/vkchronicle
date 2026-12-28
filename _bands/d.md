@@ -13,7 +13,6 @@ top_albums:
   - "SCHWARTZWALD no Kemono"
   - "REVENANT"
 status: "paused"
-wiki_photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Latin_letter_D.svg/330px-Latin_letter_D.svg.png"
 discography:
   - title: "NEW BLOOD"
     type: "ep"

@@ -13,7 +13,6 @@ top_albums:
   - "YOU"
   - "AN ETERNITY / FLOWER OF ROMANCE"
 status: "paused"
-wiki_photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/WLA_metmuseum_Venus_and_Adonis_by_Peter_Paul_Rubens.jpg/330px-WLA_metmuseum_Venus_and_Adonis_by_Peter_Paul_Rubens.jpg"
 discography:
   - title: "東京ストリッパー"
     type: "ep"

@@ -13,7 +13,6 @@ top_albums:
   - "BATMAN"
   - "EXPLODE -02-"
 status: "active"
-wiki_photo: "https://upload.wikimedia.org/wikipedia/commons/2/23/Monkey_Bizniz_Drama_Queen.jpg"
 discography:
   - title: "Fetish"
     type: "album"

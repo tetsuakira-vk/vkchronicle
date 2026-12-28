@@ -13,7 +13,6 @@ top_albums:
   - "Kuon"
   - "Labyrinth"
 status: "active"
-wiki_photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Henry_Fuseli_%281741%E2%80%931825%29%2C_The_Nightmare%2C_1781.jpg/330px-Henry_Fuseli_%281741%E2%80%931825%29%2C_The_Nightmare%2C_1781.jpg"
 discography:
   - title: "アウトロー"
     type: "ep"

@@ -13,7 +13,6 @@ top_albums:
   - "CIRCLE"
   - "[evolve]"
 status: "active"
-wiki_photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Salvatorangelo_Spano_RAS.jpg/330px-Salvatorangelo_Spano_RAS.jpg"
 discography:
   - title: "THE FREAK SHOW"
     type: "ep"

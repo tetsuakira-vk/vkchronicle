@@ -2,29 +2,20 @@
 layout: band
 name: "Pentagon"
 title: "Pentagon"
-tags: ["visual kei","oshare kei"]
-lastfm_slug: "Pentagon"
+tags: ["visual kei"]
+lastfm_slug: "ペンタゴン"
 cdjapan_url: "https://www.cdjapan.co.jp/searches?term.artist_name_search=Pentagon&genre=JPOP&subgenre_id=VK"
 top_albums:
-  - "Yume kara Sameta Hi"
   - "CULTURE SHOCK"
-  - "Saikou"
   - "MANTRA"
-  - "Hankou Seimei"
 status: "disbanded"
-discography:
-  - title: "ICO 〜霧の中の旋律〜"
-    type: "album"
-    year: 2002
-    mbid: "7b6d9a99-a5ef-338f-b3b5-e8cf9acfa26b"
+formed: "2014"
 ---
 
-# Pentagon Band Bio
+Pentagon (ペンタゴン) were a five-piece visual kei band that grew out of a limited-time unit. Vocalist Chizuru and bassist Minpha started Call Me... as a two-member project, with guitarist Taku and drummer Atsuki playing alongside them. On 13 December 2014 Taku and Atsuki became full members and guitarist Yutori joined, and Pentagon took shape.
 
-Pentagon's defining characteristic was their mastery of oshare kei's most infectious, hook-driven sensibilities—crafting melodies so immediate and arrangement so pristine that they bridged the gap between underground Visual Kei theatricality and mainstream Japanese rock accessibility. Formed in 2002, Pentagon emerged from the Tokyo scene at a pivotal moment when Visual Kei was fragmenting into increasingly specialized micro-genres, and they positioned themselves as uncompromising pop-craftsmen within the visual framework rather than gothic or experimental extremists.
+The band released their debut album, *Call Me*, in February 2015, followed on 29 April 2015 by their first single, "Shōnen Waltz". Later singles included "MANTRA", released in three editions in July 2018, and "CULTURE SHOCK" in January 2019, which they took on tour.
 
-The band's sole album, *ICO 〜Kiri no Naka no Senritsu〜* (ICO: A Melody in the Mist), crystallized their artistic vision with remarkable clarity for a debut full-length. Released during the mid-2000s oshare kei boom when bands like the GazettE and Miyavi were redefining the genre's commercial potential, Pentagon's work stood apart through its emphasis on architectural songwriting and crystalline production. The album demonstrated that Visual Kei could achieve accessibility without sacrificing artistic identity—a lesson that would influence the scene's trajectory as it continued diversifying into the 2010s.
+On 24 July 2019 Pentagon announced they would end their activities in February 2020. The members said the decision wasn't down to musical differences, health problems or conflict within the band; Chizuru explained that he had first raised the idea in 2017. Former members went on to form SUGAR IN THE CLOSET with ex-members of TRNTY D:CODE, releasing a debut album in 2022.
 
-Though their recorded output remains limited, Pentagon's contribution to VK discourse extended beyond mere discography. They represented a particular philosophy during a crucial transitional period: that visual presentation and musical substance operated on equal planes, and that oshare kei could be both commercially viable and critically serious. Their carefully constructed aesthetic—meticulous in both visual presentation and sonic detail—influenced how subsequent bands approached the intersection of accessibility and artistic credibility within the underground.
-
-The band's trajectory reflected broader industry pressures on mid-tier Visual Kei acts during the mid-to-late 2000s, when streaming was nascent, physical sales were consolidating around superstar acts, and smaller groups struggled with sustainability. Pentagon's disbandment marked another chapter in the era's attrition, yet their legacy persists among collectors and historians tracking oshare kei's evolution. For fans exploring the genre's landscape, *ICO* remains essential listening—a snapshot of how Visual Kei bands balanced commercial ambition with underground authenticity during one of the scene's most dynamic periods. Pentagon may no longer perform, but their work endures as proof that even brief, focused career arcs can leave meaningful impressions on a genre's artistic DNA.
+**Line-up:** Chizuru (千吊, vocals), Taku (拓, guitar), Yutori (ゆとり, guitar), Minpha (眠花, bass), Atsuki (篤輝, drums).
