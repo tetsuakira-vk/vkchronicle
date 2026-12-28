@@ -66,8 +66,10 @@ defaults:
       layout: post
 
 # Social / SEO
-twitter:
-  username: vkchronicle
+social:
+  name: VK Chronicle
+  links:
+    - https://www.instagram.com/vkchronicle/
 logo: /favicon.png
 
 # Feed

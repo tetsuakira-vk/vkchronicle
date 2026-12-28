@@ -9,6 +9,7 @@ image: /assets/images/placeholder.jpg
   <h1 style="font-family:'Playfair Display',serif; color:#fff; font-size:2rem; margin-bottom:16px;">About VK Chronicle</h1>
   <p>VK Chronicle is an English-language news and review site dedicated to Visual Kei — the Japanese rock movement defined by theatrical makeup, elaborate costumes, and powerful music.</p>
   <p>We cover new releases, tour dates, band profiles, and album reviews, all written for Western fans who want to stay connected to the scene.</p>
+  <p>Follow us on Instagram at <a href="https://www.instagram.com/vkchronicle/" rel="me noopener" target="_blank">@vkchronicle</a> for the day's news stories in your feed.</p>
   <h2 style="font-family:'Playfair Display',serif; color:#fff; font-size:1.4rem; margin:32px 0 12px;">Contact</h2>
   <p style="color:rgba(255,255,255,0.6); margin-bottom:24px;">Got a tip, a band recommendation, or just want to say hi? Drop us a message.</p>
 
