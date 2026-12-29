@@ -48,12 +48,18 @@ discography:
     type: "album"
     year: 2014
     mbid: "492d0e6d-6f2e-4519-8b22-16f01afacd41"
+bio_sources: "ja.wikipedia"
+bio_written: "2026-12-29"
 ---
 
-Deathgaze's sonic assault lies in their refusal to soften the edges of visual kei—where many bands in the scene prioritized melody and atmosphere, they weaponized distortion and primal aggression, creating a sound that felt genuinely dangerous within Japan's often ornamental rock underground. Formed in July 2003 in Nagoya, the band crystallized around founding members Ai (vocals/bass) and Naoki (drums), building their early identity on harsh electronics and metallic fury that separated them from their more symphonic contemporaries.
+Deathgaze (written in Japanese as デスゲイズ) is a Japanese visual kei metal band formed in Nagoya in July 2003. The original lineup had four members: Hazuki on screaming vocals, Kanna on high guitar, a bassist who would later take the name Ai, and Naoki on drums. Hazuki later became the vocalist of lynch.
 
-The band's trajectory reveals a consistent evolution toward precision and sonic depth. Their 2006 debut, genocide and mass murder, established their brutal aesthetic, but it was AWAKE -evoke the urge- (2008) that proved Deathgaze could channel their chaos into structured compositions without sacrificing intensity. By THE CONTINUATION (2009), the classic lineup was solidifying—guitarist Takaki and bassist Kosuke had joined, with Ai transitioning fully to vocals, and the band achieved a rare balance between accessibility and uncompromising heaviness. BLISS OUT (2010) pushed further into atmospheric territory, suggesting they could inhabit darker emotional spaces rather than relying solely on volume. Subsequent releases like CREATURE (2012) and their ambitious double album DECADE/DECADE II (2013) demonstrated compositional maturity, culminating in the conceptual complexity of ENIGMA (2014).
+The band's early years brought many changes. Hazuki left in 2004, and Kanna followed that September. Sou joined as the second vocalist and Naoto as the second guitarist, and the band resumed activity under the new spelling "deathgaze". In December 2006 a one-man show was announced at Nagoya Bottom Line. Shortly before it, Sou hinted at his departure on his blog and disappeared. The show went ahead without a vocalist, and the band went on a two-year hiatus.
 
-Within visual kei's ecosystem, Deathgaze occupied vital territory alongside bands like lynch.—they proved the genre could sustain genuine metal credibility without abandoning the visual and theatrical elements core to the scene's identity. Their influence on "loud kei" cannot be overstated; they legitimized aggression as a valid emotional language within a community often dismissed as purely aesthetic. For Japanese rock broadly, they represented Nagoya's alternative metal lineage, carrying forward the region's harder edge into the modern era.
+Deathgaze returned in 2008 under the spelling DEATHGAZE. The bassist changed his name to Ai and became the third vocalist, and Kosuke joined on bass. Naoto left after the show at Takadanobaba AREA on 26 April 2009. Takaki joined as a support guitarist and became an official member at OSAKA RUIDO on 5 December 2009. That completed the lineup of Ai (vocals, guitar and band leader), Takaki (guitar), Kosuke (bass) and Naoki (drums).
 
-Though officially paused since 2014, Deathgaze's catalog remains essential listening for anyone seeking visual kei that actually lives up to its heavier nomenclature. Their twelve-year run produced some of the genre's most uncompromising work—albums that aged better than countless trends that dominated the same years. They still matter because they never compromised their vision for accessibility, and that integrity is precisely what endures.
+In 2013 the band celebrated its tenth anniversary and set up its fan club, CREATURS. In July it released a best album and carried out its first overseas tour, covering nine cities in seven European countries.
+
+In 2014 Deathgaze announced an indefinite hiatus, to follow shows on 2 October and 23 December.
+
+The band has since become active again in small ways. On 13 October 2023, all 17 singles and albums released between 2008 and 2014 became available on streaming subscription services. To mark the twentieth anniversary of the band's formation, Deathgaze came back for two days only with the one-man shows "DEATH NIGHT 2023", held on 22 and 23 December 2023.

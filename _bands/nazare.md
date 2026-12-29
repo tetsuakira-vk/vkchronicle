@@ -41,8 +41,14 @@ discography:
     type: "ep"
     year: 2024
     mbid: "9d721c82-a5e3-43c1-ab73-118a93efb4f0"
+bio_sources: "ja.wikipedia, vkchronicle news"
+bio_written: "2026-12-29"
 ---
 
-NAZARE emerged as a notable entry in Japan's visual kei hard rock landscape, bringing a heavier edge to the genre's theatrical aesthetic. The band carved out their identity by blending the visual spectacle and dramatic presentation characteristic of visual kei with the raw power and guitar-driven sound of hard rock and classic rock influences. This fusion set them apart from some of their peers who leaned more heavily toward metal or alternative rock, positioning NAZARE as a bridge between traditional hard rock sensibilities and the visual kei movement's emphasis on striking imagery and performance.
+NAZARE is a Japanese visual kei act whose recorded output runs from 2019 to 2022. The band is now listed as disbanded.
 
-Releases such as the album 荊海 (2019), NEMOPHILA (2020) and COMMON ERA (2022) showed that heavier side, and the band returned to their debut in 2024 with 荊海-RE:BIBLE-. Through their music and visual presentation, NAZARE contributed to the diversity of the visual kei scene, proving that the genre's boundaries were expansive enough to accommodate acts who prioritized classic rock grooves and hard-hitting instrumentation alongside the movement's more avant-garde elements. Their work remains a testament to the genre's capacity for artistic range during its most creatively fertile period.
+Their discography begins with the 2019 album 荊海, followed by NEMOPHILA in 2020. In 2021 they released 災禍論 (Orchestra Instrumental Ver.) / 「終わりの未来」 (Remix), along with BEFORE COMMON ERA. Their latest listed album is COMMON ERA, from 2022.
+
+One member, known as 妖 (Yō), is named among the artists who play the eight-string guitar. This is an acoustic or electric guitar with two extra low strings added to the standard six.
+
+For anyone discovering NAZARE now, the albums above are the place to start.

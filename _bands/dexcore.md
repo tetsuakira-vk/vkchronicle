@@ -33,14 +33,14 @@ discography:
     type: "album"
     year: 2025
     mbid: "ae11489d-6df3-4a11-8134-732dc0ee1daa"
+bio_sources: "ja.wikipedia, musicbrainz, vkchronicle news"
+bio_written: "2026-12-29"
 ---
 
-DEXCORE stands as one of visual kei's most uncompromising metalcore acts, built on the foundation of raw intensity rather than the genre's typical aesthetic compromise. Formed in Nagoya in 2016 by Naoki, the drummer from deathcore pioneers DEATHGAZE, the band arrived fully committed to marriage of visual presentation with genuinely heavy instrumentation—no softening the blow for accessibility. They made their public debut at Visuttoke!!Festtoke!!2016 that October, immediately establishing themselves as a force within the louder reaches of the VK underground.
+DEXCORE are a Japanese visual kei band who are still active and are marking their tenth anniversary in 2026.
 
-What set DEXCORE apart from the outset was their boldness in rejecting the melodic deathcore formula that had begun dominating the scene. Instead, they embraced a more abrasive, breakdown-heavy approach while maintaining the theatrical visual identity that defines visual kei. Their 2017 debut 「月9コア」 announced these intentions clearly, arriving as a collection that refused to compromise between beauty and brutality. The album's weekly rollout via YouTube—ten tracks released methodically across spring 2017—became a calling card of their DIY ethos and built early momentum with Western fans hungry for unpolished extremity.
+The band's lineup has changed several times over the years. Vocalist 架神 has been with the group since 2016 and is the longest-serving member listed. Drummer Naoki (直樹) was also part of the band from 2016 to 2020. Bass has been the most frequently changing position. Tetsu played bass in 2016 and 2017, and 澄 took over in 2017 and stayed until 2020. 会 played bass from 2021 to 2022, and 澄 returned to the role in 2023, which is where the band stands today. On guitar, haku played from 2017 to 2019 before 梦斗 joined in 2019 and continues with the band. Reiji took over the drums in 2020 and remained until 2022.
 
-The band's evolution grew more textured across subsequent releases. 2020's *METEMPSYCHOSIS.* represented a maturation in songwriting, layering complexity beneath the assault while maintaining their signature heaviness. By 2021's *-18-*, DEXCORE had refined their ability to balance atmospheric passages with devastatingly effective riff work, proving they weren't merely a one-note exercise in volume. This progression demonstrated technical growth without sacrificing the visceral impact that made them compelling in the first place.
+DEXCORE have released four albums. 「月9コア」 came out in 2017, followed by METEMPSYCHOSIS. in 2020 and -18- in 2021. Their most recent album, WE WERE HERE, was released in 2025.
 
-Within the broader visual kei landscape, DEXCORE occupy crucial cultural real estate. They represent a refusal to dilute Japanese metalcore for Western crossover appeal, instead building a dedicated international fanbase precisely because of their uncompromising approach. In an era where "loud kei" has become an increasingly defined subgenre, they remain among its most vital practitioners, refusing the melodic softening that often accompanies mainstream push.
-
-The band's 2025 return with *WE WERE HERE* reaffirms their relevance and commitment after years of output. DEXCORE continues to matter because they've never pretended to be anything other than what they are: a visual kei band that genuinely loves heavy music, built for stages where intensity matters more than accessibility. That unwavering conviction remains their greatest asset.
+In September 2026, the band announced plans to end the year with a pair of extra headline shows in Japan's major metropolitan regions. These December dates follow the band's celebrations of ten years in the visual kei scene this October.

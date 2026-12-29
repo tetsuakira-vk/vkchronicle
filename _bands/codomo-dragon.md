@@ -90,12 +90,16 @@ discography:
     type: "album"
     year: 2017
     mbid: "9d64a66e-609e-4086-abc5-359a99162c8c"
+bio_sources: "wikipedia, ja.wikipedia"
+bio_written: "2026-12-29"
 ---
 
-Codomo Dragon emerged from Tokyo's underground scene in 2010 with a disarmingly raw formula: visceral hardcore energy wrapped in visual kei's theatrical presentation, creating what fans would come to recognize as distinctly their own sound. Led by vocalist Hayato, guitarist Yume, bassist meN-meN, and drummer Chamu, the band immediately distinguished themselves by refusing the polished aesthetics many of their contemporaries pursued, instead channeling genuine emotional turbulence through distorted guitars and uncompromising vocal delivery. This willingness to embrace chaos rather than conceal it became their signature.
+Codomo Dragon (コドモドラゴン) is a Japanese visual kei rock band formed in Tokyo in April 2010. They began performing in November of that year. The band's name is a coined word combining the ideas of "child," "drug" and "sound." They work under the themes "New Age," "New Culture" and "New Standard," and favour a musical style not bound by fixed ideas.
 
-The band's early recordings established their foundation in digital rock and hardcore sensibilities, but it was their evolution through releases like 2012's LOUD&PEACE and 2014's THE FACES that revealed Codomo Dragon's sophisticated songwriting beneath the aggression. Rather than softening their approach, they deepened it—layering complexity into compositions that could sustain both the intensity of live performance and intimate studio production. This progression demonstrated they weren't merely a reaction against mainstream visual kei but a thoughtful artistic entity developing a coherent identity.
+The current lineup is Hayato on vocals, Yume on guitar, meN-meN on bass and Chamu on drums. Hayato, who is from Odawara in Kanagawa Prefecture, writes all of the band's lyrics and also handles much of the composing. Yume comes from Sano in Tochigi Prefecture. meN-meN and Chamu both come from Kumagaya in Saitama Prefecture and were classmates at junior high school. Guitarist Kana was also in the original lineup.
 
-Within the broader context of contemporary Japanese rock, Codomo Dragon occupies crucial cultural territory. They arrived at a moment when visual kei was fragmenting into increasingly niche expressions, and their embrace of menhera kei sensibilities—channeling mental anguish and psychological vulnerability through unpolished, sometimes abrasive sound—resonated with a generation seeking authenticity over fantasy. They've become touchstones for younger bands exploring how visual presentation could complement rather than mask emotional rawness, proving that the genre's theatrical roots need not contradict sincerity.
+In November 2013, the band signed an artist contract with Beforest Co., Ltd. Their music is released through the company's label division, B.P.RECORDS. On November 25, 2015, they released the single "Family Party" in collaboration with the bands Kiryu and Royz.
 
-Their 2017 album MAJESTIC consolidated over half a decade of artistic refinement, showcasing a band comfortable with their contradictions: beautiful yet brutal, carefully constructed yet seemingly spontaneous. Now signed with B.P Records and maintaining steady activity, Codomo Dragon continues mattering because they've never compromised the core philosophy that made them essential. In an era where visual kei constantly negotiates between heritage and reinvention, they've carved out a space where intensity and introspection aren't opposing forces but complementary ones. For Western fans discovering contemporary Japanese rock beyond the mainstream, they represent exactly what makes the scene endlessly vital: uncompromising artists creating work that feels urgently necessary rather than merely aesthetically impressive.
+On January 3, 2018, Kana was reported missing, and he left the band afterwards. Codomo Dragon have continued as a four-piece. On March 13, 2019, they released the album Tegura Magura in two editions.
+
+Codomo Dragon remain active.

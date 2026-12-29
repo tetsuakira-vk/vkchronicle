@@ -38,8 +38,16 @@ discography:
     type: "album"
     year: 2013
     mbid: "4e71d543-cdc0-462a-b3f2-23dc4b30d9ad"
+bio_sources: "ja.wikipedia"
+bio_written: "2026-12-29"
 ---
 
-Megaromania emerged as a notable presence within Japan's visual kei scene, establishing themselves as practitioners of the genre's theatrical and musically ambitious traditions. The band exemplified visual kei's core aesthetic—combining striking visual presentation with energetic rock compositions—while contributing to the broader j-rock landscape of their era. Their formation and evolution reflected the genre's emphasis on artistic experimentation and visual storytelling, positioning them among the diverse acts that populated the visual kei underground and mainstream crossover circuits.
+Megaromania were a five-piece visual kei heavy metal band who debuted in 2008 on UNDER CODE PRODUCTION. They formed in March 2008 around vocalist Sui and guitarist Misery, who had both played in Metis Gretel, an indie visual kei band active in the Kanto region from 2004 to 2008. The band's concept was "the aesthetics of creation." Bassist Hyoga, guitarist Chikage and drummer Leda joined afterwards. Under KISAKI's UNDER CODE PRODUCTION, they began playing live on June 1, 2008.
 
-The band gained recognition through their dynamic musical output, with tracks like "Clear Flora" and "AURORA-destinies of world-" showcasing their ability to craft compelling rock compositions that balanced melodic accessibility with the genre's characteristic intensity. These songs demonstrated Megaromania's capacity for both atmospheric arrangement and powerful vocal delivery, resonating with the visual kei fanbase. Through their work, they contributed to the visual kei scene's cultural significance during a period when the genre was known for fostering experimental sounds and visually distinctive performances that pushed conventional rock music boundaries in Japan.
+The name Megaromania means "megalomania" or "delusions of grandeur." Sui said he wanted to create a mysterious feeling, making the unreal seem real and turning something far removed from reality into reality itself. The name also came from "Megaromania," a song by Syndrome, one of KISAKI's bands, and the band took it with KISAKI's permission.
+
+Leda left in March 2010. Yushi, who had been working as the band's support drummer, joined in January 2011. The lineup was Sui, Misery, Chikage, Hyoga and Yushi.
+
+Their albums were Birth of an「Idea」(Type-Art) (2008), Prophetic Faction-the Universe- (2009), Oblivious (2010), Quintessence Voyage (2011), Artistical Glint (2012) and Megaromania〜TYPE:A〜 (2013). They also toured Europe in 2012.
+
+Megaromania disbanded on July 31, 2013, their fifth anniversary, with a one-man show at Shibuya O-EAST. Sui, Misery and Yushi then joined KISAKI's band Rin "Dai-ni shō." Since that band went on hiatus, Sui has worked as the solo artist Sui, ran the solo project David, and sings in the visual kei band CULA. Megaromania returned for a one-day reunion show at Takadanobaba CLUB PHASE on November 11, 2017.

@@ -10,12 +10,18 @@ top_albums:
   - "MANTRA"
 status: "disbanded"
 formed: "2014"
+bio_sources: "wikipedia, ja.wikipedia, musicbrainz"
+bio_written: "2026-12-29"
 ---
 
-Pentagon (ペンタゴン) were a five-piece visual kei band that grew out of a limited-time unit. Vocalist Chizuru and bassist Minpha started Call Me... as a two-member project, with guitarist Taku and drummer Atsuki playing alongside them. On 13 December 2014 Taku and Atsuki became full members and guitarist Yutori joined, and Pentagon took shape.
+Pentagon (ペンタゴン) is a Japanese visual kei rock band. Its lineup was Chizuru (千吊) on vocals, Taku (拓) and Yutori (ゆとり) on guitar, Minpha (眠花) on bass, and Atsuki (篤輝) on drums.
 
-The band released their debut album, *Call Me*, in February 2015, followed on 29 April 2015 by their first single, "Shōnen Waltz". Later singles included "MANTRA", released in three editions in July 2018, and "CULTURE SHOCK" in January 2019, which they took on tour.
+The band grew out of Call Me, a unit Chizuru and Minpha started in 2014. According to the band's story, the group's mascot, a rabbit doll named "Pentagon," awoke when Call Me ended. In January 2015, Yutori, Taku and Atsuki joined and the band took the name Pentagon.
 
-On 24 July 2019 Pentagon announced they would end their activities in February 2020. The members said the decision wasn't down to musical differences, health problems or conflict within the band; Chizuru explained that he had first raised the idea in 2017. Former members went on to form SUGAR IN THE CLOSET with ex-members of TRNTY D:CODE, releasing a debut album in 2022.
+Pentagon's concept is dark fantasy, a blend of horror and fantasy. It is presented as the dream world seen by the stuffed rabbit that Minpha holds.
 
-**Line-up:** Chizuru (千吊, vocals), Taku (拓, guitar), Yutori (ゆとり, guitar), Minpha (眠花, bass), Atsuki (篤輝, drums).
+Their debut album, Call Me, came out in February 2015. Their debut single, "Shōnen Waltz," followed on April 29, 2015.
+
+Away from the band, Chizuru appeared in the musical "Christmas Carol" at Tokyo Kinema Club from December 12 to 16, 2018, playing the role of Tony Baker. Taku's older brother is Yūu Midorikawa, vocalist of the visual kei band 0.1g no Gosan.
+
+On July 24, 2019, Pentagon announced that they would end their activities in February 2020, and the band has since disbanded.

@@ -102,8 +102,16 @@ discography:
     type: "ep"
     year: 2020
     mbid: "e03ab7de-9f9a-4cd1-ab45-ac4c90f6b805"
+bio_sources: "ja.wikipedia, musicbrainz"
+bio_written: "2026-12-29"
 ---
 
-KRA is a Japanese visual kei band that emerged within the distinctive landscape of Japan's alternative rock and visual kei scenes. The group represents the theatrical and experimental side of visual kei, blending heavy instrumentation with dramatic visual aesthetics that are characteristic of the genre. Their musical approach combines elements of hard rock and j-rock with the avant-garde presentation that defines visual kei culture, creating a sound that appeals to both dedicated fans of the underground visual kei movement and broader j-rock audiences.
+Kra is a Japanese visual kei rock band signed to PS COMPANY. They formed in September 2001 with a "fancy & marchen pop" concept, and both their songs and their look were flashy and cute. They now call their style "fancy & marchen rock," and their songs range from pop to dark rock.
 
-The band gained recognition through compelling compositions such as "絆-キズナ-" (Kizuna), which became one of their signature tracks and demonstrates their ability to craft emotionally resonant music alongside intense instrumental arrangements. Their catalog also includes "Alice," showcasing their versatility in exploring different sonic territories within the rock spectrum. Through their work, KRA contributed to the visual kei scene's evolution during their active period, maintaining the genre's tradition of combining visual spectacle with serious musical ambition. Their presence in the j-rock and visual kei communities reflected the enduring appeal of theatrical rock music in Japan and the genre's capacity to continually reinvent itself through new artistic voices.
+Vocalist Keiyu and bassist Yura have been with the band since the beginning. The original lineup also included guitarist Mai, who had worked as a roadie for Kagrra, before formation, and drummer Yasuno. Mai retired from the music industry because of poor health after the Kra TOUR FINAL 2010 "Heart to Heart" show at Shibuya C.C.Lemon Hall on 28 December 2010. Guitarist Taizo joined in April 2011. He and Yasuno both left after the band's show at Mynavi BLITZ Akasaka on 25 January 2019.
+
+Kra made their major debut on King Records in autumn 2006 with the single "Heart Balance." TV appearances and wider media exposure followed. In May 2008 they performed the opening theme for the TV Tokyo anime Yu-Gi-Oh! 5D's, and they also released a cover of Maki Kobayashi's hit "Amaoto wa Chopin no Shirabe."
+
+Their first hall show, "COURT of JUSTICE" at Shibuya Public Hall on 27 December 2006, sold out on the day tickets went on sale. They went on to play Nakano Sunplaza in November 2007 and Hibiya Open-Air Concert Hall in April 2008. Their February 2009 show at Shibuya C.C.Lemon Hall also sold out immediately. Their 2010 tour finished with a second Hibiya Open-Air show, and in December 2013 they played Nakano ZERO Hall, their first hall show in three years.
+
+Albums include dhar✥ma (2007), Escape (2008), Life ~Today is a very good day to Die~ (2009), GURICO (2010) and the compilation Twinkle star BEST 2006-2009. The band also hosts an internet radio show, "Kra no Meruhen Radio," with two members presenting each episode.
