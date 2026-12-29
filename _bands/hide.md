@@ -2,6 +2,7 @@
 layout: band
 name: "hide"
 title: "hide"
+instagram: "hide_official_byheadwax"
 photo: "https://lastfm.freetls.fastly.net/i/u/ar0/166049d9a94e4bcb8f61edcf003b1382.jpg"
 tags: ["visual kei","soft visual kei","industrial"]
 lastfm_slug: "Hide"

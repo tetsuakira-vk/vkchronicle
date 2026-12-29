@@ -2,6 +2,7 @@
 layout: band
 name: "MUCC"
 title: "MUCC"
+instagram: "mucc_official"
 photo: "https://lastfm.freetls.fastly.net/i/u/ar0/e8f15a35ee034cefeb950d979e0a9cbf.jpg"
 tags: ["visual kei","misshitsu kei","experimental","metal","nu-metal","punk"]
 lastfm_slug: "MUCC"

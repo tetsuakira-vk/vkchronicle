@@ -2,6 +2,7 @@
 layout: band
 name: "Buck-Tick"
 title: "Buck-Tick"
+instagram: "bucktickofficial"
 photo: "https://lastfm.freetls.fastly.net/i/u/ar0/a692d8b2a74f46050295ea83cf9114ea.jpg"
 tags: ["visual kei","kurofuku kei","okeshou kei","soft visual kei","beat rock","digital rock","experimental","gothic","industrial"]
 lastfm_slug: "Buck-Tick"

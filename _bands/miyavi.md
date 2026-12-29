@@ -2,6 +2,7 @@
 layout: band
 name: "Miyavi"
 title: "Miyavi"
+instagram: "miyavi_ishihara"
 photo: "https://lastfm.freetls.fastly.net/i/u/ar0/aee7787765224723c792fd182634a2d5.jpg"
 tags: ["visual kei"]
 lastfm_slug: "Miyavi"

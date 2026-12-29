@@ -2,6 +2,7 @@
 layout: band
 name: "SUGIZO"
 title: "SUGIZO"
+instagram: "sugizo_official"
 photo: "https://lastfm.freetls.fastly.net/i/u/ar0/e127eae207c2406c8c9d01bf31c5fcf3.jpg"
 tags: ["visual kei","digital rock"]
 lastfm_slug: "SUGIZO"

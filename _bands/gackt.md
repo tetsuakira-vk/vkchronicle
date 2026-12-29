@@ -2,6 +2,7 @@
 layout: band
 name: "Gackt"
 title: "Gackt"
+instagram: "gackt"
 photo: "https://lastfm.freetls.fastly.net/i/u/ar0/be7e1eb8d68a45d9a4ef105f9b11098d.jpg"
 tags: ["visual kei","soft visual kei"]
 lastfm_slug: "Gackt"

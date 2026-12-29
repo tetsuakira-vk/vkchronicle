@@ -2,6 +2,7 @@
 layout: band
 name: "Dir en grey"
 title: "Dir en grey"
+instagram: "direngrey_official"
 photo: "https://lastfm.freetls.fastly.net/i/u/ar0/7aabf3530d924bb7125c0a344c2dbff3.jpg"
 tags: ["visual kei","kote kei","loud kei","experimental","metal","nu-metal"]
 lastfm_slug: "Dir+en+grey"

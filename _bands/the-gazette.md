@@ -2,6 +2,7 @@
 layout: band
 name: "the GazettE"
 title: "the GazettE"
+instagram: "the_gazette_official"
 photo: "https://lastfm.freetls.fastly.net/i/u/ar0/1b047646a41f444893db874851c9db11.jpg"
 tags: ["visual kei","koteosa kei","loud kei","hardcore","metal","nu-metal","punk"]
 lastfm_slug: "the+GazettE"

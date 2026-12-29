@@ -2,6 +2,7 @@
 layout: band
 name: "Közi"
 title: "Közi"
+instagram: "kzistagram_official"
 photo: "https://lastfm.freetls.fastly.net/i/u/ar0/8a93169967d84ebc8aeeba4a76ccf40b.jpg"
 tags: ["visual kei","kote kei","misshitsu kei","experimental","gothic","industrial"]
 lastfm_slug: "Közi"

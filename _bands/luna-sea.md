@@ -2,6 +2,7 @@
 layout: band
 name: "LUNA SEA"
 title: "LUNA SEA"
+instagram: "lunaseaofficial"
 photo: "https://lastfm.freetls.fastly.net/i/u/ar0/3d19fde2399712df6ba3ff16f4d2e3e3.jpg"
 tags: ["visual kei","kote kei","kurofuku kei","soft visual kei","glam rock","gothic"]
 lastfm_slug: "LUNA+SEA"

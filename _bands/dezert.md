@@ -2,6 +2,7 @@
 layout: band
 name: "Dezert"
 title: "Dezert"
+instagram: "dezert_official"
 photo: "https://lastfm.freetls.fastly.net/i/u/ar0/fbf78c52289f9db977f84aee27f0ae31.jpg"
 tags: ["visual kei","loud kei","menhera kei","hardcore","metal","punk"]
 lastfm_slug: "Dezert"

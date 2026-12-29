@@ -2,6 +2,7 @@
 layout: band
 name: "Matenrou Opera"
 title: "Matenrou Opera"
+instagram: "matenrou_opera"
 photo: "https://lastfm.freetls.fastly.net/i/u/ar0/f2612085ae4e4fd480fd625035db90f4.jpg"
 tags: ["visual kei","loud kei","tanbi kei","metal"]
 lastfm_slug: "Matenrou+Opera"

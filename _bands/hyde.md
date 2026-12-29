@@ -2,6 +2,7 @@
 layout: band
 name: "HYDE"
 title: "HYDE"
+instagram: "hydeofficial"
 photo: "https://lastfm.freetls.fastly.net/i/u/ar0/614c42f998f8ff65270dab08a9d1c5bb.jpg"
 tags: ["visual kei"]
 lastfm_slug: "HYDE"

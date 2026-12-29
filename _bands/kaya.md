@@ -2,6 +2,7 @@
 layout: band
 name: "Kaya"
 title: "Kaya"
+instagram: "kaya_official_account"
 photo: "https://lastfm.freetls.fastly.net/i/u/ar0/295b642e75394645aed9ac66e1064c03.jpg"
 tags: ["visual kei","tanbi kei","digital rock","gothic","industrial"]
 lastfm_slug: "Kaya"
