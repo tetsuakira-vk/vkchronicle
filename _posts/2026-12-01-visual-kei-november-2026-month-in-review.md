@@ -3,7 +3,7 @@ layout: post
 title: "Visual Kei November 2026: Month in Review"
 date: 2026-12-01T09:00:00.000Z
 labels: ["Month in Review", "Visual Kei", "News"]
-image: "https://images.weserv.nl/?url=https%3A%2F%2Fimages.weserv.nl%2F%3Furl%3Dhttps%253A%252F%252Fnew-img.barks.jp%252Fwp-content%252Fuploads%252F2026%252F08%252F14113931%252FHumpBack%2525E3%252582%2525B5%2525E3%252583%2525A0%2525E3%252583%25258D%2525E3%252582%2525A4%2525E3%252583%2525AB.jpg%26w%3D800%26output%3Djpg&w=1200&output=jpg"
+image: "https://images.weserv.nl/?url=https%3A%2F%2Fnew-img.barks.jp%2Fwp-content%2Fuploads%2F2026%2F08%2F14113931%2FHumpBack%25E3%2582%25B5%25E3%2583%25A0%25E3%2583%258D%25E3%2582%25A4%25E3%2583%25AB.jpg&w=1200&output=jpg"
 ---
 
 <h2>VK Chronicle: November 2026 Month in Review</h2>
