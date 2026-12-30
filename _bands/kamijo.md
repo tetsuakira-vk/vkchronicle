@@ -65,6 +65,8 @@ discography:
     mbid: "fa4b335a-5c0f-4f7e-94be-4cd218053f46"
 bio_sources: "wikipedia, ja.wikipedia, vkchronicle news"
 bio_written: "2026-12-29"
+wikidata: "Q746923"
+aliases: ["KAMIJO"]
 ---
 
 Kamijo (stylised KAMIJO; born Yuji Kamijo, July 19) is a Japanese singer, musician and producer. He is best known as the vocalist of the visual kei bands Lareine and Versailles, and he has also worked as a solo artist since 2013. He grew up in a musical family and has cited Paul Mauriat, X Japan and Kyosuke Himuro as influences. He also runs independent labels and designs CDs, DVDs and posters himself.

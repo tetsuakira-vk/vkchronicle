@@ -102,6 +102,8 @@ discography:
     mbid: "debb293a-3279-47bc-8ecc-47c73f938402"
 bio_sources: "wikipedia, ja.wikipedia, musicbrainz, vkchronicle news"
 bio_written: "2026-12-29"
+wikidata: "Q1129403"
+aliases: ["Alice Nine","アリス九號."]
 ---
 
 Alice Nine (アリス九號.) is a Japanese visual kei rock band formed in Tokyo in 2004. The lineup is Shou on vocals, Tora and Hiroto on guitar, Saga on bass and Nao on drums. Shou and Tora came from Givuss, Saga from Delta Ark, Nao from Fatima and RusH, and Hiroto from Baquepia, who was the last to join. The band played its first show at Ikebukuro CYBER on May 11, 2004, and August 24, 2004 is counted as its official formation date. It joined the agency PS Company that September.

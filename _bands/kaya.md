@@ -69,6 +69,8 @@ discography:
     mbid: "23b2afb1-4e5e-4800-b4a5-41b31c037b0f"
 bio_sources: "wikipedia, ja.wikipedia"
 bio_written: "2026-12-30"
+wikidata: "Q1365130"
+aliases: ["Kaya"]
 ---
 
 Kaya (迦夜) is a Japanese visual kei vocalist, chanson singer, lyricist and music producer, known for his androgynous appearance. He comes from Naruto in Tokushima Prefecture, and his stage name is a play on his real name. His interest in music was inspired by his parents, especially his mother. At the age of three he sang at a local festival, and he has said that day made him want to be in the spotlight and become a professional singer. He began studying piano seriously at fourteen and started writing lyrics.

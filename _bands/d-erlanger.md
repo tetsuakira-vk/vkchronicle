@@ -71,6 +71,8 @@ discography:
     mbid: "51a5e00a-eafd-4b2e-804d-bcb66f1f9b2a"
 bio_sources: "wikipedia, ja.wikipedia, musicbrainz"
 bio_written: "2026-12-29"
+wikidata: "Q2503544"
+aliases: ["D'erlanger","D'ERLANGER"]
 ---
 
 D'erlanger (stylized as D'ERLANGER) is a Japanese rock band that formed in Kyoto Prefecture in December 1983. Despite a short first run in the spotlight, they are considered one of the founders of visual kei and a major influence on the bands and artists that followed. The current lineup is Kyo on vocals, Cipher (Ichiro Takigawa) on guitar, Seela (Tomohiro Nakao) on bass and Tetsu on drums.

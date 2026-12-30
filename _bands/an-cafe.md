@@ -61,6 +61,8 @@ discography:
     mbid: "3a3c6ea5-3956-406e-a54a-48dfa97dc4a9"
 bio_sources: "wikipedia, ja.wikipedia, musicbrainz"
 bio_written: "2026-12-29"
+wikidata: "Q260652"
+aliases: ["An Cafe","アンティック-珈琲店-"]
 ---
 
 An Cafe (official name Antic Café, written アンティック-珈琲店-) is a Japanese band formed in May 2003. They describe their music as "Harajuku Dance Rock". Fans are known as "Cafekko", and the band's greeting is "Nyappy".

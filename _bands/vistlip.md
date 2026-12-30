@@ -81,6 +81,8 @@ discography:
     mbid: "23960007-4679-4c41-8090-1ba3ea5bc36f"
 bio_sources: "wikipedia, ja.wikipedia, musicbrainz, vkchronicle news"
 bio_written: "2026-12-29"
+wikidata: "Q2560653"
+aliases: ["Vistlip","vistlip"]
 ---
 
 Vistlip (typeset as vistlip) is a five-member Japanese visual kei rock band formed on July 7, 2007, the day of the Tanabata festival. They are managed by Delfi Sound and release music through Marvelous. The name combines "vista" (sight) and "lip" (sound from the lips to the ears), and fans often shorten it to "Bistori."

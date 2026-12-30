@@ -17,6 +17,8 @@ formed: "2007"
 origin: "Tokyo, Japan"
 bio_sources: "ja.wikipedia"
 bio_written: "2026-12-29"
+wikidata: "Q5923831"
+aliases: ["BORN"]
 ---
 
 BORN is a Japanese indie visual kei rock band. They formed in 2007 and began activity that May under the name D&L. In April 2008 they changed their name to BORN and played their first show under it at Takadanobaba AREA. In 2010 they joined Indie PSC.

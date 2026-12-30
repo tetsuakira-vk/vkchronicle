@@ -122,6 +122,8 @@ discography:
     mbid: "6fb9d9a2-1bcc-4845-8908-6eaa559723d7"
 bio_sources: "wikipedia, ja.wikipedia, vkchronicle news"
 bio_written: "2026-12-29"
+wikidata: "Q981526"
+aliases: ["SUGIZO"]
 ---
 
 SUGIZO (born Yasuhiro Sugihara, now Yune Sugihara) is a Japanese guitarist, violinist, songwriter, composer and record producer. He is best known as the lead guitarist and violinist of Luna Sea, and he is also a member of X Japan and The Last Rockstars. He was born on July 8, 1969, in Hadano, Kanagawa. His parents played trumpet and cello in the Tokyo Metropolitan Symphony Orchestra, and he began learning violin at the age of three. In junior high school he discovered Yellow Magic Orchestra, the band Japan, David Bowie and the London punk scene, which drew him towards rock.

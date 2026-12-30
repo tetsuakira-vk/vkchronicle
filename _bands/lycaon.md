@@ -50,6 +50,8 @@ discography:
     mbid: "33e68d3c-7172-45c4-9c4a-e57ea92d62be"
 bio_sources: "wikipedia, ja.wikipedia, musicbrainz"
 bio_written: "2026-12-29"
+wikidata: "Q18216989"
+aliases: ["Lycaon"]
 ---
 
 Lycaon (リカオン, Rikaon) was a Japanese visual kei rock band formed in late 2007. The final lineup was Yuuki (悠希) on vocals, Zero (零) on lead guitar, Satoshi (サトシ) on rhythm guitar, Hiyū (緋遊) on bass and Ichirō (一朗) on drums. Zero was originally known as Rito (リト) and changed his name in 2013. The original rhythm section was Mio (美央) on bass and Eve (イヴ) on drums, who left in 2010 and were later replaced by Hiyū and Ichirō. Eve was always credited as "Schlagzeug", the German word for drums.

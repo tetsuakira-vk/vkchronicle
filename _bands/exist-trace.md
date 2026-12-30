@@ -81,6 +81,8 @@ discography:
     mbid: "60d23652-5337-4ac8-a552-d0b0ac8dfeee"
 bio_sources: "wikipedia, ja.wikipedia"
 bio_written: "2026-12-29"
+wikidata: "Q1578697"
+aliases: ["Exist†trace"]
 ---
 
 exist†trace (Iguzisuto Toreisu, nicknamed "Igu") is a Tokyo-based visual kei rock band made up entirely of women, a rarity in a scene that is almost entirely male. They formed in June 2003 with the idea that, as the first all-female visual kei band, they could change the scene themselves. Their concept is "traces of existence." Fans are known as the "Igu Family." The line-up is Jyou on lead vocals, Omi on lead guitar, Miko on rhythm guitar and vocals, Naoto on bass and Mally on drums.

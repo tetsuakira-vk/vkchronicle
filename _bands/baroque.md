@@ -48,6 +48,8 @@ discography:
     mbid: "779c50cd-4e5b-40ee-9426-fac2abe30b6e"
 bio_sources: "wikipedia, ja.wikipedia, musicbrainz"
 bio_written: "2026-12-29"
+wikidata: "Q3266807"
+aliases: ["Baroque","baroque"]
 ---
 
 Baroque is a Japanese rock band formed in May 2001 by guitarist Akira and bassist Bansaku. Vocalist ryo and guitarist Kei joined in June, and the band played its first concert that August. The name has been written in several ways over the years. It started in katakana, moved to lowercase "baroque" from around the end of 2002, and has been capitalised as BAROQUE since the 2014 tour "SYMMETRIA". The group is often credited as one of the originators of oshare kei, the more colourful, upbeat branch of visual kei.

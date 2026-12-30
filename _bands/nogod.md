@@ -77,6 +77,8 @@ discography:
     mbid: "16d5c565-a5bc-448a-85be-1f252d3837b8"
 bio_sources: "wikipedia, ja.wikipedia, musicbrainz, vkchronicle news"
 bio_written: "2026-12-29"
+wikidata: "Q2663050"
+aliases: ["NoGoD"]
 ---
 
 NoGoD (stylized as NoGoD, originally Shinko Shukyo Gakudan NoGoD, "New Religion Band NoGoD") is a Japanese visual kei heavy metal band formed in early 2005 by vocalist Dancho. He started it with guitarist Aki, and both were former members of Dagger Remain. Dancho has said he felt stifled by the style-focused metal scene and turned to makeup and visual kei as a way to do something new. The band took its name from the idea that anyone can make a god of whatever supports them through life, and Dancho hoped NoGoD could be that kind of support. He has said the name has nothing to do with real new religions and does not reject religion itself.

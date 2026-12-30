@@ -29,6 +29,8 @@ discography:
     mbid: "6c8ebc78-7e19-4f9a-8cd3-807cd72592e8"
 bio_sources: "wikipedia"
 bio_written: "2026-12-30"
+wikidata: "Q97166221"
+aliases: ["DIMLIM"]
 ---
 
 DIMLIM (stylized in capitals) was a Japanese visual kei rock band formed in April 2017. The founding lineup was Sho, Retsu, Ryuya (formerly of Deviloof), Issei (formerly of D.I.D) and Tsubasa. According to Retsu, the name comes from "DIM", meaning somber, and "LIM", meaning gear.

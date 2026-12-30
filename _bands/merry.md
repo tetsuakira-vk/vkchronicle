@@ -84,6 +84,8 @@ discography:
     mbid: "a54bf74e-ce88-4c44-b837-b2976e623309"
 bio_sources: "wikipedia, ja.wikipedia, vkchronicle news"
 bio_written: "2026-12-29"
+wikidata: "Q3099639"
+aliases: ["MERRY"]
 ---
 
 MERRY (stylized in capitals, and previously written in katakana as メリー) is a Japanese visual kei rock band formed in Tokyo in October 2001. The current line-up is Gara on vocals, Yuu on guitar, Tetsu on bass and Nero on drums. Gara is the band's leader.

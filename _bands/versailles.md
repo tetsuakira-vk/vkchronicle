@@ -68,6 +68,8 @@ discography:
     mbid: "f48f468c-33c6-4174-89d2-8d280bac1af9"
 bio_sources: "wikipedia, ja.wikipedia, musicbrainz, vkchronicle news"
 bio_written: "2026-12-29"
+wikidata: "Q769325"
+aliases: ["Versailles"]
 ---
 
 Versailles are a Japanese visual kei symphonic power metal band formed in 2007 by vocalist KAMIJO, formerly of Lareine, and guitarist HIZAKI, formerly of Sulfuric Acid. Their concept is "the absolute youshikibi (beauty of form) sound and extremes of aestheticism," and members dress in Rococo-style costumes inspired by 18th-century France. Their song lyrics are linked together as a single story. In North America the band performs as Versailles Philharmonic Quintet, because a musician in the United States was already using the name. That name was announced on September 14, 2008.

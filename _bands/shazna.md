@@ -53,6 +53,8 @@ discography:
     mbid: "ad134897-589d-4422-ae72-245a7e1e3cb6"
 bio_sources: "wikipedia, ja.wikipedia, vkchronicle news"
 bio_written: "2026-12-29"
+wikidata: "Q3109328"
+aliases: ["SHAZNA"]
 ---
 
 SHAZNA (stylized as SHAZNA) is a Japanese visual kei rock band formed in the summer of 1993. The original lineup was Izam on vocals, A・O・I on guitar, Niy on bass and Katsura on drums, and they began performing actively in Tokyo. Their early sound had a strong gothic and post-punk influence, but by 1996 it had shifted to a more new wave direction. Vocalist Izam became the band's most recognisable feature, taking a cross-dressing, feminine look to an extreme. He was strongly influenced by Boy George and Culture Club, and he later made a cover album of their songs in 1998.

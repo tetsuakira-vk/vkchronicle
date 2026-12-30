@@ -155,6 +155,8 @@ discography:
     mbid: "6573bf11-7ecd-453e-acba-a97a026b7895"
 bio_sources: "wikipedia, ja.wikipedia, musicbrainz, vkchronicle news"
 bio_written: "2026-12-29"
+wikidata: "Q1070457"
+aliases: ["Plastic Tree"]
 ---
 
 Plastic Tree are a Japanese rock band formed in December 1993 in Chiba Prefecture, centred on vocalist Ryutaro Arimura and bassist Tadashi Hasegawa. Fans often call them PuraTuri or Pura. They began under the provisional name NTT FUCKS before settling on Plastic Tree, a name Arimura has said was meant to sound abstract and natural at the same time. The current line-up is Arimura on vocals and guitar, Akira Nakayama on lead guitar, Hasegawa on bass, and Kenken Sato on drums. Sato joined in July 2009, and the band has been through several drummers, including Shin, Takashi Ōshōdani and Hiroshi Sasabuchi.

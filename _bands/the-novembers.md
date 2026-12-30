@@ -93,6 +93,9 @@ discography:
     mbid: "4252f2ec-1770-4c25-8793-e082e405019d"
 bio_sources: "ja.wikipedia, musicbrainz, vkchronicle news"
 bio_written: "2026-12-29"
+wikidata: "Q11028197"
+aliases: ["The Novembers","THE NOVEMBERS"]
+instagram: "the_novembers"
 ---
 
 The Novembers (ザ・ノーベンバーズ) are a four-piece alternative rock band from Japan, affectionately shortened by fans to "Novemba". They formed in March 2005 and made their indie debut in November 2007 with the release THE NOVEMBERS on UK Project.

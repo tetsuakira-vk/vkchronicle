@@ -62,6 +62,8 @@ discography:
     mbid: "3de542a8-c42c-471e-b714-360075c0e2da"
 bio_sources: "wikipedia, ja.wikipedia, musicbrainz, vkchronicle news"
 bio_written: "2026-12-29"
+wikidata: "Q639018"
+aliases: ["Deadman","deadman"]
 ---
 
 Deadman (stylized as deadman) is a Japanese rock band formed in Nagoya in 2000. Guitarist and leader Aie, vocalist Mako and bassist Yukino had all previously played in Kein. They formed Deadman with drummer Toki, who had played with Aie in Lamiel, and gave their first concert on January 6, 2001. The band is credited with popularizing Nagoya kei, a branch of visual kei with a noticeably darker sound.

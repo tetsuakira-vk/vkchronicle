@@ -10,6 +10,8 @@ origin: "Osaka, Japan"
 formed: "1999"
 bio_sources: "wikipedia, ja.wikipedia"
 bio_written: "2026-12-29"
+wikidata: "Q1479436"
+aliases: ["Onmyoza","陰陽座"]
 ---
 
 Onmyo-Za (陰陽座, "gathering of yin and yang") is a heavy metal band from Osaka, formed in 1999 by Matatabi, Kuroneko, Maneki and Karukan. Their tagline is "yōkai heavy metal." They were part of the visual kei scene in their indie days, appearing at visual kei live events and on compilation CDs and in magazines, but they are now firmly classed as heavy metal. The name refers to Onmyōdō and the idea of opposites and cosmic dual forces, which runs through their lyrics. The contrast is also reflected in their female and male vocals and their two guitarists.

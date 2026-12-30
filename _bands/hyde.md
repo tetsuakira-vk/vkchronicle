@@ -46,6 +46,8 @@ discography:
     mbid: "7fa04b93-815d-46ba-b817-6cf51dcc2130"
 bio_sources: "wikipedia, ja.wikipedia, vkchronicle news"
 bio_written: "2026-12-29"
+wikidata: "Q306122"
+aliases: ["HYDE","Hyde","hyde"]
 ---
 
 HYDE (real name Hideto Takarai) was born on January 29, 1969, in Wakayama, Japan. He is a singer-songwriter, record producer and actor. He is best known as the lead vocalist of L'Arc-en-Ciel, and he also fronts Vamps and THE LAST ROCKSTARS alongside his solo career.

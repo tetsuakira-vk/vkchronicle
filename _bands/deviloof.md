@@ -43,6 +43,8 @@ discography:
     mbid: "a8983241-eb01-4c95-82c9-17d51b5b9bfc"
 bio_sources: "wikipedia, ja.wikipedia, musicbrainz, vkchronicle news"
 bio_written: "2026-12-29"
+wikidata: "Q65228145"
+aliases: ["Deviloof","DEVILOOF"]
 ---
 
 Deviloof (stylised DEVILOOF) is a visual kei deathcore band from Osaka, formed in 2015. They have a reputation as the "fastest and cruelest" act in the scene, and they describe themselves as the most violent and extreme band in visual kei. Their name comes from "devil's proof," drawn from the Biblical episode in which the devil challenges Christ. Vocalist Keisuke has said the band coined the spelling themselves, wanting something mysterious and hard to pin down.

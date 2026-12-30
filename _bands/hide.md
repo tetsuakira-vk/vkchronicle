@@ -83,6 +83,8 @@ discography:
     mbid: "51cac38e-2fff-49ba-adf9-02b8a73e3a5d"
 bio_sources: "wikipedia, ja.wikipedia, vkchronicle news"
 bio_written: "2026-12-29"
+wikidata: "Q44315"
+aliases: ["hide","Hide"]
 ---
 
 Hideto Matsumoto, known as hide (December 13, 1964 – May 2, 1998), was a guitarist, singer, songwriter and record producer from Yokosuka, Kanagawa. He was lead guitarist of X Japan from 1987 to 1997. X Japan are credited as founders of the visual kei movement. Alongside that band he built a solo career that made him a major star in Asia.

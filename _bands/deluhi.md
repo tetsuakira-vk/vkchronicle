@@ -33,6 +33,8 @@ discography:
     mbid: "49635250-b16e-4a76-9b31-4ad0179e7f1e"
 bio_sources: "wikipedia, ja.wikipedia"
 bio_written: "2026-12-29"
+wikidata: "Q2985776"
+aliases: ["DELUHI"]
 ---
 
 DELUHI (stylized in capitals, pronounced "Deruhi") was a Japanese visual kei metal band. Its lineup was Juri on vocals, Leda on guitar, Aggy on bass and Sujk on drums. The band grew out of Grave Seed, which Leda formed in 2006. In January 2008 Grave Seed went through a lineup change and was renamed DELUHI. Leda had previously played bass in the power metal band Galneryus under the name Yu-To, and he recruited Juri as vocalist for the new band.

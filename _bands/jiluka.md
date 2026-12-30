@@ -55,6 +55,8 @@ discography:
     mbid: "f8a83016-75fc-454d-8045-51043b3620c3"
 bio_sources: "wikipedia, ja.wikipedia, vkchronicle news"
 bio_written: "2026-12-29"
+wikidata: "Q97277405"
+aliases: ["Jiluka","JILUKA"]
 ---
 
 Jiluka (ジルカ, stylized as JILUKA) is a Japanese visual kei metal band. Ricko, Sena, Boogie and Jsays formed it in February 2013 with drummer JaiL, and they debuted on May 6, 2013, releasing "Sicks" and "Segregater". JaiL left after a final show on December 21, 2013, and the band went on hiatus. Jiluka regard this as their precursor phase and count their history from their restart in February 2015, when Zyean joined on drums.

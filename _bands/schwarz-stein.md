@@ -56,6 +56,8 @@ discography:
     mbid: "bb1ee2cb-958d-46c7-9b72-0e4879f03f46"
 bio_sources: "wikipedia, ja.wikipedia, musicbrainz"
 bio_written: "2026-12-29"
+wikidata: "Q1747708"
+aliases: ["Schwarz Stein"]
 ---
 
 Schwarz Stein is a Japanese duo made up of vocalist Kaya and keyboardist and programmer Hora. Kaya, who was previously in Isola, also writes the lyrics. Hora was previously in Velvet Eden and is also the composer. The two first worked together as Rudolf Steiner, releasing the demos Queen of Decadence (June 2001) and Perfect Garden (November 2001). They then caught the attention of Mana, formerly of Malice Mizer and then of Moi dix Mois, who produced them on his label Midi:Nette. After consulting with him, they dropped the name Rudolf Steiner, which belonged to a famous historical figure, in favour of something more striking. Mana gave them the name Schwarz Stein, chosen largely for how it sounds, and they began activities under it in 2002.

@@ -92,6 +92,8 @@ discography:
     mbid: "9d64a66e-609e-4086-abc5-359a99162c8c"
 bio_sources: "wikipedia, ja.wikipedia"
 bio_written: "2026-12-29"
+wikidata: "Q22125056"
+aliases: ["Codomo Dragon","コドモドラゴン"]
 ---
 
 Codomo Dragon (コドモドラゴン) is a Japanese visual kei rock band formed in Tokyo in April 2010. They began performing in November of that year. The band's name is a coined word combining the ideas of "child," "drug" and "sound." They work under the themes "New Age," "New Culture" and "New Standard," and favour a musical style not bound by fixed ideas.

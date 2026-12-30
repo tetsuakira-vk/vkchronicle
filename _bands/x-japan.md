@@ -164,6 +164,8 @@ discography:
     mbid: "92ae29f9-6c97-4e06-ae99-55de9406df2b"
 bio_sources: "wikipedia, ja.wikipedia, musicbrainz, vkchronicle news"
 bio_written: "2026-12-29"
+wikidata: "Q179767"
+aliases: ["X Japan","X JAPAN"]
 ---
 
 X Japan is a Japanese rock band from Chiba, formed in 1982 by drummer and pianist Yoshiki and lead vocalist Toshi. The two childhood friends had played together since 1977, when they formed a band called Dynamite in their hometown of Tateyama at age 11. It became Noise in 1978, and after that band disbanded they started X. The band began as a predominantly power/speed metal act with heavy symphonic elements, later moved toward a progressive sound with an emphasis on ballads, and is widely credited as a pioneer of visual kei.

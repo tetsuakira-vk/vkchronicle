@@ -61,6 +61,8 @@ discography:
     mbid: "f2737c8c-9dfa-46bb-99d8-13cad398264e"
 bio_sources: "wikipedia, ja.wikipedia, musicbrainz"
 bio_written: "2026-12-29"
+wikidata: "Q853545"
+aliases: ["Malice Mizer","MALICE MIZER"]
 ---
 
 Malice Mizer (stylised as MALICE MIZER) is a Japanese visual kei band formed in August 1992 by guitarists Mana and Közi. The name comes from the French phrase "Malice et Misère," taken from their answer to the question "What is a human being?": "Nothing but a being of malice and tragedy." They went on hiatus at the end of 2001. Mana, Közi and Yu~ki were the only members present throughout, and the band's sound and look changed dramatically over the years. They were known for lavish historical costumes, elaborate stage sets, and short silent theatre pieces that preceded some songs. From the start they used a "twin guitar" approach, with two guitars playing different melodies to create polyphony.

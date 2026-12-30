@@ -72,6 +72,8 @@ discography:
     mbid: "d4fabe95-1f4d-41e9-832a-3e50a311c38e"
 bio_sources: "wikipedia, ja.wikipedia, vkchronicle news"
 bio_written: "2026-12-29"
+wikidata: "Q4355513"
+aliases: ["Angelo"]
 ---
 
 Angelo is a Japanese visual kei rock band formed on August 14, 2006, by Kirito (vocals), KOHTA (bass) and TAKEO (drums), three members of Pierrot. Pierrot had announced its breakup that April. The name is Italian for "angel."

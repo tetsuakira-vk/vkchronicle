@@ -44,6 +44,8 @@ discography:
     mbid: "0206be12-9468-4d6b-8a6f-65e18765f074"
 bio_sources: "wikipedia, ja.wikipedia, vkchronicle news"
 bio_written: "2026-12-29"
+wikidata: "Q16318367"
+aliases: ["Sukekiyo","sukekiyo"]
 ---
 
 sukekiyo (stylized in lowercase, and written スケキヨ in katakana) is a Japanese band formed in October 2013 by Kyo, vocalist of Dir En Grey, together with musicians from other Japanese rock acts. It began as Kyo's solo project and is now usually described as a side project, with activity coming in periods because Dir En Grey remains his priority. Kyo had been thinking about the project for four or five years. He was making songs in fragments and was interested in finding a different kind of "refraction" by working with different people, so he gathered members to give those ideas shape.

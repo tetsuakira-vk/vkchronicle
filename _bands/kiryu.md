@@ -15,6 +15,8 @@ top_albums:
 status: "paused"
 bio_sources: "wikipedia, ja.wikipedia"
 bio_written: "2026-12-30"
+wikidata: "Q1743682"
+aliases: ["Kiryu","己龍"]
 ---
 
 Kiryu (己龍, Kiryū) is a Japanese visual kei metal band formed in Tokyo in 2007. Their concept is "Japanese horror" and "painful nostalgia". The lineup was vocalist Mahiro Kurosaki, guitarists Takemasa Kujō and Mitsuki Sakai, bassist Hiyori Isshiki and drummer Junji Tokai, and each member is represented by a color. Takemasa and Mitsuki had played together in a band called mi'ze:lia in Hamamatsu, Shizuoka. After it split, they invited Junji to start a new group, and Mahiro joined as singer through mutual friends. They wanted a band with its own personality, unlike the popular bands of the time.

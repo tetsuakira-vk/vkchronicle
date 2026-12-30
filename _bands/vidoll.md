@@ -16,6 +16,8 @@ status: "disbanded"
 wiki_photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Vidoll_2007.jpg/330px-Vidoll_2007.jpg"
 bio_sources: "wikipedia, ja.wikipedia"
 bio_written: "2026-12-29"
+wikidata: "Q2548728"
+aliases: ["Vidoll","ヴィドール"]
 ---
 
 Vidoll (ヴィドール, Bidōru) was a Japanese visual kei rock band formed in 2002 around the concept "Occult Romance". Rame, the band's bass player and leader, founded the group. The original lineup also had vocalist Jui, guitarists Yukine and Ayano, and drummer Tero. Rame said the concept was a phrase meant to leave a strong impression of the band, and Jui said he had no resistance to taking in a variety of musical styles. CD Journal has described Vidoll as representative of the visual kei scene, set apart by their striking looks and Jui's vocals.

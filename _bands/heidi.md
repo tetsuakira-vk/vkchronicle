@@ -58,6 +58,8 @@ discography:
     mbid: "8d7fdcf4-0b4c-4b2d-adb4-c5a884e3f3f3"
 bio_sources: "wikipedia, ja.wikipedia, musicbrainz, vkchronicle news"
 bio_written: "2026-12-29"
+wikidata: "Q1594298"
+aliases: ["heidi.","Heidi."]
 ---
 
 heidi. (ハイヂ) is a Japanese visual kei rock band based in Tokyo. The lineup is Yoshihiko on vocals, Nao on guitar and backing vocals, Kohsuke on bass and backing vocals, and Kiri Koishikawa on drums. Nao and Kohsuke were in a band called Calimero, and Kiri was in one called Porori. When both broke up, the three came together and spent months searching for a vocalist. Yoshihiko was introduced to them through the booking manager at Ikebukuro Cyber and joined after two sessions. Nao and Kohsuke have been classmates since elementary school, and Yoshihiko reportedly turned down a job with the Ground Self-Defense Force to join the band. They formed in 2006 with the idea of making listeners feel something that hits them. The name has no meaning. It was chosen because it is easy to remember and sounds good, and the band says it has nothing to do with the anime Heidi, Girl of the Alps.

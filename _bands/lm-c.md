@@ -64,6 +64,8 @@ discography:
     mbid: "921cc19e-2d84-4e58-a3a3-030e7e13d60d"
 bio_sources: "wikipedia, ja.wikipedia, vkchronicle news"
 bio_written: "2026-12-29"
+wikidata: "Q768740"
+aliases: ["LM.C"]
 ---
 
 LM.C is a Japanese visual kei rock duo made up of vocalist and guitarist maya and guitarist Aiji. They describe their music as "new century electrorock", a mix of electronic rock and pop. The name comes from their website address, lovely-mocochang.com, which was chosen before the name itself.

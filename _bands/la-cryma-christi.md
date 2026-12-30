@@ -55,6 +55,8 @@ discography:
     mbid: "ca88e20b-029d-4d9d-a732-348646c8be7e"
 bio_sources: "wikipedia, ja.wikipedia"
 bio_written: "2026-12-29"
+wikidata: "Q4347416"
+aliases: ["La'cryma Christi"]
 ---
 
 La'cryma Christi (Latin for "Tears of Christ") is a Japanese visual kei rock band formed in Osaka in 1991. They began as Strippe-D Lady, founded by vocalist and leader Taka and his college friend Hiro. Levin joined on drums, and in fall 1993 he brought in his high school friend Koji as second guitarist. In 1994 the band took its new name after Taka browsed an Italian dictionary. He said it reflected their wish to express, through staging and music, the color of Christ's tears, which no one has ever seen. Bassist Shuse joined the same year, completing the classic lineup of Taka, Hiro, Koji, Levin and Shuse, which lasted until 2005.

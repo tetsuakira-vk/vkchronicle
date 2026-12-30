@@ -50,6 +50,8 @@ discography:
     mbid: "492d0e6d-6f2e-4519-8b22-16f01afacd41"
 bio_sources: "ja.wikipedia"
 bio_written: "2026-12-29"
+wikidata: "Q1181314"
+aliases: ["Deathgaze","DEATHGAZE"]
 ---
 
 Deathgaze (written in Japanese as デスゲイズ) is a Japanese visual kei metal band formed in Nagoya in July 2003. The original lineup had four members: Hazuki on screaming vocals, Kanna on high guitar, a bassist who would later take the name Ai, and Naoki on drums. Hazuki later became the vocalist of lynch.

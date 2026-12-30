@@ -104,6 +104,8 @@ discography:
     mbid: "e03ab7de-9f9a-4cd1-ab45-ac4c90f6b805"
 bio_sources: "ja.wikipedia, musicbrainz"
 bio_written: "2026-12-29"
+wikidata: "Q1076808"
+aliases: ["KRA","Kra"]
 ---
 
 Kra is a Japanese visual kei rock band signed to PS COMPANY. They formed in September 2001 with a "fancy & marchen pop" concept, and both their songs and their look were flashy and cute. They now call their style "fancy & marchen rock," and their songs range from pop to dark rock.

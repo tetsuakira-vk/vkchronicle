@@ -17,6 +17,8 @@ origin: "Osaka, Osaka, Japan"
 formed: "1995"
 bio_sources: "ja.wikipedia"
 bio_written: "2026-12-29"
+wikidata: "Q13417130"
+aliases: ["La:Sadie's","La;Sadie's"]
 ---
 
 La:Sadie's were a Japanese visual kei band formed in 1995 by Kisaki, a former bassist of Stella Maria. They were active for about a year and disbanded in 1997. Vocalist Kyo explained the name by saying it means "sad", and that the band chose it to mean the exact opposite.

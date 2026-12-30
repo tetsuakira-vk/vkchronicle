@@ -49,6 +49,8 @@ discography:
     mbid: "1666ffe4-3e9e-4661-9e4b-c7d0632b048b"
 bio_sources: "wikipedia, ja.wikipedia"
 bio_written: "2026-12-29"
+wikidata: "Q2532772"
+aliases: ["Raphael"]
 ---
 
 Raphael were a Japanese visual kei band formed in March 1997, when the members were only 15. The lineup was Yuki Sakurai on vocals, Yukito Honda on bass, Kazuhiro "Hiro" Murato on drums and Kazuki Watanabe on guitar. Kazuki was the band's main songwriter and bandleader. The name comes from the archangel Raphael, which Kazuki chose because the archangel is associated with music and healing. The band's catchphrase described their songs as healing melodies that bring light to a gloomy world.

@@ -133,6 +133,8 @@ discography:
     mbid: "eba787e0-056d-461c-b578-e664fd469bef"
 bio_sources: "wikipedia, ja.wikipedia, musicbrainz, vkchronicle news"
 bio_written: "2026-12-29"
+wikidata: "Q218866"
+aliases: ["L'Arc-en-Ciel","L'Arc〜en〜Ciel"]
 ---
 
 L'Arc-en-Ciel (Japanese: ラルク アン シエル, often shortened to Laruku) are a Japanese rock band formed in Osaka in 1991. The name is French for "the rainbow". Bassist Tetsuya, who came up with the name and became the band's leader, started the group with vocalist Hyde, guitarist Hiro and drummer Pero. They began as a visual kei band, but have had no association with the movement since their major label debut in 1994.

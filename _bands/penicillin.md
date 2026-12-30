@@ -129,6 +129,8 @@ discography:
     mbid: "8dbbffe0-13c5-4561-b5eb-dd23b4aa2de6"
 bio_sources: "wikipedia, ja.wikipedia, vkchronicle news"
 bio_written: "2026-12-29"
+wikidata: "Q2068918"
+aliases: ["Penicillin","PENICILLIN"]
 ---
 
 Penicillin (stylized as PENICILLIN) is a Japanese visual kei alternative rock band formed in Tokyo on February 14, 1992, by members of a band circle at Tokai University. The name comes from Penicillin Shock, a fictional punk rock group in Atsushi Kamijo's manga To-y. Hakuei has said that at the start he wanted to play hardcore punk in a violent, flashy style like Gastunk. He recalls that the term "visual kei" did not yet exist, but the band was quickly given the label.

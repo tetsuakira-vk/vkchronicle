@@ -41,6 +41,8 @@ discography:
     mbid: "5d3a44d0-1555-4466-8fd8-7f9cba4ea76f"
 bio_sources: "wikipedia, ja.wikipedia"
 bio_written: "2026-12-29"
+wikidata: "Q1124266"
+aliases: ["VAMPS"]
 ---
 
 VAMPS is a Japanese rock duo formed in 2008 by HYDE, vocalist of L'Arc-en-Ciel, and K.A.Z, guitarist of Oblivion Dust. The two had worked together since 2003, when K.A.Z joined HYDE's solo career as co-producer. K.A.Z later became his support guitarist and a composer on the 2006 solo album FAITH. HYDE eventually decided that a band, rather than his own name, was the right vehicle for what they were doing. HYDE handles vocals, rhythm guitar and lyrics, and both members compose. K.A.Z plays lead guitar and sings backing vocals. On stage they are joined by Ju-ken on bass, Arimatsu on drums and JIN on keyboards.

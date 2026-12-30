@@ -225,6 +225,8 @@ discography:
     mbid: "30c7a0ce-e70c-4ca9-b152-75ec45f5fdf1"
 bio_sources: "wikipedia, ja.wikipedia, musicbrainz, vkchronicle news"
 bio_written: "2026-12-29"
+wikidata: "Q999313"
+aliases: ["Buck-Tick","BUCK-TICK"]
 ---
 
 BUCK∞TICK (also written Buck-Tick) is a Japanese rock band from Fujioka, Gunma, and is commonly credited as one of the main founders of the visual kei movement. Over four decades they have experimented with many genres, including punk rock, gothic rock and industrial rock.

@@ -131,6 +131,8 @@ discography:
     mbid: "f8689ee9-f9a5-410d-ac02-4def594b6117"
 bio_sources: "wikipedia, ja.wikipedia, musicbrainz, vkchronicle news"
 bio_written: "2026-12-29"
+wikidata: "Q2672625"
+aliases: ["lynch.","Lynch."]
 ---
 
 lynch. (stylized with a period) are a five-piece rock band from Nagoya, Japan. They formed in August 2004, when guitarist Reo left his band Gullet and invited vocalist Hazuki and drummer Asanao to start something new. Reo came up with the name. Hazuki has said the period simply looks sharper in writing. Their stated concept is "uniting heavy music with beautiful melodies." They are rooted in heavy, aggressive sounds such as metal and hardcore, but they put real effort into catchy riffs, rhythms and melodies. They are also known as a live-focused band, and they count Nagoya-kei forerunners Kuroyume, Laputa and Rouage among their influences.

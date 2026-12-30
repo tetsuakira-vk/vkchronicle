@@ -50,6 +50,9 @@ discography:
     mbid: "fa4c7bef-1401-4e66-bd82-841ae468a198"
 bio_sources: "wikipedia, musicbrainz"
 bio_written: "2026-12-30"
+wikidata: "Q65158927"
+aliases: ["Madmans Esprit"]
+instagram: "madmansesprit"
 ---
 
 Madmans Esprit is a South Korean band formed in Seoul in 2010 and highly inspired by visual kei. Frontman Kyuho describes the music as "Depressive Suicidal Blackened Pop", an ironic nod to Depressive Suicidal Black Metal. The project began as the solo work of Lee Kyuho, who sang in Korean, Japanese, English and German and handled the composing, writing, recording and mixing himself. Session musicians, originally Nansi on bass, Hojin on drums and Jungbin on guitar, joined him for concerts and recordings. Jungbin suggested the band's name, and Kyuho accepted it because he thought it sounded cool.

@@ -100,6 +100,8 @@ discography:
     mbid: "2dc064d8-67ee-40e7-bcad-9409df3e72c4"
 bio_sources: "wikipedia, ja.wikipedia, musicbrainz, vkchronicle news"
 bio_written: "2026-12-29"
+wikidata: "Q256319"
+aliases: ["the GazettE","The GazettE"]
 ---
 
 The GazettE (originally Gazette, written in Japanese as ガゼット) is a Japanese visual kei band formed in Kanagawa in early 2002. The name is an intentional misspelling of "cassette." The group has handled its songs, visuals and video work in-house since the beginning. Ruki (vocals), Reita (bass) and Uruha (lead guitar) started the band after previous visual kei projects, and were joined by Aoi (rhythm guitar) and drummer Yune. Yune left in early 2003 and was replaced by Kai, who has been the drummer ever since.

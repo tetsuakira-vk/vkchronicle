@@ -80,6 +80,8 @@ discography:
     mbid: "1c11e9bf-983d-408b-8faa-e66b8f2d2edd"
 bio_sources: "wikipedia, ja.wikipedia, musicbrainz"
 bio_written: "2026-12-29"
+wikidata: "Q1108663"
+aliases: ["DaizyStripper"]
 ---
 
 DaizyStripper (デイジーストリッパー) is a Japanese visual kei rock band, nicknamed "Daizy" by fans. They formed in March 2007, built around guitarist Mayu. Mayu and bassist Rei had been thinking of starting a band when Mayu liked the singing of Yugiri, who had come to see Mayu's former band Clavier play live. The band's stated concept is writing songs with melodies that stay in the listener's ear. Yugiri is known for high-pitched vocals that go above the typical female range. The name pairs the innocence of a "daisy" with the adult exposure of a "stripper".

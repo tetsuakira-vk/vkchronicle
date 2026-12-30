@@ -28,6 +28,8 @@ discography:
     mbid: "3e48911d-a58f-4c17-b3fc-8ddd187ecb2c"
 bio_sources: "wikipedia, ja.wikipedia, musicbrainz, vkchronicle news"
 bio_written: "2026-12-29"
+wikidata: "Q114232339"
+aliases: ["Petit Brabancon"]
 ---
 
 Petit Brabancon is a Japanese supergroup formed in 2021. The lineup is vocalist Kyo (DIR EN GREY, Sukekiyo), drummer yukihiro (L'Arc~en~Ciel, Acid Android, DIE IN CRIES, ZI:KILL), guitarist Miya (MUCC), guitarist Antz (Tokyo Shoegazer, Acid Android) and bassist Hirofumi Takamatsu (THE NOVEMBERS). Miya, Antz and Takamatsu also sing backing vocals.

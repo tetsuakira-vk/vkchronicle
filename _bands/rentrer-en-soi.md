@@ -48,6 +48,8 @@ discography:
     mbid: "2eda10cc-c1e4-364f-a61a-00c234508a44"
 bio_sources: "wikipedia, ja.wikipedia, musicbrainz"
 bio_written: "2026-12-29"
+wikidata: "Q2554593"
+aliases: ["Rentrer en Soi","RENTRER EN SOI"]
 ---
 
 Rentrer en Soi (リエントール アン ソイ) was a Japanese visual kei band that formed in 2001 and disbanded in 2008. The name is French and is usually rendered as "self-return" or "entering yourself". The band chose not to use the standard French pronunciation. Over their seven years they worked with the theme of the flow of time: people have a past, so they return to themselves, live in the present and create the future.

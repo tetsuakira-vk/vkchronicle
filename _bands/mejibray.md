@@ -46,6 +46,8 @@ discography:
     mbid: "bc433df4-973a-4958-ab87-4c33989e2a1c"
 bio_sources: "wikipedia, ja.wikipedia, musicbrainz"
 bio_written: "2026-12-29"
+wikidata: "Q11231354"
+aliases: ["Mejibray","MEJIBRAY"]
 ---
 
 Mejibray is a Japanese visual kei band that began activity on June 18, 2011. It started around vocalist Tsuzuku, who had previously fronted VanessA. At first the project was his solo venture with supporting members, who then joined to make a five-piece. The lineup was Tsuzuku on vocals, MiA and Ippu on guitar, Koichi on bass and Meto on drums. Ippu left on October 1, 2011, and the band continued as a four-piece. The group was signed to White Side Group.

@@ -74,6 +74,8 @@ discography:
     mbid: "cd284e01-d228-4cbd-a07a-7a3ae6a7c3e9"
 bio_sources: "ja.wikipedia, vkchronicle news"
 bio_written: "2026-12-29"
+wikidata: "Q5272175"
+aliases: ["DIAURA"]
 ---
 
 DIAURA is a Japanese visual kei rock band formed on December 15, 2010. The group began after the breakup of an earlier band, Varuna, when vocalist yo-ka and guitarist Kei started again as a duo, with no permanent bassist or drummer. yo-ka has said that Varuna failed because the members could not get along as they wished, so this time he wanted to work only with people who were facing the same direction musically.

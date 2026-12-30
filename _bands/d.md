@@ -136,6 +136,8 @@ discography:
     mbid: "7e5d0494-2e95-46c0-86d7-be77f4e3cf75"
 bio_sources: "wikipedia, ja.wikipedia, musicbrainz"
 bio_written: "2026-12-29"
+wikidata: "Q975197"
+aliases: ["D"]
 ---
 
 D (ディー, Dī) is a Japanese visual kei metal/rock band formed in 2003 by Asagi, Ruiza and Sin, after their previous band Syndrome disbanded. Their music ranges from heavy guitar songs to melancholic ballads, and it also draws on medieval music and folk dance from around the world. Their lyrics deal with love, human nature and esoteric themes such as spirituality and the relationship between people and nature. Their costumes are closely tied to the stories they tell.

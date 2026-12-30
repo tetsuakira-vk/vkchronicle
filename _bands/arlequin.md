@@ -16,6 +16,8 @@ status: "active"
 wiki_photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Arlequinband.jpg/330px-Arlequinband.jpg"
 bio_sources: "wikipedia, ja.wikipedia, vkchronicle news"
 bio_written: "2026-12-29"
+wikidata: "Q86727950"
+aliases: ["Arlequin","アルルカン"]
 ---
 
 Arlequin (アルルカン, Arurukan) is a Japanese visual kei rock band formed in Tokyo in 2013. The band began when vocalist Aki and guitarist Nao, and guitarist Kuruto and bassist Shohei, each proposed starting a band. Drummer Tamon joined Kuruto and Shohei first, and Aki and Nao then came on board. The name is the French term for harlequin, the clownish stage character, and was chosen to give the band an "eccentric" and "toxic" image.

@@ -110,6 +110,8 @@ discography:
     mbid: "dd1583a7-995b-4e6a-815c-37a0a5ee2140"
 bio_sources: "wikipedia, ja.wikipedia, vkchronicle news"
 bio_written: "2026-12-29"
+wikidata: "Q721730"
+aliases: ["Matenrou Opera","摩天楼オペラ"]
 ---
 
 Matenrou Opera (摩天楼オペラ, "Skyscraper Opera") is a Japanese visual kei symphonic power metal band. They formed in autumn 2006 around vocalist Sono and drummer Yuu, who had previously played together in Jeniva. The band is unusual in the visual kei scene for having a keyboardist in its five-piece lineup. Their concept is a fusion of the modern and traditional beauty. Sono took the name from the subtitle of the anime BLOOD+. In his explanation, the skyscraper stands for heavy rock and digital sound, and the opera for older, beautiful music such as piano and classical. The band is known for symphonic-metal-influenced songs, strong musicianship, and Sono's high voice and vibrato. Sono is the leader and writes most of the music and lyrics.

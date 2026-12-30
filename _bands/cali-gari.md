@@ -266,6 +266,8 @@ discography:
     mbid: "f4e8aef2-5a89-4f15-850b-5b1416559090"
 bio_sources: "wikipedia, ja.wikipedia, musicbrainz"
 bio_written: "2026-12-29"
+wikidata: "Q2934070"
+aliases: ["Cali≠gari","cali≠gari"]
 ---
 
 Cali Gari, stylized as cali≠gari, is a Japanese visual kei experimental rock band formed around the concept of erotic grotesque. The name comes from the film The Cabinet of Dr. Caligari. Fans are called "Galists," short for "Karigarist," meaning a devotee of cali≠gari.

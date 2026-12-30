@@ -65,6 +65,8 @@ discography:
     mbid: "e94e6fb2-3651-4b45-aa2e-de3587484265"
 bio_sources: "wikipedia, ja.wikipedia"
 bio_written: "2026-12-29"
+wikidata: "Q852891"
+aliases: ["Girugamesh","girugämesh"]
 ---
 
 Girugamesh (ギルガメッシュ), sometimes stylised as girugämesh, are a Japanese rock band from Chiba. Their name comes from a Final Fantasy character. The band formed in 2003 and began activity with their final lineup in 2004. Their stated band concept is "otokodama" (男魂). The lineup is Satoshi on lead vocals, Nii on guitar, Shu on bass and backing vocals, and Ryo (written Яyo) on drums. Nii and Shu have been friends since elementary school and started the band together, with Ryo and Satoshi joining after a search for members around Chiba. Nii and Ryo are real brothers, with Nii the elder, which they revealed when they joined Twitter in 2014.

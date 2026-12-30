@@ -8,6 +8,8 @@ lastfm_slug: "HANABIE."
 cdjapan_url: "https://www.cdjapan.co.jp/searches?term.artist_name_search=HANABIE.&genre=JPOP&subgenre_id=VK"
 bio_sources: "wikipedia, ja.wikipedia"
 bio_written: "2026-12-30"
+wikidata: "Q115461509"
+aliases: ["HANABIE.","花冷え。"]
 ---
 
 HANABIE. (花冷え。, Hanabie) are a Japanese band from Tokyo whose lineup is Yukina on vocals, Matsuri on guitar and clean vocals, Hettsu on bass and Chika on drums. Their sound is built on metalcore, hardcore punk and nu metal, with influences from electronica, J-pop and Harajuku culture. They call the result "Harajuku-core", a term that began appearing on their merchandise after comments from overseas fans. They are signed to Epic Records Japan, a Sony Music Japan label.

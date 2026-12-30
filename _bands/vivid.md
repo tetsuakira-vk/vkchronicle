@@ -34,6 +34,8 @@ discography:
     mbid: "32af20aa-963f-4a96-a72c-26d67a6f91d3"
 bio_sources: "wikipedia, ja.wikipedia"
 bio_written: "2026-12-29"
+wikidata: "Q1999619"
+aliases: ["ViViD"]
 ---
 
 ViViD (stylized as ViViD) is a Japanese visual kei rock band from Tokyo. The name comes from a word meaning vivid and dazzling, chosen to express the idea of cherishing each member's individuality and continuing to shine. Their concept is "Melodic Mixture Rock", combining rap and hard-edged songs with mixture-rock elements.

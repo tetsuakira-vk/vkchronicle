@@ -142,6 +142,8 @@ discography:
     mbid: "7468472d-0f50-4ffb-8c22-dfc9ac121adb"
 bio_sources: "wikipedia, ja.wikipedia, vkchronicle news"
 bio_written: "2026-12-29"
+wikidata: "Q44606"
+aliases: ["Gackt","GACKT"]
 ---
 
 Gackt (stylized GACKT; real name Gakuto Oshiro) is a Japanese singer-songwriter, musician, record producer and actor. He was born on July 4, 1973, in Okinawa, and moved around Yamaguchi, Fukuoka, Shiga, Osaka and Kyoto because of his father's work. His father was a trumpet-playing music teacher, and Gackt grew up on classical music and enka. His parents started him on classical piano at age three, and he has named Chopin as the foundation of his music. He only became interested in rock in high school, and went on to master modern percussion.

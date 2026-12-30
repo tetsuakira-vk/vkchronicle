@@ -15,6 +15,8 @@ top_albums:
 status: "active"
 bio_sources: "wikipedia, ja.wikipedia, vkchronicle news"
 bio_written: "2026-12-29"
+wikidata: "Q97576863"
+aliases: ["KIZU","キズ"]
 ---
 
 KIZU (キズ) is a Japanese visual kei rock band that began activity in 2017. The lineup is Lime (来夢) on vocals and guitar, Reiki on guitar, Yue (ユエ) on bass, and Kyonosuke (きょうのすけ) on drums. Lime writes the lyrics and music for all of the band's songs. He was given intensive piano training as a child and names classical music as the foundation of his own taste, and many KIZU songs carry classical elements. Reiki, from Niigata, previously played in the visual kei band Ryticia with Ryusei of Mamireta. Kyonosuke, from Tokyo, was once a roadie for Meto of Mejibray.

@@ -71,6 +71,8 @@ discography:
     mbid: "a1da6525-6c7a-492d-a378-3906f8764d7b"
 bio_sources: "wikipedia, ja.wikipedia"
 bio_written: "2026-12-29"
+wikidata: "Q120753"
+aliases: ["Kagrra","Kagrra,"]
 ---
 
 Kagrra, (神樂, also written カグラ) was a Japanese visual kei folk rock band. They formed in October 1998 under the name Crow, with a concept built around Japanese tradition from the start. Crow were first signed to Key Party Records. In 2000 they moved to PS Company and, on June 3, changed their name to Kagrra. On January 1, 2004, they added the comma to become Kagrra, and made their major debut with the single "Urei" (愁) on Columbia Music Entertainment.

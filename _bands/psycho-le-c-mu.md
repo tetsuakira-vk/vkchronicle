@@ -69,6 +69,8 @@ discography:
     mbid: "89b33767-d065-4aa6-a6e9-0c9a5943a012"
 bio_sources: "wikipedia, ja.wikipedia, musicbrainz, vkchronicle news"
 bio_written: "2026-12-29"
+wikidata: "Q281963"
+aliases: ["Psycho le Cému","Psycho le Cemu"]
 ---
 
 Psycho le Cému is a Japanese visual kei band formed in 1999 in Himeji, Hyogo Prefecture. The lineup is Daishi on vocals, Lida on guitar (and band leader), Aya on guitar and dance, Seek on bass, and Yura-sama on dance, vocals and drums. Their stated concept is to avoid being bound by any musical genre and to keep breaking down their own starting point as artists.

@@ -68,6 +68,8 @@ discography:
     mbid: "1c90190c-faa6-4a68-ab8a-a6e50269c84a"
 bio_sources: "wikipedia, ja.wikipedia, musicbrainz, vkchronicle news"
 bio_written: "2026-12-29"
+wikidata: "Q16743055"
+aliases: ["Royz"]
 ---
 
 Royz is a Japanese visual kei rock band that began activities in Osaka on September 28, 2009. The group was built around Kazuki and Tomoya, who had played together in a previous band. They were joined by Koudai and Subaru, who had met through mixi. Guitarist Kuina joined on February 14, 2010, making Royz a five-piece with twin guitars.

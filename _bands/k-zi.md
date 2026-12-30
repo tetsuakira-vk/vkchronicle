@@ -33,6 +33,8 @@ discography:
     mbid: "88ebd0d6-20db-40b7-8cee-9f18d6e5f047"
 bio_sources: "wikipedia, ja.wikipedia"
 bio_written: "2026-12-29"
+wikidata: "Q2339715"
+aliases: ["Közi"]
 ---
 
 Közi (born May 29, 1972) is a Japanese guitarist, singer-songwriter and DJ from Niigata. He is best known as a guitarist and composer in Malice Mizer. Since that band's hiatus he has kept busy with a string of bands and solo projects. He first learned bass, because everyone else wanted to play guitar, and played in cover bands around his hometown. He took up guitar after moving to Tokyo at eighteen.

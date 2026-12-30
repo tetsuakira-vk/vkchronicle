@@ -72,6 +72,8 @@ discography:
     mbid: "23cdc134-8ddc-40db-8b22-c8975fe0da06"
 bio_sources: "wikipedia, ja.wikipedia, vkchronicle news"
 bio_written: "2026-12-29"
+wikidata: "Q65228147"
+aliases: ["Dezert","DEZERT"]
 ---
 
 Dezert (stylized as DEZERT) is a Japanese visual kei rock band formed in 2011. The current line-up is Chiaki on vocals and guitar, Miyako on guitar, Sacchan on bass, and Sora on drums. Sacchan is regarded as the band's leader. Chiaki writes nearly all of the music and lyrics.

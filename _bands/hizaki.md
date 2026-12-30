@@ -62,6 +62,8 @@ discography:
     mbid: "8dd63dc7-9170-4e2c-a05d-90dc9d7a35e1"
 bio_sources: "wikipedia, ja.wikipedia"
 bio_written: "2026-12-29"
+wikidata: "Q2313459"
+aliases: ["HIZAKI"]
 ---
 
 Hizaki (stylized as HIZAKI) is a Japanese visual kei metal musician, born on February 17, 1979, and raised in the countryside of Shiga Prefecture. He is best known as the guitarist of the symphonic power metal band Versailles. He is also a member of Jupiter and has a solo career.

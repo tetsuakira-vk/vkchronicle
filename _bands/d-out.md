@@ -138,6 +138,8 @@ discography:
     mbid: "7e5d0494-2e95-46c0-86d7-be77f4e3cf75"
 bio_sources: "wikipedia, ja.wikipedia, musicbrainz, vkchronicle news"
 bio_written: "2026-12-29"
+wikidata: "Q2525661"
+aliases: ["D=OUT","ダウト"]
 ---
 
 D=OUT (ダウト, Dauto) is a Japanese visual kei rock band that began activities in December 2006. It grew out of Kouki's earlier band, Mist of Rouge, which disbanded in 2003. Kouki formed D=OUT with guitarists Ibuki and Hikaru, bassist Reika and drummer Minase. The band was officially unveiled at its own event in Shinjuku on March 4, 2007, and its debut single, "Flashback", was released the same day. Their stated concept is to be "patriotic entertainers" (愛国心的エンターティナー).

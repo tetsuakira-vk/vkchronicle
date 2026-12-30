@@ -54,6 +54,8 @@ discography:
     mbid: "b0c5e8f1-53ef-4bce-b5ad-26f25b3fe90c"
 bio_sources: "ja.wikipedia, vkchronicle news"
 bio_written: "2026-12-29"
+wikidata: "Q1273059"
+aliases: ["D'ESPAIRSRAY","D'espairsRay"]
 ---
 
 D'espairsRay (read "Dispa-Ray," often shortened to "Dispa") is a Japanese visual kei rock band whose name is said to mean despair and light. From June 2008 the band's logo was written in all capitals as D'ESPAIRSRAY, though the official name remains D'espairsRay. They formed in Tokyo on September 9, 1999, with the four members who made up the band throughout its career: HIZUMI on lead vocals, Karyu on guitar, programming and backing vocals, ZERO on bass and backing vocals, and TSUKASA on drums, percussion and programming. TSUKASA is the band's leader.

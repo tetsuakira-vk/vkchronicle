@@ -124,6 +124,8 @@ discography:
     mbid: "f0b4beb8-abc2-4d11-8f3d-a1d18407a443"
 bio_sources: "wikipedia, ja.wikipedia, musicbrainz, vkchronicle news"
 bio_written: "2026-12-29"
+wikidata: "Q24760"
+aliases: ["LUNA SEA"]
 ---
 
 LUNA SEA are a Japanese rock band from Kanagawa Prefecture and one of the most successful and influential acts in the visual kei movement. The name means "moon and sea." The band began as Lunacy, formed in 1986 by childhood friends J and INORAN while they were in high school. The name referred to the "madness" they felt in their sound. On January 16, 1989, SHINYA and SUGIZO joined, and RYUICHI came aboard on May 6. That lineup played its first show at Machida Play House on May 29, 1989, and remained unchanged until SHINYA's death in February 2026.

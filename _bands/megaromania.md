@@ -40,6 +40,8 @@ discography:
     mbid: "4e71d543-cdc0-462a-b3f2-23dc4b30d9ad"
 bio_sources: "ja.wikipedia"
 bio_written: "2026-12-29"
+wikidata: "Q4043916"
+aliases: ["Megaromania","メガロマニア"]
 ---
 
 Megaromania were a five-piece visual kei heavy metal band who debuted in 2008 on UNDER CODE PRODUCTION. They formed in March 2008 around vocalist Sui and guitarist Misery, who had both played in Metis Gretel, an indie visual kei band active in the Kanto region from 2004 to 2008. The band's concept was "the aesthetics of creation." Bassist Hyoga, guitarist Chikage and drummer Leda joined afterwards. Under KISAKI's UNDER CODE PRODUCTION, they began playing live on June 1, 2008.

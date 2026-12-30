@@ -142,6 +142,8 @@ discography:
     mbid: "073072f2-6907-4b15-8cf2-b9b082c4b654"
 bio_sources: "wikipedia, ja.wikipedia"
 bio_written: "2026-12-29"
+wikidata: "Q311181"
+aliases: ["Miyavi","MIYAVI"]
 ---
 
 Takamasa Ishihara, known as MIYAVI (雅), was born on September 14, 1981, in Osaka to a Japanese mother and a Korean father. He is a guitarist, singer-songwriter, record producer and actor, known for playing guitar with a finger-slapping technique instead of a pick. The style is percussive, and he has said it was influenced by slap bass and the shamisen. He has been nicknamed the "Samurai Guitarist", and he calls his fans "Co-miyavi".

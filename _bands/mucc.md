@@ -210,6 +210,8 @@ discography:
     mbid: "e7cce902-60eb-46df-baa8-bed494e45985"
 bio_sources: "wikipedia, ja.wikipedia, musicbrainz, vkchronicle news"
 bio_written: "2026-12-29"
+wikidata: "Q1052727"
+aliases: ["MUCC"]
 ---
 
 MUCC (Mukku in Japanese, stylized in capitals) is a visual kei rock band formed in Ibaraki Prefecture in 1997. The current lineup is vocalist Tatsuro, guitarist Miya and bassist Yukke. Miya, Tatsuro (then known as "Tattoo"), bassist Hiro and drummer Satochi started the band as high school students who had been friends since primary school. Their first concert was held at the Shimamura Music store in Mito on May 4, 1997. Hiro left in February 1999 and was replaced by Miya's childhood friend Yukke. Satochi left after a tour final in October 2021, and Allen supported the band on drums from 2021 to 2025. Toru Yoshida has also played piano and keyboards as a support member.

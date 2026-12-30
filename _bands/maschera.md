@@ -30,6 +30,8 @@ discography:
     mbid: "be8723b5-d663-4d21-8e1b-b6cad71b50bd"
 bio_sources: "ja.wikipedia"
 bio_written: "2026-12-29"
+wikidata: "Q6782866"
+aliases: ["MASCHERA"]
 ---
 
 MASCHERA (マスケラ) are a Japanese visual kei rock band from Himeji in Hyogo Prefecture. Their name is Italian for "mask." They formed on 24 September 1992 and disbanded in 2000. In their indie days they were based mainly in their home city of Himeji, with the live house Himeji Beta as a regular base.

@@ -45,6 +45,8 @@ discography:
     mbid: "733d9d01-05f4-46df-bbf4-b5c9b300061f"
 bio_sources: "wikipedia, ja.wikipedia, musicbrainz, vkchronicle news"
 bio_written: "2026-12-29"
+wikidata: "Q163604"
+aliases: ["Moi dix Mois"]
 ---
 
 Moi dix Mois (French for "My Ten Months") is a Japanese gothic metal act founded by Mana on March 19, 2002, about three months after Malice Mizer announced an indefinite hiatus. Mana has said he started the project because he wanted to play black metal. He is the guitarist and sole songwriter, and the only constant member through many lineup changes. The music is released on his own label, Midi:Nette.

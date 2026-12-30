@@ -72,6 +72,8 @@ discography:
     mbid: "b721c75a-c5da-4ebe-9d0b-c6d450fd89f6"
 bio_sources: "ja.wikipedia, musicbrainz"
 bio_written: "2026-12-29"
+wikidata: "Q1208949"
+aliases: ["DuelJewel"]
 ---
 
 DuelJewel is a Japanese visual kei band formed in January 1997 and often shortened to Duel. The name is written with no space between "Duel" and "Jewel". It means "collision of jewels" and reflects the idea of clashing individual talents, personalities and music to create something that shines brighter than anything else. Fans are called Jewelry.

@@ -12,6 +12,8 @@ status: "disbanded"
 formed: "2014"
 bio_sources: "wikipedia, ja.wikipedia, musicbrainz"
 bio_written: "2026-12-29"
+wikidata: "Q20983104"
+aliases: ["Pentagon","ペンタゴン"]
 ---
 
 Pentagon (ペンタゴン) is a Japanese visual kei rock band. Its lineup was Chizuru (千吊) on vocals, Taku (拓) and Yutori (ゆとり) on guitar, Minpha (眠花) on bass, and Atsuki (篤輝) on drums.

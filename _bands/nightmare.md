@@ -116,6 +116,8 @@ discography:
     mbid: "e012b7e5-e034-4b70-be51-f5656c29992c"
 bio_sources: "wikipedia, ja.wikipedia, musicbrainz, vkchronicle news"
 bio_written: "2026-12-29"
+wikidata: "Q130790"
+aliases: ["Nightmare","ナイトメア"]
 ---
 
 Nightmare (ナイトメア) are a Japanese visual kei rock band formed in Sendai on January 1, 2000, while most of the members were still in high school. Guitarists Sakito and Hitsugi started the band, and bassist Ni~ya and vocalist Yomi joined them. They began as a cover band before writing their own songs. Drummer Ruka joined in 2000, and the line-up of Yomi, Sakito, Hitsugi, Ni~ya and Ruka has been unchanged since. Ruka is the band's leader. All five members have named X Japan and Luna Sea as influences. Sakito and Ruka write most of the music, and the lyrics range from social criticism to songs of heartbreak, often dealing with pain and loss.

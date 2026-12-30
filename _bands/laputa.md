@@ -73,6 +73,8 @@ discography:
     mbid: "a1d188a9-633f-3d34-9df1-363b75620562"
 bio_sources: "wikipedia, ja.wikipedia, musicbrainz"
 bio_written: "2026-12-29"
+wikidata: "Q6488447"
+aliases: ["Laputa"]
 ---
 
 Laputa were a Japanese rock band from Nagoya, active from 1993 to 2004. Vocalist aki named the band after the flying island in Gulliver's Travels, and they set out to portray a similarly unrealistic view of the world in their performances. Their stated concept was "Dark, Hard, and Melodious". They are credited, along with Kuroyume, with creating the early Nagoya kei style, which combined heavy metal and gothic rock.

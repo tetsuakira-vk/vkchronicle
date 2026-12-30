@@ -92,6 +92,8 @@ discography:
     mbid: "c4299499-b783-4253-a134-634fcdc71a41"
 bio_sources: "wikipedia, ja.wikipedia, musicbrainz, vkchronicle news"
 bio_written: "2026-12-29"
+wikidata: "Q847793"
+aliases: ["Sadie"]
 ---
 
 Sadie (サディ) is a visual kei rock band from Osaka, formed in February 2005. Vocalist Mao (真緒) and bassist Aki (亜季) were the driving force behind the lineup, which also included lead guitarist Mizuki (美月), rhythm guitarist Tsurugi (剣) and original drummer Sora (空). The members had each been active in music independently beforehand. The name comes from the English word "sad". Mao was in a very low state of mind when the band formed, and the name grew out of that sadness. Their sound is centred on hardcore and metalcore, and their fan club is called UNDEAD. They are signed to Face Music and Mijinko Records.

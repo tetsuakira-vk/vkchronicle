@@ -97,6 +97,8 @@ discography:
     mbid: "29b59e35-d63e-4894-a3e9-6d2791f3f887"
 bio_sources: "wikipedia, ja.wikipedia, musicbrainz, vkchronicle news"
 bio_written: "2026-12-29"
+wikidata: "Q606477"
+aliases: ["LAREINE"]
 ---
 
 Lareine (stylized as LAREINE) was a Japanese visual kei rock band led by vocalist Kamijo. The name is French for "The Queen" and came from Kamijo's interest in French history, particularly Queen Marie Antoinette. The group began in November 1994 as Laliene, formed by Kamijo (then known as Shoki) and guitarist Mayu, who had met while working as staff for Malice Mizer. Drummer Machi, also a former Malice Mizer staffer, joined later, and bassist Emiru came on board in the band's early days. The name changed to Lareine on March 26, 1996. Guitarist Akira was a member from 1996 to 1997.

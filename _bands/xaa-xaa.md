@@ -15,6 +15,8 @@ top_albums:
 status: "active"
 bio_sources: "wikipedia, ja.wikipedia, vkchronicle news"
 bio_written: "2026-12-29"
+wikidata: "Q60986075"
+aliases: ["Xaa-Xaa","ザアザア"]
 ---
 
 Xaa-Xaa (ザアザア, also written XaaXaa) is a Japanese visual kei rock band formed in Osaka in 2014. The current lineup is Kazuki (一葵) on vocals, Haruga (春芽) on guitar, Reiya (零夜) on bass and An (亞ん) on drums. Kazuki and Reiya are brothers. The band began when Reiya, struggling to find members, invited his younger brother to sing. Drummer Roji had played with the two before Xaa-Xaa, and Haruga, who was running an udon shop at the time, gave that up for the band. Haruga was known as Haru until January 2022, when he changed his name to stand out from the many visual kei musicians with the same name. Fans are known as "chudokusha" (addicts), and the band's catchphrase invites listeners to enjoy their world responsibly, as if it were a dose of medicine.
