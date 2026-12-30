@@ -2,6 +2,7 @@
 layout: band
 name: "VAMPS"
 title: "VAMPS"
+instagram: "vamps_insta"
 photo: "https://lastfm.freetls.fastly.net/i/u/ar0/975c139777a148d7a09d2a1e18b886d3.jpg"
 tags: ["visual kei"]
 lastfm_slug: "VAMPS"

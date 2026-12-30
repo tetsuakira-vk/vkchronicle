@@ -2,6 +2,7 @@
 layout: band
 name: "HANABIE."
 title: "HANABIE."
+instagram: "ha_na_bie_"
 photo: "https://lastfm.freetls.fastly.net/i/u/ar0/fb5d01b53361afdaabdba3aae2fe2a06.jpg"
 tags: ["visual kei", "loud kei", "hardcore", "metal"]
 lastfm_slug: "HANABIE."

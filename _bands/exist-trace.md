@@ -2,6 +2,7 @@
 layout: band
 name: "Exist†trace"
 title: "Exist†trace"
+instagram: "existxtrace_19"
 photo: "https://lastfm.freetls.fastly.net/i/u/ar0/8b98dde4f4a24c8f8d2934f917737b09.jpg"
 tags: ["visual kei","loud kei","gothic","metal"]
 lastfm_slug: "Exist%E2%80%A0trace"

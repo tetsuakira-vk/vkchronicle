@@ -2,6 +2,7 @@
 layout: band
 name: "Royz"
 title: "Royz"
+instagram: "royz_official0928"
 photo: "https://lastfm.freetls.fastly.net/i/u/ar0/d85cf1a08b3b401f87d4e6c3341d94b6.jpg"
 tags: ["visual kei","loud kei","hardcore","digital rock"]
 lastfm_slug: "Royz"

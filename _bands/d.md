@@ -2,6 +2,7 @@
 layout: band
 name: "D"
 title: "D"
+instagram: "D_OFFICIAL_GCR"
 photo: "https://lastfm.freetls.fastly.net/i/u/ar0/997a8147527b423e8fc9676e1b96b290.jpg"
 tags: ["visual kei","kote kei","tanbi kei","wafuu kei","experimental","gothic","metal"]
 lastfm_slug: "D"

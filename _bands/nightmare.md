@@ -2,6 +2,7 @@
 layout: band
 name: "Nightmare"
 title: "Nightmare"
+instagram: "nightmare_official_jp"
 photo: "https://lastfm.freetls.fastly.net/i/u/ar0/cca302f32a2042548660d2bbda039d6d.jpg"
 tags: ["visual kei","koteosa kei","jazz","metal"]
 lastfm_slug: "Nightmare"

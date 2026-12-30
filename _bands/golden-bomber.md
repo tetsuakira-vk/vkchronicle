@@ -2,6 +2,7 @@
 layout: band
 name: "Golden Bomber"
 title: "Golden Bomber"
+instagram: "goldenbomber_official"
 aliases: ["Golden Bomber","ゴールデンボンバー","GOLDEN BOMBER"]
 wikidata: "Q1705600"
 wikipedia: "Golden Bomber"

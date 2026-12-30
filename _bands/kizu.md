@@ -2,6 +2,7 @@
 layout: band
 name: "KIZU"
 title: "KIZU"
+instagram: "kizu_official_"
 photo: "https://lastfm.freetls.fastly.net/i/u/ar0/c4ad53b42a67db00937db52064cd21e3.jpg"
 tags: ["visual kei","loud kei","menhera kei","misshitsu kei","shironuri kei","hardcore","experimental","metal"]
 lastfm_slug: "KIZU"

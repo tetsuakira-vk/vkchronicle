@@ -2,6 +2,7 @@
 layout: band
 name: "Sukekiyo"
 title: "Sukekiyo"
+instagram: "sukekiyo_official"
 photo: "https://lastfm.freetls.fastly.net/i/u/ar0/0d65d771e1980dab3182f5f0d2189f6d.jpg"
 tags: ["visual kei","digital rock","experimental"]
 lastfm_slug: "Sukekiyo"

@@ -2,6 +2,7 @@
 layout: band
 name: "MERRY"
 title: "MERRY"
+instagram: "merryofficial"
 photo: "https://lastfm.freetls.fastly.net/i/u/ar0/7968d8637b695341168cda6e14d25cda.jpg"
 tags: ["visual kei","misshitsu kei","jazz","punk"]
 lastfm_slug: "MERRY"

@@ -2,6 +2,7 @@
 layout: band
 name: "Codomo Dragon"
 title: "Codomo Dragon"
+instagram: "codomo_official"
 photo: "https://lastfm.freetls.fastly.net/i/u/ar0/05705135e6b34fe1cf1d9802af1b45e5.jpg"
 tags: ["visual kei","menhera kei","hardcore","digital rock"]
 lastfm_slug: "Codomo+Dragon"
