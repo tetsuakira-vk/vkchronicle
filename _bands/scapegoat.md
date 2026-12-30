@@ -21,6 +21,7 @@ discography:
     type: "ep"
     year: 2024
     mbid: "59f25c4f-723c-4b1f-af97-a8e6301b14d5"
+aliases: ["Scapegoat"]
 ---
 
 Scapegoat's name carries deliberate theological weight—drawn from the biblical Yom Kippur ritual where one goat bears the collective sins of an entire people before being cast into the wilderness. It's a potent metaphor for a band that channeled psychological torment, societal rejection, and raw catharsis into some of Visual Kei's most uncompromising loud kei in recent years. Rather than seeking mainstream acceptance, Scapegoat leaned into the genre's most abrasive, emotionally volatile tendencies, crafting a sound that felt genuinely alienated rather than aestheticized.

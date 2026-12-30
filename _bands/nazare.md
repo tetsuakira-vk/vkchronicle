@@ -43,6 +43,7 @@ discography:
     mbid: "9d721c82-a5e3-43c1-ab73-118a93efb4f0"
 bio_sources: "ja.wikipedia, vkchronicle news"
 bio_written: "2026-12-29"
+aliases: ["NAZARE"]
 ---
 
 NAZARE is a Japanese visual kei act whose recorded output runs from 2019 to 2022. The band is now listed as disbanded.

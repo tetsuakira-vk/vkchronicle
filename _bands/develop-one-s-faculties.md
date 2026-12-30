@@ -9,6 +9,7 @@ cdjapan_url: "https://www.cdjapan.co.jp/searches?term.artist_name_search=Develop
 status: "disbanded"
 origin: "Tokyo, Japan"
 formed: "2014"
+aliases: ["Develop One's Faculties"]
 ---
 
 Develop One's Faculties existed in that rare space where visual kei's theatrical ambition met genuine compositional sophistication—a band that never settled for the aesthetic alone. Formed in Tokyo in late 2014, the lineup crystallized around vocalist yuya (formerly of Minerva and Schwein), guitarist rui (ex-Chemical Pictures), bassist Hiromu, and drummer Johannes, each bringing extensive pedigree from the underground circuit. What distinguished them immediately was their refusal to choose between accessibility and experimentation; their sound balanced hook-laden melodic sensibilities with angular, unpredictable arrangements that kept listeners perpetually off-balance.

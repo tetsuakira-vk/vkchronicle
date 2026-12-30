@@ -20,6 +20,7 @@ discography:
     mbid: "de4b05c3-255e-4dc3-ba7e-86ba9b82e9eb"
 formed: "2005"
 origin: "Tokyo, Japan"
+aliases: ["LIZ"]
 ---
 
 LiZ carved out a distinct presence in Tokyo's underground visual kei circuit by building their sound around a core tension between melodic fragility and aggressive instrumental dynamics. Formed in June 2005, the band—featuring vocalist Rei, guitarist Kai (who joined in July 2006), and drummer Ryo—quickly became fixtures at the capital's most influential live venues, from the intimate confines of Takadanobaba AREA to the mid-sized stages of Meguro Rokumeikan and Ikebukuro CYBER.

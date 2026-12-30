@@ -48,7 +48,7 @@ discography:
 bio_sources: "ja.wikipedia, musicbrainz, vkchronicle news"
 bio_written: "2026-12-29"
 wikidata: "Q11252219"
-aliases: ["Umbrella","Umbrella (清水翔太のアルバム)"]
+aliases: ["Umbrella","Umbrella (清水翔太のアルバム)","umbrella"]
 ---
 
 Umbrella (stylised "umbrella") is a Kansai-based quartet and is currently active. Yui (唯) is the group's vocalist and electric guitarist.

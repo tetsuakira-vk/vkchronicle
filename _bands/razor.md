@@ -25,6 +25,7 @@ discography:
     type: "album"
     year: 2021
     mbid: "ba138071-bba9-4b90-aeb4-9c4e97f20839"
+aliases: ["Razor","RAZOR"]
 ---
 
 Razor cuts through visual kei's theatrical excess with a stripped-down ferocity that feels almost confrontational. Where many VK bands layer synths and atmospherics into ornate soundscapes, Razor weaponizes distortion and raw vocal intensity as their primary storytelling tool, creating what can only be described as aggressive minimalism. The band formed in 2019, emerging from Japan's underground metal-influenced visual kei circuit with a clear mission: to prove that the genre's visual identity didn't require sonic complexity to devastate.

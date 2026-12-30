@@ -35,6 +35,7 @@ discography:
     mbid: "ae11489d-6df3-4a11-8134-732dc0ee1daa"
 bio_sources: "ja.wikipedia, musicbrainz, vkchronicle news"
 bio_written: "2026-12-29"
+aliases: ["DEXCORE"]
 ---
 
 DEXCORE are a Japanese visual kei band who are still active and are marking their tenth anniversary in 2026.

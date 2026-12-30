@@ -27,6 +27,7 @@ discography:
     type: "album"
     year: 2015
     mbid: "cc5da171-516b-4466-8390-4b677f0d7ee2"
+aliases: ["D.I.D."]
 ---
 
 # D.I.D. Band Profile

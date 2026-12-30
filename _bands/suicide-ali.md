@@ -30,6 +30,7 @@ discography:
     type: "album"
     year: 2012
     mbid: "91af1a5a-b1ea-4dd6-acd3-faefb140208d"
+aliases: ["Suicide Ali"]
 ---
 
 Suicide Ali emerged as a distinctive presence within Japan's visual kei movement, bringing a theatrical and avant-garde aesthetic to the genre's landscape. The band carved out their identity through a fusion of visual kei's dramatic visual presentation with intricate j-rock instrumentation, creating a sound that emphasized both technical complexity and emotional intensity. Their approach to the genre reflected the creative experimentation that characterized visual kei during their period of activity, with performances that integrated striking visual elements alongside their musical compositions.

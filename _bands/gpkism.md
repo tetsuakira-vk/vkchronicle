@@ -38,6 +38,7 @@ discography:
     mbid: "947b2fea-57c1-4708-968a-d003ebeee013"
 bio_sources: "ja.wikipedia, musicbrainz"
 bio_written: "2026-12-29"
+aliases: ["GPKISM"]
 ---
 
 GPKISM is a Japanese visual kei act that has been listed among the bands associated with Starwave Records, a Tokyo-based independent visual kei label. The list includes bands that have since left the label.

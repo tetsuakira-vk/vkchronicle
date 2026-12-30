@@ -13,6 +13,7 @@ top_albums:
   - "Kesenai Ame / Muchi na Inochi e"
   - "Tsumugi Ito"
 status: "disbanded"
+aliases: ["Fatima"]
 ---
 
 Fatima occupied a quieter corner of the visual kei landscape, operating during the genre's formative decade with a dedication to emotional craft that earned them a devoted underground following. Active from the late 1990s through 2005, the band built their reputation through a series of releases that prioritized atmosphere and sincerity over spectacle—a quality that made them something of an outlier in a scene where visual provocation was currency.

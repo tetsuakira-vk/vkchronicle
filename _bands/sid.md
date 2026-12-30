@@ -21,7 +21,7 @@ wiki_photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/SID_Singa
 bio_sources: "wikipedia, ja.wikipedia, vkchronicle news"
 bio_written: "2026-12-29"
 wikidata: "Q1115775"
-aliases: ["SID","シド"]
+aliases: ["SID","シド","sid"]
 ---
 
 SID (stylized in capitals, and written シド in Japanese) is a four-piece visual kei rock band signed to Ki/oon. The members are Mao on vocals, Shinji on guitar, Aki on bass and Yuya on drums and percussion. Mao writes the lyrics, and the three instrumentalists each write music.

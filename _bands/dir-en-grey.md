@@ -109,7 +109,7 @@ wiki_photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/DEG_Zenit
 bio_sources: "wikipedia, ja.wikipedia, vkchronicle news"
 bio_written: "2026-12-29"
 wikidata: "Q379852"
-aliases: ["Dir en grey","DIR EN GREY"]
+aliases: ["Dir en grey","DIR EN GREY","Dir En Grey"]
 ---
 
 Dir en grey (stylised DIR EN GREY) are a Japanese band formed on 2 February 1997. The lineup has never changed: vocalist Kyo, guitarists Kaoru and Die, bassist Toshiya and drummer Shinya. Kaoru is the band's leader. They are signed to Firewall Div., a sub-division of Free-Will, and have released twelve full-length albums. They began as a visual kei band, and although their music has changed style many times, it is generally considered a form of metal.
