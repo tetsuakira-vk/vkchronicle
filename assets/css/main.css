@@ -667,14 +667,6 @@ img { max-width: 100%; height: auto; display: block; }
 .bday-item:last-child { border-bottom: none; }
 .bday-band { color: var(--accent); font-weight: 600; }
 
-/* Monthly video & playlist widgets */
-.monthly-video-label { font-size: 0.72rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.06em; margin: 0 0 8px; }
-.monthly-video-wrap { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 8px; }
-.monthly-video-wrap iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
-.playlist-meta { font-size: 0.78rem; color: var(--text-muted); margin: 0 0 10px; }
-.playlist-link { display: inline-block; font-size: 0.85rem; font-weight: 700; color: var(--accent); text-decoration: none; }
-.playlist-link:hover { text-decoration: underline; }
-
 /* Band links on posts (story-bands.html) and the band page's news list */
 .label-pill--band { background: var(--accent); color: #111; }
 .label-pill--band:hover { background: #f5c540; color: #111; }
