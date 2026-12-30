@@ -28,7 +28,15 @@ def parse(path):
     fm, body = parts[1], parts[2].strip()
     m = re.search(r'^image:\s*"?(.*?)"?\s*$', fm, re.M)
     image = m.group(1).strip() if m else ""
-    return {"body": body, "image": image}
+    lm = re.search(r'^labels:\s*(.*)$', fm, re.M)
+    labels = lm.group(1) if lm else ""
+    return {"body": body, "image": image, "labels": labels}
+
+
+# Monthly round-ups (month in review, the month's videos) are made from other
+# posts, so they borrow one of those posts' pictures on purpose. The empty-body
+# check still applies to them.
+ROUNDUP = re.compile(r'"(Month in Review|Monthly Roundup)"', re.I)
 
 
 def main():
@@ -58,7 +66,7 @@ def main():
         if len(data["body"]) < 5:
             issues.append("empty article body")
         img = data["image"]
-        if img and "placeholder" not in img:
+        if img and "placeholder" not in img and not ROUNDUP.search(data["labels"]):
             for other in all_posts:
                 if other == path:
                     continue
