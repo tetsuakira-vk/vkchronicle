@@ -6,7 +6,7 @@ aliases: ["Golden Bomber","ゴールデンボンバー","GOLDEN BOMBER"]
 wikidata: "Q1705600"
 wikipedia: "Golden Bomber"
 ja_wikipedia: "ゴールデンボンバー (バンド)"
-photo: "https://images.weserv.nl/?url=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic221%2Fv4%2Fe9%2F78%2F7d%2Fe9787d26-86e6-b313-f6fb-284a0da65782%2FPA00244390_1_259392_jacket.jpg%2F600x600bb.jpg&w=1200&output=jpg"
+photo: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e9/78/7d/e9787d26-86e6-b313-f6fb-284a0da65782/PA00244390_1_259392_jacket.jpg/600x600bb.jpg"
 tags: ["visual kei"]
 cdjapan_url: "https://www.cdjapan.co.jp/searches?term.artist_name_search=Golden%20Bomber&genre=JPOP&subgenre_id=VK"
 added: "2026-12-30"

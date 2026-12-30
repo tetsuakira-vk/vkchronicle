@@ -5,7 +5,7 @@ title: "ASAGI"
 aliases: ["ASAGI"]
 wikidata: "Q9359281"
 ja_wikipedia: "ASAGI"
-photo: "https://images.weserv.nl/?url=https%3A%2F%2Fwww.club-zy.com%2Fs3%2Fskiyaki%2Fuploads%2Fckeditor%2Fpictures%2F902624%2Fcontent_asa_jk.JPG&w=800&output=jpg"
+photo: "https://www.club-zy.com/s3/skiyaki/uploads/ckeditor/pictures/902624/content_asa_jk.JPG"
 tags: ["visual kei"]
 cdjapan_url: "https://www.cdjapan.co.jp/searches?term.artist_name_search=ASAGI&genre=JPOP&subgenre_id=VK"
 added: "2026-12-30"

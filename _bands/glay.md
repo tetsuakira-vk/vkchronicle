@@ -7,7 +7,7 @@ wikidata: "Q1057960"
 wikipedia: "Glay"
 ja_wikipedia: "GLAY"
 instagram: "glay0525_official"
-photo: "https://images.weserv.nl/?url=https%3A%2F%2Fnew-img.barks.jp%2Fwp-content%2Fuploads%2F2026%2F12%2F09194714%2Ftop-64.jpg&w=800&output=jpg"
+photo: "https://new-img.barks.jp/wp-content/uploads/2026/12/09194714/top-64.jpg"
 tags: ["visual kei"]
 cdjapan_url: "https://www.cdjapan.co.jp/searches?term.artist_name_search=GLAY&genre=JPOP&subgenre_id=VK"
 added: "2026-12-30"

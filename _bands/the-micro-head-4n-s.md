@@ -5,7 +5,7 @@ title: "THE MICRO HEAD 4N'S"
 aliases: ["THE MICRO HEAD 4N'S"]
 wikidata: "Q17217220"
 ja_wikipedia: "THE MICRO HEAD 4N'S"
-photo: "https://images.weserv.nl/?url=https%3A%2F%2Fwww.club-zy.com%2Fs3%2Fskiyaki%2Fuploads%2Fckeditor%2Fpictures%2F900234%2Fcontent_tmhs.jpg&w=800&output=jpg"
+photo: "https://www.club-zy.com/s3/skiyaki/uploads/ckeditor/pictures/900234/content_tmhs.jpg"
 tags: ["visual kei"]
 cdjapan_url: "https://www.cdjapan.co.jp/searches?term.artist_name_search=THE%20MICRO%20HEAD%204N'S&genre=JPOP&subgenre_id=VK"
 added: "2026-12-30"
