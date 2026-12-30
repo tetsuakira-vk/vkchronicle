@@ -27,8 +27,16 @@ discography:
     type: "album"
     year: 2022
     mbid: "6c8ebc78-7e19-4f9a-8cd3-807cd72592e8"
+bio_sources: "wikipedia"
+bio_written: "2026-12-30"
 ---
 
-DIMLIM is a Japanese visual kei rock band that emerged from the vibrant underground music scene, establishing themselves as a distinctive force within the genre through their theatrical aesthetics and dynamic musical approach. The group combines the visual extravagance characteristic of visual kei—elaborate costumes, dramatic makeup, and carefully crafted stage personas—with heavy rock instrumentation and emotionally charged performances. Their visual presentation is as integral to their identity as their music, creating an immersive experience that captivates audiences across Japan and internationally among visual kei enthusiasts.
+DIMLIM (stylized in capitals) was a Japanese visual kei rock band formed in April 2017. The founding lineup was Sho, Retsu, Ryuya (formerly of Deviloof), Issei (formerly of D.I.D) and Tsubasa. According to Retsu, the name comes from "DIM", meaning somber, and "LIM", meaning gear.
 
-The band has garnered significant recognition within the visual kei community for their compelling compositions, including notable tracks like "vanitas" and "Rijin," which showcase their ability to blend aggressive guitar work with atmospheric elements and introspective lyricism. DIMLIM represents the contemporary evolution of visual kei, appealing to both longtime genre devotees and newer audiences drawn to the movement's artistic ambition. Their contribution to the modern visual kei landscape highlights the genre's continued relevance and its capacity to evolve while maintaining the theatrical and emotional intensity that defines the scene. Through their performances and recordings, DIMLIM has solidified their position as an important act within Japan's rock music underground.
+Their debut EP, Various, was first sold on June 3, 2017 exclusively at their first oneman show at Ikebukuro Black Hole. It went on general sale on August 23, 2017, alongside a video clip for "Shoucho" on YouTube. Issei and Tsubasa left that November. At their first anniversary concert on June 3, 2018, DIMLIM released the double single "Watashi..." and "Boku...", and announced the album Chedoara, which came out on August 8, 2018. That December they played the Metal Square vol. 4 festival in Shibuya.
+
+In June 2019 they released the single "Rijin", with a video set in a hospital. Sho told the magazine Toppa that he has dissociative disorder, and that the song draws on his experience of it. In August, guitarist Ryuya and bassist Taishi left after a show at Tsutaya O-West, Taishi because of illness and Ryuya because of artistic differences. Sho, Retsu and drummer Hiroshi carried on as a trio. The album Misc. was postponed from December 2019 and released on January 28, 2020. The video for "What's up?" showed a less heavy musical direction.
+
+In 2020 they launched the merchandise brand "Dimer Tokyo" and announced shows in Mexico, Brazil, Chile and Russia, though all were postponed because of the COVID-19 pandemic.
+
+Sho has named Dir En Grey and their vocalist Kyo as major influences. Retsu has cited The Gazette, Bring Me the Horizon, Erra and Periphery. DIMLIM announced their disbandment in December 2021, with a final show scheduled for February 25, 2022 at Shibuya WOMB.
