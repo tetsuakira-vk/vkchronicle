@@ -1,0 +1,11 @@
+{%- comment -%}
+  The band pages this post is about: a post label that is one of a band
+  page's `aliases` (kept up to date by band-builder.js in vknewsblog).
+  Sets story_bands for the post layout.
+{%- endcomment -%}
+{%- assign story_bands = "" | split: "" -%}
+{%- for label in page.labels -%}
+  {%- assign hit = site.bands | where_exp: "b", "b.aliases contains label" | first -%}
+  {%- if hit -%}{%- assign story_bands = story_bands | push: hit -%}{%- endif -%}
+{%- endfor -%}
+{%- assign story_bands = story_bands | uniq -%}

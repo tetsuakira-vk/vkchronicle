@@ -10,10 +10,12 @@ layout: default
       </div>
       {% endif %}
 
+      {% include story-bands.html %}
       <header class="post-header">
         <div class="post-labels">
           {% for label in page.labels %}
-          <a href="/label/?tag={{ label | url_encode }}" class="label-pill">{{ label }}</a>
+          {% assign band = story_bands | where_exp: "b", "b.aliases contains label" | first %}
+          {% if band %}<a href="{{ band.url }}" class="label-pill label-pill--band">{{ label }}</a>{% else %}<a href="/label/?tag={{ label | url_encode }}" class="label-pill">{{ label }}</a>{% endif %}
           {% endfor %}
         </div>
         <h1 class="post-title">{{ page.title }}</h1>
@@ -26,6 +28,17 @@ layout: default
       <div class="post-body">
         {{ content }}
       </div>
+
+      {% if story_bands.size > 0 %}
+      <div class="story-bands">
+        {% for band in story_bands %}
+        <a href="{{ band.url }}" class="story-band">
+          {% if band.photo %}<img src="https://images.weserv.nl/?url={{ band.photo | url_encode }}&w=160&h=160&fit=cover&a=attention&output=jpg" alt="" loading="lazy">{% endif %}
+          <span><small>Band profile</small>More on {{ band.name }} →</span>
+        </a>
+        {% endfor %}
+      </div>
+      {% endif %}
 
       {% if page.youtube_id %}
       <div class="post-video">
@@ -43,7 +56,8 @@ layout: default
       <footer class="post-footer">
         <div class="post-labels-footer">
           {% for label in page.labels %}
-          <a href="/label/?tag={{ label | url_encode }}" class="label-pill">{{ label }}</a>
+          {% assign band = story_bands | where_exp: "b", "b.aliases contains label" | first %}
+          {% if band %}<a href="{{ band.url }}" class="label-pill label-pill--band">{{ label }}</a>{% else %}<a href="/label/?tag={{ label | url_encode }}" class="label-pill">{{ label }}</a>{% endif %}
           {% endfor %}
         </div>
       </footer>

@@ -674,3 +674,15 @@ img { max-width: 100%; height: auto; display: block; }
 .playlist-meta { font-size: 0.78rem; color: var(--text-muted); margin: 0 0 10px; }
 .playlist-link { display: inline-block; font-size: 0.85rem; font-weight: 700; color: var(--accent); text-decoration: none; }
 .playlist-link:hover { text-decoration: underline; }
+
+/* Band links on posts (story-bands.html) and the band page's news list */
+.label-pill--band { background: var(--accent); color: #111; }
+.label-pill--band:hover { background: #f5c540; color: #111; }
+.story-bands { display: flex; flex-wrap: wrap; gap: 12px; margin: 28px 0 8px; }
+.story-band { display: flex; align-items: center; gap: 12px; padding: 10px 16px 10px 10px; background: var(--bg-card); border: 1px solid var(--accent-border); border-radius: 8px; color: var(--white, #fff); min-height: 44px; }
+.story-band:hover { border-color: var(--accent); text-decoration: none; }
+.story-band img { width: 56px; height: 56px; border-radius: 6px; object-fit: cover; flex: none; }
+.story-band span { display: flex; flex-direction: column; font-weight: 600; }
+.story-band small { font-size: 0.75rem; font-weight: 400; color: var(--accent); }
+.band-news time { color: var(--accent); font-size: 0.85rem; margin-right: 8px; white-space: nowrap; }
+.band-news-more { margin-top: 8px; }

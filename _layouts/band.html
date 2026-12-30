@@ -75,13 +75,23 @@ layout: default
   {% endif %}
   {% endif %}
 
-  {% if page.recent_news %}
-  <h2>Recent News</h2>
+  {%- comment -%} Posts labelled with any spelling of this band (aliases, kept up to date by band-builder.js) {%- endcomment -%}
+  {%- assign band_keys = page.aliases -%}
+  {%- unless band_keys -%}{%- assign band_keys = page.name | split: "|" -%}{%- endunless -%}
+  {%- assign band_posts = "" | split: "" -%}
+  {%- for key in band_keys -%}
+    {%- assign hits = site.posts | where_exp: "p", "p.labels contains key" -%}
+    {%- assign band_posts = band_posts | concat: hits -%}
+  {%- endfor -%}
+  {%- assign band_posts = band_posts | uniq | sort: "date" | reverse -%}
+  {% if band_posts.size > 0 %}
+  <h2>Latest from VK Chronicle</h2>
   <ul class="band-news">
-    {% for post in page.recent_news %}
-    <li><a href="{{ post.url }}">{{ post.title }}</a></li>
+    {% for post in band_posts limit: 8 %}
+    <li><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time> <a href="{{ post.url }}">{{ post.title }}</a></li>
     {% endfor %}
   </ul>
+  {% if band_posts.size > 8 %}<p class="band-news-more"><a href="/label/?tag={{ page.name | url_encode }}">All {{ band_posts.size }} stories →</a></p>{% endif %}
   {% endif %}
 
   <div class="band-links">
