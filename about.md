@@ -19,6 +19,9 @@ image: /assets/images/placeholder.jpg
     <li><strong>Band profiles</strong> are built from sourced facts, such as official sites and encyclopedia entries, and list the band's own links.</li>
   </ul>
 
+  <h2>Affiliate links</h2>
+  <p>Some of our guides include affiliate links, which are always labelled. If you buy through one, VK Chronicle may earn a small commission at no extra cost to you. Partners never decide what we write, and we always point you to official sales first.</p>
+
   <h2>Spotted a mistake?</h2>
   <p>Names, dates and translations matter to fans, and we want to get them right. If something in a story or a band profile is wrong or out of date, tell us what it is and, if you can, link to where the correct information is. We'll check it and fix the page.</p>
 
