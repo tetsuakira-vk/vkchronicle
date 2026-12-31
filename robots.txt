@@ -1,0 +1,11 @@
+---
+layout: null
+permalink: /robots.txt
+---
+# The label pages filter posts by tag in the browser; the ?tag= versions are
+# the same page over and over, so crawlers can skip them
+User-agent: *
+Disallow: /label/?
+Disallow: /label?
+
+Sitemap: {{ site.url }}/sitemap.xml
