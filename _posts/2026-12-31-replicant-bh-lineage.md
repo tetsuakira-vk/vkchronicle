@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "REPLICANT BH Revive BLAMHONEY's Industrial Lineage on Two-Disc 'LINEAGE'"
-date: 2026-12-31T12:00:00.000Z
+date: 2026-12-31T07:30:00.000Z
 labels: ["News", "New Releases", "Album Release", "REPLICANT BH", "BLAMHONEY", "Industrial", "EBM", "Darkwave"]
 source: "https://replicantbh.com/"
 image: "https://images.weserv.nl/?url=https%3A%2F%2Freplicantbh.com%2Fcd_set_1080.jpg&w=1200&output=jpg"
