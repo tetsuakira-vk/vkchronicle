@@ -11,107 +11,264 @@ source_name: "barks.jp"
 
 ---
 
-# Sadie — 12 Years Later: SPECIAL INTERVIEW with Mao
+# Sadie Interview: 12 Years Later with Album 『PANDRA』 — Mao: "Our Natural Selves Unchanged After 12 Years"
 
-Sadie released their album *PANDRA*, their first since reuniting, on December 23rd.
+Sadie released 『PANDRA』, their first album since resuming activities, on December 23rd.
 
-This is the final installment of our member interviews about the album, marking their return after 12 years—featuring vocalist Mao. We hear from the frontman about this work and Sadie in their current state. Be sure to check out the first installment with guitarists Ken and Mizuki from the guitar section, and the second with rhythm section members Aki and Kei.
+This is the final installment of our member interviews about the album, marking their return after 12 years—featuring vocalist Mao's perspective on the work and Sadie today. Be sure to check out the first installment with guitarists Tsurugi and Mizuki from the guitar section, and the second installment with bassist Aki and drummer Kei from the rhythm section.
 
-◆　　　◆　　　◆
+　　　◆　　　◆　　　◆
 
-**Q: Can you share your honest thoughts about the five of you coming together again after an 8-year hiatus?**
+**Q: After an 8-year hiatus, when you all gathered as five people again, what were your honest feelings?**
 
-Mao: Even during that time, we'd see each other individually, but we rarely got all five members together. So particularly in the moment of us making sound together as Sadie, there was definitely some nervousness. The first song we did when we went into the studio was "Camouflage," and I clearly remember all of us saying at once, "This is Sadie!" The vibe in that studio at that moment—just casually gathering, someone casually playing a note—it was exactly like our days in Osaka. It felt like the pause button on a frozen video had been pressed, and that feeling has continued ever since.
+Mao: Even during the break, we'd see each other individually, but it was rare for all five members to be together. Especially when it came to making sounds together for Sadie songs, there was definitely that nervousness. The first time we went into the studio, the first song we played was "迷彩" (Camouflage), and I remember so clearly how everyone said in unison, "That's Sadie!" The vibe in that studio at that moment—the way we casually gathered, casually someone started playing—it was exactly like the days when we were in Osaka. It felt like the play button had been pressed on video that had been paused, and that feeling has continued ever since.
 
-**Q: You were continuously active with The THIRTEEN alongside Mizuki during those 8 years, but did you notice changes in the other three members?**
+**Q: You've been consistently active with Mizuki in The THIRTEEN throughout those 8 years, but did you notice changes in the other three members?**
 
-Mao: Right from the moment we played "Camouflage" once, I could feel what each of them had been doing during that blank period. Ken cultivated things as RAZOR's guitarist, Aki through his own projects and session work. As for Kei, I hadn't heard him play for 8 years, so in that sense it was fresh—but I definitely felt, for better or worse, "this is Kei from back then." Personality-wise though, nothing has changed about these guys at all! The flow of conversation when the five of us talk, the balance of words, how we steer things. Some are story stealers, some stay quietly observant—that balance is uniquely Sadie. But I have noticed growth in how the members are more assertive about their opinions during our activities, and there's definitely increased sense of responsibility.
+Mao: Just hearing "迷彩" once, I could feel what each of them had accomplished during that blank period. Through Tsurugi's work as guitarist for RAZOR, and what Aki had cultivated through his own projects and session work, you could see it coming through. As for Kei, I hadn't heard his drums for 8 years, so in that sense it was fresh. And yeah, I definitely felt that "he's the same Kei as back then," for better or worse. But personality-wise, everyone really hasn't changed at all! The way conversations flow when we're all talking, the rhythm of our words, the way we steer things. There's someone who's an endless talker and someone who just observes silently—that balance is distinctly Sadie. That said, I have noticed growth—like how everyone's become better at voicing their opinions during activities, and how their sense of responsibility has increased.
 
-**Q: After reuniting, you started with the self-cover album *THE REVIVAL OF SADNESS* (released February 2024), then followed with two more revival albums—*THE REVIVAL OF DARKNESS* (December 2024) and *THE REVIVAL OF MADNESS* (December 2025). That was quite a journey.**
+**Q: After resuming, your releases started with the self-cover album 『THE REVIVAL OF SADNESS』 (released February 2024), followed by 『THE REVIVAL OF DARKNESS』 (released December 2024) and 『THE REVIVAL OF MADNESS』 (coming December 2025)—so you're releasing these revival works in sequence.**
 
-Mao: Right. I personally wanted to continue releasing revival albums, because Sadie had no catalog when we came back. Our old recordings aren't on streaming services, and the sound quality was poor anyway. So I thought it made sense to package everything we'd learned over those 8 years using new technology, and we also had a strong partner in Я YOku, formerly of Gulch, as our engineer. I figured we'd release the revival series while also dropping new material somewhere along the way—that's something I'd been thinking about since our reunion.
+Mao: Right. Initially, I had a strong desire to keep releasing revival albums, because when Sadie came back, we had no new material. Our old recordings aren't on streaming services, and the sound quality is poor anyway. So I thought it made sense to package what we'd gained in technical skills over those 8 years—and now we have a strong partner in Я YOku, formerly of Grammargammargrammarmmm—I mean, the ex-Gilgamesh engineer Я YO. So my plan was to release the revival series while eventually getting new songs out somewhere in the mix. That's what I'd been thinking about ever since our comeback.
 
-**Q: I heard that the demo for "Kaminoke no Hana" (The Flower of Darkness) came pretty early on?**
+**Q: Apparently, you heard a demo of "悪の花" (The Wicked Flower) pretty early on.**
 
-Mao: Yeah, around after we released the first revival album, Ken sent me a demo saying, "If Sadie's gonna release a new song now, I think something like this would be cool." I always thought we'd put it out when the timing felt right. I'd actually decided from the start that Ken would write Sadie's first new song after the reunion. Of course, every Sadie song has the essence and spice of all five of us in it, but when it comes down to it, that "Ken-ness" at the core—I think that's what connects most to being "Sadie-like." So even if Ken hadn't brought it, I probably would've said, "Ken, make it." That's how much I trust his songwriting. Maybe it comes down to—I wanted to sing it. I wanted to lay my vocal melody over an instrumental Ken created.
+Mao: Yeah, around after we released the first revival album. Tsurugi sent it over saying, "If Sadie was gonna put out a new song now, I think something like this would be good, y'know?" So we always thought we'd release it when the time was right. I'd actually decided from the start that Sadie's first new song after revival would absolutely be written by Tsurugi. Of course, every Sadie song has the essence and spice of all five of us, but fundamentally, I think what's most "Tsurugi-like" is what's most "Sadie-like." So even if Tsurugi hadn't brought it to me, when we decided to release new material, I probably would've said, "Tsurugi, you write it." That's how much I trust his songwriting—or maybe more than anything, I just *wanted* to sing it. I wanted to layer vocal melodies over an arrangement Tsurugi created, using the voice I have now.
 
-**Q: Right, you hadn't done that for 8 years—layering melody over Ken's compositions.**
+**Q: Right—you hadn't done that for 8 years, laying melodies over Tsurugi's songs.**
 
-Mao: Even during the hiatus, I'd listen to RAZOR songs and think, "that's a great tune" or "if it were me, I'd do the melody like this," and I'd tell Ken. So I was thinking even before the reunion that I wanted to do that with Sadie.
+Mao: During the hiatus, I'd still listen to RAZOR songs and think, "Man, this song's great" or "If it were me, I'd do the melody this way," and I'd tell Tsurugi about it. So even before we reunited, I was thinking I wanted to do that with Sadie.
 
-**Q: Then "Kaminoke no Hana" (released as a single September 2026) must have been exactly that "Sadie-like" quality you were looking for, right?**
+**Q: In that case, "悪の花" (released as a single in September 2026) must have been exactly that "Sadie-ness" you were looking for, right in the center?**
 
-Mao: Definitely. When I heard the demo, I thought, "Yes, exactly this!" We went through various melodic options, checking with the members about which pattern worked best. I wanted to pack all of Sadie's essence into the lyrics too—not just the words themselves, but the meaning. Using the image of a flower that blooms and withers to express the sadness and ache of ourselves. For this newly awakened, reborn Sadie, I intended it to carry a kind of flowering declaration—a proclamation of opening.
+Mao: Totally. When I heard the demo, I thought, "Yes, exactly this!" Then I came up with various melodies, working with the members on "which pattern works best?" and building it up together. I wanted to pack all of Sadie's essence into the lyrics too—not just the words themselves, but in their meaning. We likened ourselves to flowers blooming and wilting, embodying sadness and loneliness. For the reborn Sadie that's newly budding, it's meant to be a kind of blossoming declaration.
 
-**Q: That's why that powerful phrase "vivid life" emerges. Using "Kaminoke no Hana" as the lead single, Mizuki suggested you wanted all five members' compositions on this album?**
+**Q: That's why the powerful phrase "vivid life" appears. With "悪の花" as the lead single, album production began—and apparently Mizuki suggested, "This time, let's include a song from everyone."**
 
-Mao: Right. In this era, you can sketch out the concept and form of a song without being cooped up in a studio, so the proposition was basically, "Wouldn't it be more interesting if all five of us brought something?" It was kind of a vague reason. But for a 12-year gap since the last album, to have all five members composing and fitting everything into one package—there's a certain emotional quality to that, something beautiful. Though Kei himself always had the desire to write songs, he just didn't know how to break through that final wall. With Mizuki's advice and everyone's support, it finally happened.
+Mao: Exactly. These days, you don't have to shut yourself in a studio to create song ideas and form—you can develop things to a certain extent already. So it was kind of a vague feeling like, "Wouldn't it be more interesting if all five of us brought something to the table?" An album 12 years in the making with all members composing and everything fitting into one package—there's something moving and beautiful about it. Plus, Kei himself had always expressed the desire to write songs, but he didn't know how to break through that final barrier. This time, with Mizuki's advice and everyone's help, it finally happened.
 
-**Q: Of course, your compositions are on the album too. What theme or vision did you hold when composing?**
+**Q: Of course, your compositions are also included. What was your theme when composing, or what kind of songs did you want to make?**
 
-Mao: For this album, I thought of myself as creating glue. I had a sense of what the other members would bring, so I wanted to add a type of song nobody else would create—to give the album narrative flow. I figured Ken would obviously write something that could work as the lead single and MV. That's what I was thinking.
+Mao: For this album, I saw myself as creating the adhesive. I could sense the direction of what the other members would bring, so I wanted to add song types that no one else was making—to create narrative flow within the album. I figured Tsurugi would definitely make something that could be a lead track with an MV, so...
 
-**Q: So you ended up with "Valhalla" as track one and "DEVIL OR ANGEL" as track four. "Valhalla" has this mysteriously exotic, entrancing quality—I was surprised the album would open this way!**
+**Q: As a result, you wrote the opening track "Valhalla" and the fourth track "DEVIL OR ANGEL." "Valhalla" has this oriental, mysteriously alluring quality—I was surprised the album opens this way!**
 
-Mao: When I compose, I often think about live performance—how to balance sonic quality, physical sensation, and visual impact. For this one, my starting point was: "What first song would *I* want for an opener?" This time, since the album title is *PANDRA*, I wanted it to be an enchanting box where you don't know what might emerge. From there, I added Oriental elements, Egyptian-flavored melodies, to build an intense atmosphere. The nuance of the riff against Bm tuning, the tempo—it all matched well. With Kei on drums and everyone bracing themselves, it felt like a single mass moving forward.
+Mao: When I compose, I often think about live performances—what balance of sound, physical sensation, and visuals do I want, and what am I trying to convey? But for this song, it started with, "If it were me, what first track would I want for an album opener?" This time, since the album title is 『PANDRA』, I wanted it to be an enchanted box where you don't know what'll come out. From there, I incorporated oriental elements, Egyptian-style melodies, to create this rich atmosphere. The nuance of the riff and the tempo against B tuning mesh perfectly. With Kei on drums holding everything firmly, there's this image of one unified mass set in motion.
 
-**Q: So the album title *PANDRA* was decided relatively early then?**
+**Q: So the album title 『PANDRA』 was decided pretty early on?**
 
-Mao: Yeah. With all five members' songs included, the members' colors would be intensely reflected in the final product. It seemed fitting to call it a "Pandora's box"—that enchanting container where you can't predict what flies out. So I looked up the spelling, and Pandora is spelled P-A-N-D-O-R-A. But I was convinced it was P-A-N-D-R-A, and when I tried fonts I wanted to use, the standard spelling looked so awkward. The version without the "O" absolutely has better balance! I discussed it with the members, and we decided to drop the "O." But the reason we deliberately removed it ties to something specific: the 12 years that passed since our last album *GANGSTA* (2014). A clock hand makes one complete circle in 12 years—I saw that cycle, that circle, as "O." That lost time being restored, being filled in again... that's the meaning I poured into removing the "O."
+Mao: Right. With all five members' songs included, the album has a very vivid reflection of each member's color. That's why the "Pandora's box" concept—an enchanted box where you never know what'll emerge—felt perfect as a title. Then I looked up the actual spelling, and it turns out Pandora's spelled "PANDORA." But honestly, I'd been thinking it was "PANDRA" all along. When I looked for fonts and tried applying them, "PANDORA" just looked awkward to me. Without the "O," the balance is definitely better! So I consulted with the members and decided to drop it. But there's a reason I intentionally removed it—it's absolutely necessary. Those 12 years from the previous album 『GANGSTA』 (released 2014) represent time circling around the clock = an "O." It's the idea that this blank time is being recovered, being filled in—so I dropped the "O" with that meaning in mind.
 
-**Q: The zodiac also completes a cycle in 12 years, so 12 years really is a complete turning point. Back to the songs though—what did you want to capture in "Valhalla"?**
+**Q: The zodiac also completes a 12-year cycle, so 12 years really is a meaningful milestone.**
 
-Mao: "Valhalla" originally means "Hall of the Slain" in Norse mythology—you know how people say "see you in Valhalla," right? It means after the battle ends, we'll meet again even in the afterlife. In other words, with this album marking the start of our five-person battle, whatever struggles, hardship, or pain come our way, we'll fight together and fall together in this war.
+Mao: Exactly.
 
-**Q: That's fitting resolve and spirit for a comeback! And "DEVIL OR ANGEL" is a track where you can almost see the frenzy of a live performance.**
+**Q: Back to the songs—what did you want to depict in "Valhalla," the opening track?**
 
-Mao: Exactly—I composed it with live performance in mind. I thought maybe there should be one song with heavy sonics where we sync our breathing with the audience through rhythm rather than melody. I composed it thinking about tempo from the start, constantly listening to the click. I told Mizuki things like, "Here's where I want the audience to rush in like this," or "There's a break here, the drums come in here, so drop a guitar riff that lands there." We built the foundation that way.
+Mao: Originally, "Valhalla" refers to the "hall of the fallen" in Norse mythology, right? You know how people say, "See you in Valhalla"? That's about the idea of finishing battle and meeting again in the afterlife. So for this album and the five of us beginning new battles—whatever hardship, pain, or sorrow comes—we'll fight together and fall together in battle. That's the meaning.
 
-**Q: The heaviness opens with a whisper though, which is interesting. Looking at the lyrics overall, I really felt that Sadie tends toward sadness and darkness. Did that become clearer when compared to The THIRTEEN?**
+**Q: That's a fitting message of determination for a comeback. And "DEVIL OR ANGEL" is a track where you can really envision the frenzy of a live performance.**
 
-Mao: Ken's compositions are incredibly pop, you know. Pop and easy to listen to, but not "bright"—there's always that loneliness and ache there. Mizuki's songs are bright, so if you pile on melancholic feelings or exclusionary elements, the song and lyrics clash. That's why Ken's tracks tend to get straightforward, serious lyrics that make the song feel sincere. I definitely match my style to the composer's soul color.
+Mao: It's definitely composed with live performance in mind. I thought it might be good to have a song with heavy sound where, instead of melody, you match your breathing with the audience through rhythm. I even considered the tempo from the start, constantly listening to the click track. Then I'd tell Mizuki things like, "At this point, I want the audience to jump in this way," or "There's a break here and drums go in here, so lay down a guitar riff that fits that moment." We built up the foundation like that.
 
-**Q: Exactly—track six, "BLACK HOLE," you can tell immediately it's Mizuki's song with that "sunny" quality. And having you trade vocals with the string section is really innovative.**
+**Q: The song is heavy, but it starts with whisper vocals—that's an interesting choice. Looking at the lyrics overall, I really felt that Sadie tends toward sadness and darkness. Did you reconfirm the difference with The THIRTEEN?**
 
-Mao: When Mizuki first pitched the idea, I thought, "He's trying to do something wild here." So there was definitely internal conflict. Among 15 total tracks, one could work, or maybe as a B-side or bonus. But with 10 tracks this time, I had doubts. Though since this is a "Pandora's box," maybe having a song that wild would actually be interesting. It'll absolutely kill live. Recently we've been adding more backing vocals, and Ken even sings harmony sometimes, so everyone should handle it fine.
+Mao: Right. The songs Tsurugi writes are incredibly pop. Pop and easy to listen to, but not "upbeat"—there's definitely loneliness and wistfulness woven in. Meanwhile, Mizuki's songs are bright, so if you layer meaningful or exclusionary emotions on top, the vocals and music clash. So with Tsurugi's songs, I tend to go straightforward—serious lyrics that make the song feel sincere, you know? You really do match your vocal color to the soul of whoever wrote the song.
 
-**Q: What's your impression of the rhythm section's compositions? Especially for Kei, since this was his first time composing?**
+**Q: Track six, "BLACK HOLE," is exactly that—instantly recognizable as Mizuki's song with its "bright" quality, and the interplay between you and the string section trading vocals is really innovative.**
 
-Mao: Honestly, I didn't expect Kei to bring something this balladic and mellow. With drummers, I'd expect them to highlight their beats or write something drum-centric, but he focused on vocals!? So I ended up writing the lyrics like a female-perspective breakup song. But thinking about it, Kei's a romantic at heart. He once told me, "I love the high notes in your voice," and "When you're drumming, I love watching you sing so hard at those high parts." So maybe that's the kind of live moment Kei wanted—that image. That said, I definitely changed the melody. His original was insanely high—I literally couldn't sing that consistently. I rewrote it into something I could actually perform.
+Mao: When I first heard the idea from Mizuki, I thought, "Man, he's really going for something bold." So yeah, there were conflicts. Out of 15 tracks, maybe one this out-there could work, or as a B-side or bonus track. But since this album is the "Pandora's box," maybe having something this audacious could actually be interesting. It'll definitely work in a live setting. Lately at our shows, everyone's adding harmonies, and Tsurugi even sings lower harmonies sometimes, so everyone should handle it fine.
 
-**Q: What about Aki's composition? In terms of soul color, that'd be black?**
+**Q: How did you feel about the rhythm section's compositions? Especially Kei's—this was his first time composing, right?**
 
-Mao: Aki's demo barely had melody at all. It was like being handed a blank canvas to paint. I was honestly worried whether I was capturing his intent, but when he heard it, he said it was cool. So I was relieved.
+Mao: Honestly, I didn't expect Kei to come up with something this much of a ballad or mellow track. You'd think a drummer would focus on showcasing their beat or making something drum-centric, but he went vocal-focused?! So I ended up writing lyrics kind of like a female-perspective heartbreak song. But thinking about it, Kei's actually a romantic. Before, he told me, "I really love your high register, y'know?" He said, "When you're drumming, I love seeing you singing with everything you've got up there." So maybe from Kei's perspective, he wanted a certain scene from a Sadie live show. That said, I changed the melody quite a bit. The melody Kei originally brought was ridiculously high—I literally couldn't sing it! You might squeeze it out for a moment, but sustaining that high for the whole song? Impossible. So I adapted it to something I could actually sing.
 
-**Q: You two have the longest history together, so you've got that perfect rhythm going. Let's hear about the last two tracks. "STAY REAL" is both fierce and grand, and Mizuki's guitar solo, the cry in the lyrics, and the actual shout vocal respond so densely to each other.**
+**Q: And Aki's song? Soul-wise, would that be black?**
 
-Mao: Songs with that 16-beat pattern, dropping hard at the chorus—it's the type Mizuki does best in his orthodox tracks. Hearing the demo, I felt he wanted to deliver his definitive version of this style. So I actually wrote it as a kind of theme song for Mizuki. The title "STAY REAL" is a word he loves, almost like his motto, so I packed the lyrics with the message: "move forward with your life." I did mention that lightly to him, but... he didn't really react (laughs). My passionate thoughts didn't get through at all!
+Mao: Aki's song barely had any melody in the demo stage. In a way, it was like being handed a blank canvas to paint on. I was honestly anxious about whether I was capturing what Aki intended, but he said "This sounds cool," so that's good. (laughs)
 
-**Q: I'm sure he was happy inside. The final track "白銀-shirogane-" is solemn and weighty ballad, and you decided to make the lead single a ballad?**
+**Q: The two of you have the longest history together, so you've got that perfect timing down.**
 
-Mao: Honestly, any of the candidate songs could've been the lead without issue, so I was really torn. Then Ken said, "I think going with a ballad could work," and that stuck with me. If the composer had a clear intention to capture that weight and grandeur in visuals, then I should respect that. We've never done a ballad MV before, actually. It's always been orthodox rock numbers, but this one carries that decadent imagery while still radiating beauty and ache. It was rewarding to shoot, and I think we ended up with a visually compelling MV.
+Mao: That's definitely true.
 
-**Q: By the way, you sing "はくぎん" (hakuggin) in the lyrics, but the title reads "しろがね" (shirogane). Is there meaning behind that?**
+**Q: Let me ask about the final two songs as well. "STAY REAL" is this intense, expansive track, and there's a really tight resonance between Mizuki's guitar solo, the emotional cry in the lyrics, and the actual shout vocals. What feelings did you pour into this one?**
 
-Mao: Most people wouldn't think to read it as "shirogane," right? So that's exactly why. It becomes an entry point—"Oh, so it reads *that* way!" In the message itself, beyond just loneliness and sadness, there's sentiment moving from negative toward positive.
+Mao: Songs with that 16-beat drive where the chorus drops hard—that emotional style is Mizuki's strongest suit within orthodox rock. When I heard the demo, I sensed he wanted to deliver his definitive statement on this kind of song. Actually, I kind of approached it as writing Mizuki's theme song. The title "STAY REAL" is a word Mizuki loves, kind of like his motto, so I packed the lyrics with a message of "move forward with your life." I did mention that to him lightly, but... (laughs) ...he didn't really react! My passionate feelings didn't reach him at all!
 
-**Q: Still, your lyrics really do contain a lot of the word "loneliness." I really felt that re-reading them.**
+**Q: I'm sure internally he was happy. The final track, "白銀-shirogane-," is also grand and weighty ballad, but I hear it was you who decided to make the lead single a ballad?**
 
-Mao: Yeah, there's definitely a lot. Simple, sadness, despair... ultimately, you can't overcome your own habits. Of course, I'm conscious of not repeating myself, but if I prioritize clarity and ease of understanding, that's what happens. Especially with verses that float and inspire various stories—I want the chorus to hit hard! As I get older, I become more cautious, and honestly I sometimes think, "How much longer am I going to write about despair and spitting blood?" It's tough. But I'm always telling myself this: I'm only becoming cautious because I'm older and living peacefully. But there are people whose lives are genuinely difficult, and I'm increasingly confronting people's deaths. So I shouldn't waver—I remember my younger self, and in Sadie, the conviction to be a voice for those who suffer remains strong.
+Mao: Honestly, any of the candidate tracks could've been the lead, and they were all polished enough to film an MV, so I was really torn. Then Tsurugi said, "I think going with a ballad could work too," and those words stuck with me. If the composer had a clear intention to capture this weight and grandeur in visual form, I thought I should respect that instead. Plus, we've never actually made a ballad MV before. We've done a lot of orthodox rock numbers, but this time the imagery really captures that sense of decadence while also expressing beauty and loneliness—it was rewarding to shoot, and I think it turned out to be a fresh, impactful MV.
 
-**Q: Earlier you said "spitting blood," and the tour title starting in January is ＜THE BLEEDING BLACK MASS＞, which translates to "bleeding black mass," right?**
+**Q: By the way, in the song you sing "はくぎん" (hakuggin), but the title reads "しろがね" (shirogane). Is there meaning to that?**
 
-Mao: Exactly—it's about "living." Really, "spitting blood" is about being that desperate, about symbolizing humanity itself. With this new album as our first proper release after reunion, as we pour out ambitious, deeply human elements—I wanted that to be the tour's spirit.
+Mao: Normally you wouldn't read it as "しろがね," right? That's exactly why I used that reading. Just by reading it that way, it becomes a hook—"Oh, so it reads 'shirogane'!"—doesn't it? In terms of the message, it's not just sad and lonely, but about moving from negative toward positive.
 
-**Q: The tour ends March 13th in Sendai, and eight days later on March 21st comes the 22nd anniversary live ＜DEVIL'S TABOO＞ at Zepp Shinjuku. We should consider that completely separate from the tour, right?**
+**Q: Still, I noticed your lyrics really do contain the word "loneliness" a lot. Revisiting your work today, I really felt that.**
 
-Mao: Totally separate. It's framed as: album tour happens, *then* we enter our 22nd anniversary year. And I'd expect something new might be announced from there.
+Mao: Yeah, it comes up a crazy amount. (laughs) Simplicity, sadness, despair... Honestly, you can't overcome your own habits. Of course, I'm conscious about not repeating myself, but when you prioritize clarity and catchy hooks, it tends to happen. Especially in A and B sections—once things get floaty and evoke multiple stories, you want to land hard on the chorus with impact. As I age, I do become more cautious, and honestly, I sometimes think, "How long am I gonna keep writing about despair and coughing up blood?" It's difficult. But in those moments, I always tell myself something: I've gotten older and achieved a peaceful life, which is why I'm becoming cautious. But if I listen to different people's stories, there are those for whom living is a real struggle. And I'm increasingly having to face people's deaths. So rather than softening my stance, I try to remember the feelings I had when I was younger—and for Sadie, I hold onto the desire to be a voice for those who are suffering.
 
-**Q: I see. So many people must be eagerly waiting for Sadie's new album. What would you like to say to them?**
+**Q: Just now you said "coughing up blood," and the upcoming nationwide tour title is 《THE BLEEDING BLACK MASS》—a direct translation would be "bleeding black mass," right?**
 
-Mao: Lots of people are expecting something from a 12-year gap, and a lot of them are musicians, actually. When we dropped "Kaminoke no Hana," we got flooded with messages from peers—it was intense. Musicians know how hard album production is, so they have this weird anticipation and curiosity: after 12 years, what're you gonna make? But honestly, during production we didn't really think about that. We just made it pretty freely and naturally, so in that sense Sadie doesn't get swept away. We're stubborn about our own will, and I think even after 12 years we've shown that same unaffected nature on this album.
+Mao: Right. It essentially means "living." The phrase "coughing up blood" symbolizes that level of desperation, of being thoroughly human. This time, after creating our first new album since the revival—something ambitious and full of humanity—we'll be spitting out all these elements one after another. That's the kind of tour I'm envisioning.
 
-*The translation stops here. The full interview continues at the source below.*
+**Q: The Sendai show on March 13th closes out the tour, and then 8 days later on March 21st, there's the 22nd-anniversary live 《DEVIL'S TABOO》 at Zepp Shinjuku. Should we think of that as separate from the tour?**
+
+Mao: Totally separate. It's more about the album tour existing, and then entering our 22nd-anniversary year. "DEVIL" in the title is obviously us, of course. And with this flow, I think we'll be announcing something new.
+
+**Q: I see. A lot of people have been really eagerly awaiting Sadie's new album after the revival. What would you like to say to them?**
+
+Mao: There are a lot of people looking forward to this album as our first 12 years later, and a lot of them are fellow musicians. After "悪の花" dropped, fellow musicians were like, "Heard the new song!" in droves. (laughs) Musicians understand the difficulty and struggle of album production, so they have this weird mix of expectation and curiosity—"What're they gonna create after 12 years?" But honestly, during the actual production, we weren't thinking about any of that. We just kind of made it freely, and it came together smoothly. That's very Sadie—we don't get swept along. For better or worse, we hold our own will, and I think even after 12 years, we've presented our unchanged, natural selves in this album. So longtime fans should be satisfied. I hear Sadie has this public image of lots of shouting, very dark stuff, but live-wise I think the experience is well-balanced, approachable, and accessible. Even new listeners should find it pretty listenable. And during the tour, I'm sure the album tracks will make up a solid chunk of the setlist, so I'm looking forward to you all getting to experience them deeply.
+
+---
+
+『PANDRA』
+Release: 2026.12.23
+
+**【LIMITED EDITION】**
+
+Product Code: TMZR-1048 / ¥6,000 (tax included)
+CD (10 tracks) + M-CARD (individual + group art, 6 varieties, 1 random card included)
+Format: Three-way spine sleeve case, 36-page booklet
+
+Track List:
+01. Valhalla
+02. 悪の花
+03. CRUEL
+04. DEVIL OR ANGEL
+05. Withered rain
+06. BLACK HOLE
+07. UNFAIR
+08. die in obscurity
+09. STAY REAL
+10. 白銀-shirogane-
+
+M-CARD Contents: "白銀-shirogane-" Music Video, "白銀-shirogane-" Behind the Scenes
+
+**【REGULAR EDITION】**
+
+Product Code: TMZR-1049 / ¥4,000 (tax included)
+CD 10 tracks
+Format: 24-page booklet
+
+Track List:
+01. Valhalla
+02. 悪の花
+03. CRUEL
+04. DEVIL OR ANGEL
+05. Withered rain
+06. BLACK HOLE
+07. UNFAIR
+08. die in obscurity
+09. STAY REAL
+10. 白銀-shirogane-
+
+**Release Commemoration Events**
+
+December 23rd (Wed) 7:00 PM – Little Hearts Tokyo Store (Venue: CREAM LIVE ASAKUSA)
+Talk & Jacket Signing
+
+January 9th (Sat) 2:00 PM – Little Hearts Osaka Store
+Jacket Signing & 6-Shot Photo Session
+
+January 15th (Fri) 7:00 PM – Tower Records Shinjuku
+Talk & Jacket Signing
+*Members: Tsurugi, Mizuki, Aki
+
+January 22nd (Fri) 7:00 PM – Tower Records Ikebukuro
+Extended Talk & 6-Shot Photo Session
+
+February 13th (Sat) 1st Session: 12:00 PM – Kaikai Meeting Room HALL-B
+Talk & Personal Item Signing
+
+February 13th (Sat) 2nd Session: 3:00 PM – Kaikai Meeting Room HALL-B
+Individual 2-Shot Talk & Jacket Signing
+
+February 26th (Fri) 7:00 PM – Little Hearts Tokyo Store (Venue: AzabuBalloon)
+Talk & Jacket Signing
+*Members: Mao, Aki, Kei
+
+March 19th (Fri) 7:00 PM – Tower Records Kinshicho Parco
+Talk & Jacket Signing
+*Members: Mao, Mizuki, Kei
+
+March 22nd (Mon, National Holiday) 1st Session: 1:00 PM – Kaikai Meeting Room HALL-B
+Talk & 6-Shot Photo Session
+
+March 22nd (Mon, National Holiday) 2nd Session: 3:00 PM – Kaikai Meeting Room HALL-B
+Individual 2-Shot Talk & Jacket Signing
+
+**《Sadie TOUR 2027 THE BLEEDING BLACK MASS》**
+
+January 8th (Fri) – Shiga U☆STONE
+OPEN 6:00 PM / START 6:30 PM
+
+January 10th (Sun) – Okayama IMAGE
+OPEN 5:00 PM / START 5:30 PM
+
+January 11th (Mon, National Holiday) – Hiroshima Second Clutch
+OPEN 5:00 PM / START 5:30 PM
+
+January 16th (Sat) – Hamamatsu FORCE
+OPEN 5:00 PM / START 5:30 PM
+
+January 17th (Sun) – Nagoya E.L.L
+OPEN 5:00 PM / START 5:30 PM
+
+January 20th (Wed) – Shin-Yokohama NEW SIDE BEACH!!
+OPEN 6:00 PM / START 6:30 PM
+
+January 23rd (Sat) – HEAVEN'S ROCK Saitama Shintoshin VJ-3
+OPEN 5:00 PM / START 5:30 PM
+
+January 24th (Sun) – Kawasaki Selvianna Night
+OPEN 5:00 PM / START 5:30 PM
+
+January 29th (Fri) – Fukuoka DRUM Be-1
+OPEN 6:00 PM / START 6:30 PM
+
+January 30th (Sat) – Fukuoka DRUM Be-1
+OPEN 3:00 PM / START 3:30 PM
+
+February 6th (Sat) – Kobe VARIT.
+OPEN 5:00 PM / START 5:30 PM
+
+February 7th (Sun) – Matsuyama Salon Kitty
+OPEN 5:00 PM / START 5:30 PM
+
+February 10th (Wed) – OSAKA MUSE
+OPEN 6:00 PM / START 6:30 PM
+
+February 11th (Thu, National Holiday) – KYOTO MUSE
+OPEN 5:00 PM / START 5:30 PM
+
+February 27th (Sat) – Kashiwa PALOOZA
+OPEN 5:00 PM / START 5:30 PM
+
+February 28th (Sun) – Mito Lighthouse
+OPEN 5:00 PM / START 5:30 PM
+
+March 6th (Sat) – SPiCE SAPPORO
+OPEN 5:00 PM / START 5:30 PM
+
+March 7th (Sun) – SPiCE SAPPORO
+OPEN 3:00 PM / START 3:30 PM
+
+March 12th (Fri) – Koriyama CLUB#9
+OPEN 6:00 PM / START 6:30 PM
+
+March 13th (Sat) – Sendai MACANA
+OPEN 5:00 PM / START 5:30 PM
+
+**《Sadie 22nd Anniversary Live DEVIL'S TABOO》**
+
+March 21st (Sun) – Zepp Shinjuku
+OPEN 4:45 PM / START 5:30 PM
+
+All shows: Advance ¥7,700 (tax included)
+General on-sale: December 6th (Sun) 10:00 AM via Lawson Ticket
+https://l-tike.com/sadie/
+
+◆Sadie Official Website
 
 ---
 

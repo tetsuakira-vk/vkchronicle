@@ -11,179 +11,214 @@ source_name: "thefirsttimes.jp"
 
 ---
 
-# ZILLION Interview: "Nightmare" — Unleashing Inner Thoughts Through Visual Kei Energy
+# ZILLION Interview
 
-The eight-member co-ed dance vocal group ZILLION has released their major second single "Nightmare," coming half a year after their major debut single "EMO." The track, produced by ☆Taku Takahashi (m-flo), is a slightly dark Halloween song themed around zombies, carrying the message "I just want to live as myself, honestly." In the music video, the members collaborated with the candy brand Chupa Chups, transforming into zombies and throwing a party. We spoke with the members about their hopes for this new song, which looks set to become a new Halloween standard. (Note: Leader RION was absent due to illness.)
+ZILLION, an 8-member co-ed dance vocal group, has released their major 2nd single "Nightmare," coming half a year after their major debut single "EMO." The track, produced by ☆Taku Takahashi (m-flo), is a slightly dark Halloween song themed around zombies, carrying the message "I just want to live honestly, being true to myself." In the music video, where members collaborated with the candy "Chupa Chups" and transformed into zombies to throw a party, we spoke with the members about their dedication to what could become a new Halloween standard. (Note: Group leader RION was absent due to illness.)
 
-## The Song That Erupts With Our Inner Feelings
+---
 
-**Q: The song played in the first episode of the drama "Paripi Koumei," didn't it?**
+## CONTENTS
 
-**MOKA:** Yes! There's a scene where Mukai Osamu is working as a bartender at a club. They played it right from the start, and we all watched it together. We genuinely got goosebumps. It fit the drama's world so well, and I was hoping the song would reach as many people as possible, so it was really appreciated.
+Our inner hidden feelings as a group exploded in this track
+We coordinated our dance at a level we've never achieved before
+Everyone added their own nuances, so we'd like you to listen as if someone is whispering in your ear
+We've grown so much during the production of "Nightmare"
+Song Link
 
-**Q: I thought this would be everywhere for Halloween this year.**
+## Our inner hidden feelings as a group exploded in this track
 
-**MOKA:** We've uploaded a dance for TikTok too! It's catchy and easy to imitate, so we'd love for lots of people to cosplay and dance to it. We want the zombie dance to go viral!
+**Q: The song played in the first episode of the drama "Paripi Koumei," right?**
 
-**LUNA:** (laughs)
+MOKA: That's right. There was a scene where Mukai Osamu works as a bartender at a club. They had us playing right from the start. We all watched it together, and we literally got goosebumps. It fit the drama's world perfectly, and I was hoping it would reach as many people as possible, so we were really grateful.
+
+**Q: I thought it would be something everyone uses for Halloween this year.**
+
+MOKA: We've uploaded a TikTok dance too. It's catchy and easy to copy, so we'd love for lots of people to cosplay and dance to it. We want the zombie dance to go viral!
+
+LUNA
 
 **Q: How did you feel when you first received "Nightmare"?**
 
-**KAORA:** The moment the intro started, I thought it was so cool! The song style was completely different from what I'd expected. But I personally love darker tracks, so even though it's super difficult, I got fired up about making it my own.
+KAORA: From the moment the intro started, I thought it was incredibly cool! The track was different from what I'd expected. But I personally love darker music styles, and even though it's super difficult, I was pumped up about making it my own.
 
-**MOKA:** We heard it would release in October, so I thought it was a song that really leaned into the Halloween concept. Even from just one listen, the Halloween world opens up, and it's the kind of track that leaves an impression.
+MOKA: We heard it would release in October, so I thought it was a song that really tackled the Halloween concept. Even on first listen, the Halloween aesthetic just spreads out, and it felt like a track that would really stick in people's minds.
 
-**CASHIN:** There's a Halloween element, but in the chorus there's the lyric: "Because I want to be loved / I hide behind a mask / I won't do that / I want to live / As myself, honestly." I thought that was exactly right. With our previous release "EMO," I thought more people would listen to it, but it didn't reach as far as we hoped. I felt really frustrated about that. Even after releasing "EMO," there was something we were still hiding, feelings we hadn't fully expressed. So when I saw these lyrics, I thought, "This is the perfect song for our moment!" Everyone felt that strength from the recording sessions on. The performance video really captures our thoughts. It's a cool song, but it's one where our inner feelings explode.
+CASHIN: There's definitely a Halloween element, but in the chorus there are lyrics: "Because I want to be loved / I hide behind a mask / I'm done with that / I just want to live honestly, being true to myself." I really felt that. With "EMO," I thought more people would listen to it, but it didn't reach that far, and I felt really frustrated. Even after releasing "EMO," there was something we were still hiding, feelings we hadn't fully expressed. So when I saw these lyrics, I thought, "This is the perfect song for our moment to make our statement!" That's why from the recording sessions onward, everyone had such strong feelings invested in it. The performance video is packed with our thoughts. It's a cool song, but it's also become a track where all our inner hidden feelings as a group have just exploded out.
 
-**TYRA:** It's both a party song and a dance track, but it has real message, doesn't it?
+TYRA
 
-**TYRA:** That's right. There's a lyric: "Not even a fragment of prejudice to be found." In a world where people are judged, and moments where you have to suppress yourself even among close friends—I think everyone experiences that. This song lets you release that frustration, to express it. We want people to let loose during the moments they're watching our performance. That's why we can bring even more voltage and energy to this song than any other. It's made us think about how much passion we really have, and we're putting a lot of power into it.
+**Q: It's a party song and dance tune, but it has a message to it, doesn't it?**
 
-**LUNA:** I sing the line "I don't want to regret anymore," and I think everyone living their lives has moments of regret. I've tried lots of things too, but sometimes I think "I should have done it that way back then" or "I should have said it like this." But I really don't want to regret anymore, so after the line "Can I say just this much?" I sing a powerful message with all my heart. Since I'm singing about the pain of not being loved for who you truly are, I'd be so happy if people could relate to that part.
+TYRA: Exactly. There's a lyric that says "Not a trace of prejudice." There's a world where people judge you for things, and I think everyone has moments where they have to suppress themselves, no matter how close they are to others. This song is about being able to release and pour out that frustration. We want people to just let loose while watching our performance, so our voltage is higher than on any other track—we can perform it with incredible energy and power. The song has made us think about how much drive and determination we really have, so we're really putting our all into it.
 
-**KEIJI:** I think this might be the song in ZILLION where the vocal lines are most divided between the guys and girls. The girls nail the hook, and the guys deliver a punchy pre-hook that seals the deal. It's very much us—we're expressing our identity while also making real impact. We've done fast, assertive tracks like "Jodan ja nai wa" and "Yametokka," but this is up there with the punchiest of those. It hits hard. In our summer release events, we'd often close with this one, and it works almost like a final weapon—you can completely switch gears and lock into a different vibe. It's a song that flips a switch.
+LUNA: In this song, I sing, "Because I don't want to regret anymore," and I think everyone living their lives has regrets too. Even as I take on challenges, there are so many moments where I think "I should have done it that way back then" or "I should have said that." But I really don't want to regret anymore, so after the phrase "Can you at least let me say this?", I sing a powerful message with all my heart. I'm singing about the pain of not being loved for who you are, so I'd be really happy if people could relate to this part.
 
-**WATARU:** I thought it was super cool, but honestly I was also like, "Can I even do this part?" (laughs) I practiced a lot before recording, and when I went in, I was even changing my expression like I was turning into a zombie. I had to do a separate recording session because it was such a struggle, but in the end, "Zombie Wataru" entered that world and delivered it. The initial anxiety disappeared, and "Zombie Wataru" came to life—I was able to express it well. I want people to pay attention to that.
+KEIJI
 
-**RION:** So Zombie Wataru was born.
+**Q: How about you, KEIJI?**
 
-**MOKA:** Speaking of which, we've done harmonies between the girls in lots of songs, but we haven't really harmonized with the guys much before. So "Nightmare" really shows what it means to have guys and girls in the group. Harmonizing with Zombie Wataru...
+KEIJI: This is probably the song in ZILLION where the vocal lines are most divided between male and female members. The girls lock down the hook, and the guys deliver a hard-hitting pre-chorus. It's very ZILLION-like—expressing our identity while having a pretty impactful track. We've had fast-paced, assertive songs like "冗談じゃないわ" (That's Not a Joke) and "やめとこっか" (Should We Stop?), but even among those, this is at the top tier in terms of punch. I think of it as a kind of final weapon—we can switch up the song style and dive right in. It's a song that flips the switch.
 
-**WATARU:** So what does that make you? Zombie Moka?
+WATARU: At the same time as thinking it was incredibly cool, to be honest, I was like, "Can I actually pull off this part?" I practiced a lot before recording, and when I went in to record, I even changed my facial expressions like I was becoming a zombie. They even arranged a separate session just for me and had me record again because I was really struggling. But ultimately, "Zombie Wataru" entered that world and expressed it. The initial anxiety disappeared, "Zombie Wataru" came to life, and I managed to express it well, so I'd love for people to pay attention to that when they listen.
 
-**MOKA:** I... I became a zombie too (laughs).
+RION
 
-**WATARU:** You know if you get bitten you become a zombie, right? Since I became one, everyone's a zombie!
+**Q: So you became Zombie Wataru?**
 
-**TYRA:** ...We're fine now.
+MOKA: Speaking of which, we've done harmonies between the girls in various songs, but we haven't really harmonized with the guys much before. So "Nightmare" really showcases what we can do as a co-ed group. Harmonizing with Zombie Wataru and everything.
 
-**CASHIN:** _(laughs)_
+WATARU: So what does that make you? Zombie Moka?
 
-## We Aligned Our Dance to a Completely New Level
+MOKA: W-we became zombies together! (laughs)
 
-**Q: You were all zombies in the MV too.**
+WATARU: You know if a zombie bites you, you become a zombie too, right? Since I became one, everyone became one!
 
-**CASHIN:** It was so much fun!
+TYRA: ...We're fine now.
 
-**MOKA:** It was the longest shoot we've ever done, but everyone had energy from start to finish. The zombie switch was on.
+CASHIN
 
-**WATARU:** Zombies have energy?
+## We coordinated our dance at a level we've never achieved before
 
-**CASHIN:** They don't sleep.
+**Q: You were zombies in the MV too.**
 
-**MOKA:** They get even more active at night. It was really fun.
+CASHIN: It was so much fun, right?
 
-**KAORA & TYRA:** It was a long shoot, so we figured we just had to hype each other up. We kept making each other laugh and had a blast from start to finish.
+MOKA: This was the longest shoot we've done, but everyone was energetic from start to finish. We all had our zombie switches on.
 
-**MOKA:** It flew by.
+WATARU: Zombies are energetic?
 
-**TYRA:** Dancing as zombies, then dancing again—it was a great shoot.
+CASHIN: They don't sleep.
 
-**WATARU:** We actually aligned our dance to a completely new level this time. Hand height—we'd normally do "above your head," but this time we adjusted for everyone's height and made sure all the moves matched. We had perfect synchronization before the MV shoot, so while we'd usually spend time on parts that aren't quite lined up, since we really drilled the choreography this time, the dance scenes went incredibly smoothly.
+MOKA: They get even more active at night. It was really fun.
 
-**WATARU & TYRA:** Exactly. We'd been putting in double the practice, so everyone could show up confident. We knew we'd do better than before, and everyone was pushing toward the same goal. The intention was to make something great no matter what, so that's why we could finish it feeling good.
+KAORA
 
-**TYRA:** We danced a lot though.
+TYRA: Since it was such a long shoot, we figured we had to keep the energy up ourselves, so we just kept making each other laugh. We were able to keep it fun until the very end.
 
-**LUNA:** Yeah. They shot from different angles so the dance would show, so we did multiple takes.
+MOKA: It went by so fast.
 
-**MOKA:** Because everyone was aligned mentally too, the MV came together with real unity, and I think that's why they used so many dance scenes.
+TYRA: Become a zombie, dance, become a zombie, dance. It was a great shoot.
 
-**LUNA:** Also, the music video has a story: we ZILLION members come back as zombies and go to a prom we couldn't attend before. We intimidate and hijack the bus driver who was coming to pick up humans, and the zombies crash the prom. There are scenes besides the dancing where we're doing zombie things, so please pay attention to those too.
+WATARU: We coordinated our dance at a level we've never achieved before this time. Usually we'd do hand movements "above your head" or whatever, but this time we aligned them to everyone's height and made sure all the moves matched. We got it perfect before the MV shoot, so whereas normally we'd spend a lot of time on dance scenes that weren't quite in sync, because we really worked hard on the choreography this time, the dance scenes went incredibly smoothly.
 
-**Q: KEIJI, you come out of the grave first.**
+WATARU
 
-**KAORA:** Was that hand shot one take?
+TYRA: Right. We practiced about twice as much as usual, so everyone went into it with confidence. We had faith that it would be better than before. Everyone was really moving in the same direction. We wanted to make something great, so that's why we were able to end it on a fun note. Though we did dance a lot, huh?
 
-**KEIJI:** Yes. After everyone wrapped, it was just me—"Let's just shoot the hand." 
+LUNA: Yeah. Since there were so many different angles, they filmed the dance many times so it would show properly.
 
-**TYRA:** So that was the last thing you shot?
+MOKA: Because everyone's hearts and minds were unified, the MV captured that sense of unity, and I think that's why they used so many dance scenes.
 
-**KEIJI:** Yeah. But it was amazing. The grave was actually dug out by people. I got to be first, which made me really happy.
+LUNA: Also, this music video has a story where we ZILLION members become zombies and rise again, and we go to a prom we couldn't attend before. We threaten the bus driver who came to pick up humans and hijack the bus, and then the zombies join the prom. Besides the dance scenes, there are scenes where we're doing things as zombies, so we'd love for people to pay attention to those parts too.
 
-**TYRA:** The grave had actual names written on it. I wanted to take it home.
+**Q: KEIJI comes out of a grave first.**
 
-**LUNA:** That thing would've been nice to keep (laughs).
+KAORA: Is that a one-shot take?
 
-**KEIJI:** On the glittery bus heading to prom, where we're lip-syncing, there were Chupa Chups sitting around and I came in like "I'm kicking things off!" I remember checking my footage afterward and being like "Whoa!" and getting so excited. Also, I don't usually wear much makeup, so having heavy makeup on made me wonder "Is this going to get on my clothes?" (laughs)
+KEIJI: Yes. After everyone wrapped, it was just like, "Let's shoot just your hand real quick." 
 
-**MOKA:** CASHIN, our beauty director, do you have something to say about the makeup?
+TYRA: That was the last thing you shot?
 
-**CASHIN:** I have black tears flowing, and I think that's because as a zombie, I'm regretting not being able to do what I wanted. There's also a part where I'm interacting with the bus driver and singing with Moka, and in my part there, I was able to show an expression I'd never brought out before—something I'd been keeping locked away.
+KEIJI: Yeah. But it was amazing. They actually dug out the area behind the grave by hand. I got to be the first one, and I was really happy about that.
 
-**KAORA:** It was incredible—you were literally rolling your eyes back!
+TYRA: The grave was actually made with real names on it. I wanted to take it home.
 
-**CASHIN:** It was really fun. The white-eye-roll scene is definitely in there, and I gave it 100%, so please watch that.
+LUNA: Yeah, we wanted that. (laughs)
 
-**KAORA:** Combined with the makeup, Cashin's scene is terrifying. It's completely not normal Cashin—it's like something possessed him. That scene feels like he's fully embodied a demon, and his dance and movements are striking, so I thought he was a real zombie, a real demon. It was scary.
+KEIJI: On this glitzy bus heading to prom where we're lip-syncing, Chupa Chups are sitting there too, and it starts off like "I'm gonna lead the charge!" After that I checked my own footage and got super pumped, like "Whoa!!" I remember that excitement really well. Also, personally, I don't usually wear much makeup, so they did pretty heavy makeup on me, and I was like, "Is this gonna come off on my clothes?" (laughs)
 
-**Q: Also, the single includes two songs from the summer digital release, plus a new song "Whisper."**
+MOKA
 
-**LUNA:** It's a slightly more sophisticated and sexy song than anything ZILLION has done before. Lyric-wise... how do I put this? As the youngest, I shouldn't explain it, so I'll leave it to the older members.
+**Q: On the subject of makeup, could we get a word from CASHIN, our beauty coordinator?**
 
-## Listen Like You're Being Whispered To Right in Your Ear
+CASHIN: I'm crying black tears, which I think is because I became a zombie and I'm regretting that I couldn't do the things I wanted to do. Also, there's a part where I'm getting involved with the bus driver and singing with MOKA, and in my part there I got to show a side of myself that I'd never shown before, expressions I'd kept locked away in my drawer.
 
-**Q: It's about a one-night romance, one-night love, right?**
+KAORA: It was amazing—seriously, rolling your eyes back!
 
-**MOKA:** Right. I think the most mature we've been before was "Hide n Seek," but this goes even beyond that. We were like, "Can we really have Luna, Kaora, and Tyra—all still teenagers—sing this?" (laughs) It's a genuinely sophisticated and sensual track. ZILLION keeps updating and evolving, and having the guys and girls sing this together is really something. But we also completely changed our vocal approach. Everyone showed a side of themselves we'd never heard before.
+CASHIN: It was pretty fun. The scene where I roll my eyes back is clearly captured, and a 100% committed expression is in there, so I'd definitely like people to see that.
 
-**LUNA:** We all practiced whispering together, and we worked really hard on it. We'd sing to each other right in the ears, practicing to see if we could pull it off, researching different vocal approaches within ourselves. Everyone was experimenting and adding their own nuance, so I want people to listen like they're being whispered to right in their ear.
+KAORA: With the makeup too, CASHIN's scene is seriously scary. It's not the usual CASHIN—it's a completely possessed expression. I think he really nailed the demon vibe in that scene, and with the dancing and movements, it's such an impactful part. I definitely felt like, "Yeah, that's a zombie, that's a demon." It was creepy.
 
-**TYRA:** I think the adult fans will really appreciate this. Bright songs are important, and strong-willed songs like "Nightmare" are amazing, but when a slightly sexy song like this comes along, people really react well to it. I'm excited to see what people think. I'm nervous waiting for the release.
+**Q: Plus, the single includes two songs released as digital singles over the summer, plus a new track, "Whisper."**
 
-**MOKA:** To enter that world, we talked about dramas and experiences we'd heard about. Starting from the point of grounding ourselves in that atmosphere was really fresh. It was a difficult song emotionally, but when we heard the completed version with all our voices, I think we created a song people should listen to at night. I hope people listen on earbuds alone and let it soak in.
+LUNA: It's a slightly more mature and sexy song than anything ZILLION has done before. As for the lyrics... how do I put this? Since I'm the youngest, I'll leave that to the more seasoned members.
 
-**KAORA:** I have a lyric that says "forbidden fruit," and my vocal coach told me, "Kaora, your fruit sounds like strawberries or cherries—express something more mature." It was expressively difficult, and I had to work on expanding my range, but I managed to express the fruit more like figs and...
+## Everyone added their own nuances, so we'd like you to listen as if someone is whispering in your ear
 
-**MOKA:** Or pomegranate (laughs).
+**Q: A one-night romance, a one-night love is the theme, right?**
 
-**WATARU:** So you got a little more mature?
+MOKA: Right. I think the most mature thing we've done before was "Hide n Seek," but this goes even further than that. We were like, "Is it okay to have LUNA, KAORA, and TYRA—who are still in their teens—listening to this, let alone singing it?" (laughs) It's a really sophisticated track, and ZILLION keeps updating and evolving, but having the guys and girls sing this together is something special. Everyone also changed their singing style completely from usual, so you get to hear sides of people you never knew existed.
 
-**KAORA:** Yeah, I hope it came across that way. But it was tough.
+LUNA: We all practiced whispering together and really worked hard on this one. We practiced by singing the song to each other in a whisper, right in each other's ears, to see if it worked well. While experimenting with different singing styles and doing trial-and-error, everyone added their own nuances to it. So we'd really like you to listen as if someone is whispering in your ear.
 
-**Q: What about the guys?**
+TYRA: I'm sure adult fans will really appreciate it. Bright songs are important, and songs like "Nightmare" with strong will and determination are great too, but when you occasionally get a sexier track like this, people really enjoy it. I'm looking forward to hearing people's reactions. We're nervous until the release.
 
-**WATARU:** I don't think people will believe it's ZILLION singing. If they just listen to it, they'll think "This isn't ZILLION." It's sexier than anything we've done, and everyone's voice sounds so different. At first I was like, is this Moka?
+MOKA: To enter that world, we talked about dramas and stories we'd heard, experiences—we started from the ground up of really embedding that worldview. It was really refreshing. It was a difficult track in terms of putting genuine feeling into it, but when we finished and listened to the complete version with all our voices in it, I thought, "We've made a song that should be listened to at night." I hope people listen to it alone with earbuds and let it sink in.
 
-**MOKA:** Yeah, that's right.
+KAORA: In my lyrics there's the phrase "forbidden fruit," and my vocal coach told me, "KAORA, your fruit sounds like strawberries or cherries—express a more mature fruit." It was challenging in terms of expression, and I had to start by expanding my range of expression, but I managed to express it as like, figs or...
 
-**WATARU:** But it's not Moka. When I first heard it, I was like "Who's singing this?" so I'm really curious what everyone thinks.
+MOKA: Pomegranate or whatever. (laughs)
 
-**KAORA:** Yeah, I'm curious too.
+WATARU: Did you become a little more mature?
 
-**CASHIN:** "Nightmare" was in my usual rap style, but this time it's more in the style Keiji and Wataru are good at—cleaner rap. But I actually love that. It flows nicely and sounds good, and the guys' rap is in there, so I want people to really listen to that.
+KAORA: I'd be happy if it came across that way. But it was tough.
 
-**KEIJI:** Like Cashin said, it's a mellow kind of rap, flowing smoothly within a light vibe. But to me, the overall song feels watery. I felt like it was made imagining water and pale colors, so I rapped with that water-like quality in mind. I want people to listen to it when they want to sink into something melancholic and moist.
+**Q: How about the guys?**
 
-**MOKA:** You're even talking about champagne bubbles and stuff. Very sophisticated. Completely different from the usual Wataru.
+WATARU: I don't think people will believe ZILLION sang this. If you just listen to it, you'd be like, "This isn't ZILLION." It's sexier than anything we've done before, and everyone has different tones. At first, is this MOKA?
 
-**Q: So if "Nightmare" is Zombie Wataru, then...**
+MOKA: Yeah.
 
-**WATARU:** Erotic Wataru, maybe?
+WATARU: But it's not MOKA. When I first heard it, I was like, "Who's singing this?" so I'm eager to hear what people think.
 
-**CASHIN & KAORA:** Playboy Wataru.
+KAORA: Yeah, curious.
 
-**WATARU:** _(playing it cool)_ Yeah, something like that.
+CASHIN: "Nightmare" was in my comfort zone with rap, but this time KEIJI and WATARU do their specialty—smoother rap. But I love that about it. It's smooth-flowing rap, so it's really pleasant to listen to, and the guys' rap comes in well this time, so I really want people to focus on that.
 
-**Q: How do you want this to reach listeners?**
+KEIJI: Like CASHIN said, it's more of a mellow rap—it fits smoothly into a light vibe. But overall, I think this song has a watery quality to it. I got the sense it was created imagining water and soft colors, so I rapped in a way that would convey that wateriness. When you're in a contemplative mood, I'd love for people to listen to it.
 
-**LUNA:** "Nightmare" has a collaboration with everyone's favorite Chupa Chups. ZILLION is usually pretty colorful, and the colorful vibe of Chupa Chups matches us so well. In the music video, you can see the members holding Chupa Chups and having fun, so if people can spot it, we'd love for them to buy the same flavor and try it.
+MOKA: You even mentioned champagne bubbles or whatever. So sophisticated! Nothing like the usual WATARU.
 
-## "Nightmare" Helped Us Grow So Much
+**Q: So if "Nightmare" is Zombie Wataru, then?**
 
-**Q: Though you might not be able to tell exactly which flavor.**
+WATARU: I guess that would be Erotic Wataru?
 
-**LUNA:** I've always eaten Pudding flavor, so I went with that. Kaora really wanted to pick the yellow Chupa Chups, but she was like "I really want Cola. Cola!" and went with Cola (laughs). We each picked our own flavor, so even during the MV shoot, having this collaboration kept us entertained. We'd love for fans to try the same flavors we picked.
+CASHIN & KAORA: Playboy Wataru.
 
-And with our second major single "Nightmare," we hope our feelings about wanting more and more people to know about us really come through. For anyone who thinks it's even a little bit cool, we'd be so happy if you'd share it with friends, family, coworkers—anyone really.
+WATARU: (posing) Well, something like that is what we're going with.
 
-**KAORA:** It's a release packed with serious commitment, and through the release events we've been doing, we've been getting amazing responses—people saying "Nightmare" had incredible impact, it was so cool. We're feeling really confident about it, and I think it's a work we can stand behind. We want to keep that passion and confidence, and with the goal of really reaching more people through this work, we'll keep giving everything in our performances.
+**Q: How do you hope this reaches your listeners?**
 
-**TYRA:** Getting a track from ☆Taku Takahashi was already something to be incredibly grateful for. It felt like a challenge—setting a higher bar than we normally do, something to push ourselves beyond. It's been a time of self-reflection for us, and I think the "Nightmare" production period has really helped us grow. We can't waste this chance. If we keep working steadily, I believe we'll gain one more fan each day, one more person who knows about ZILLION. That's what matters, and I want us to turn this release into positive momentum. We'll keep doing the small things, and we'll carefully seize every opportunity together.
+LUNA: With "Nightmare," we got to collaborate with everyone's favorite Chupa Chups. I think ZILLION usually seems pretty colorful, and Chupa Chups' colorful vibe really matches us too. In the music video, you can see members holding Chupa Chups and having fun, so even if you can't see exactly which one, if people buy the same flavor as us and try it...
 
-**CASHIN:** Even if we put all our confidence and effort into something, if people don't hear it, it doesn't mean anything. I'm sure that just getting people to listen will give this song real power, so we want to make sure more people hear it and learn about ZILLION.
+## We've grown so much during the production of "Nightmare"
 
-*The translation stops here. The full interview continues at the source below.*
+**Q: Though maybe you won't be able to tell which flavor. By the way, LUNA, what's your flavor?**
+
+LUNA: I've always eaten pudding flavor since way back, so I went with pudding. KAORA originally wanted to choose the yellow Chupa Chups, but she was like, "I really want cola. I want cola," so it became cola. (laughs) We all had our assigned flavors, so during the MV shoot this collaboration itself brought us joy, and we'd really love for fans to try the same flavors we chose. And with this 2nd single "Nightmare," we want as many people as possible to know about us, and we'd be thrilled if anyone who even slightly likes it would spread the word to friends, family, coworkers—everyone. That would make us so happy.
+
+KAORA: I think this turned out to be a really committed release. Through the release events we've been doing, we've gotten incredible feedback—people saying "Nightmare" was so powerful, so cool—so we're feeling really positive responses. We have a lot of confidence in this project, and we want to keep that drive and confidence without losing it, spreading the word about this work so more people know about us. We want to keep performing with everything we've got.
+
+TYRA: Just receiving this track "Nightmare" from ☆Taku Takahashi was incredibly appreciated in itself. We saw it as being given a challenge—a bar higher than our usual standard, something to overcome. It's given us time to examine ourselves and grow. We've grown so much during the production of "Nightmare," so we really can't waste this chance. If we keep at it steadily, I believe we'll gain even one more fan each day, and more people will know about ZILLION, which is what matters. I want to turn this release into good momentum. Going forward, we'll keep patiently building small things and carefully seizing each opportunity that comes our way.
+
+CASHIN: Even if we release something we're confident in—something we really put effort into—if people don't listen to it, it doesn't mean anything. I really believe this is a track that can give people something powerful if they hear it, so we want to work hard to get more people listening and more people discovering ZILLION.
+
+INTERVIEW & TEXT BY Atsuo Nagahori
+
+Song Link
+
+Release Information
+
+2023.10.4 ON SALE
+SINGLE "Nightmare"
+
+Profile
+
+ZILLION
+A co-ed 8-member dance vocal group formed through Sony Music's audition "ONE in a Billion." Out of over 5,000 applicants, after undergoing auditions and training spanning over 300 hours across approximately one year, the group was established. In December 2021, they pre-debuted with "Timeless." They've released 4 singles and 1 EP digitally, and made their major label debut in April 2023 with "EMO." With their glitzy, pop "new retro" aesthetic and catchy character appeal, they're establishing a fresh presence in the dance vocal group scene. The group name carries the wish that members—selected as one-in-a-billion talents—will soar with infinite possibility and scale.
+
+ZILLION OFFICIAL SITE
+https://www.zillion-official.com
 
 ---
 

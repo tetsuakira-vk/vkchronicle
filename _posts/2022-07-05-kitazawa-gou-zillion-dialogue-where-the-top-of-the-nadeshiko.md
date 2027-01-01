@@ -11,153 +11,179 @@ source_name: "thefirsttimes.jp"
 
 ---
 
-# ZILLION × Tsuyoshi Kitazawa Interview: "One Day" — Where Soccer and Music Intersect
+# ZILLION Interview: "One Day" — Where Soccer and Music Resonate
 
-The nine-member next-generation dance vocal group ZILLION's third pre-debut EP *One Day EP* (releasing June 1st) features the title track "One Day," which serves as the theme song for the "2022 Plenus Nadeshiko League." Since the league's opening match on March 19th, the song has been used in match broadcasts and digests on YouTube's "Nadeshiko League Channel" for the "2022 Plenus Nadeshiko League Division 1," making it already familiar to soccer fans. Written specifically for the "Nadeshiko League," the song has garnered praise for its fresh sound and lyrics that reflect the earnestness of players who trust their teammates and pursue their dreams, while also mirroring the nine members of ZILLION and their shared resolve. An opportunity emerged for Tsuyoshi Kitazawa—a former Japanese national soccer team player and current Nadeshiko League executive board member—to have a conversation with ZILLION about the relationship between soccer and music, and the beautiful connection between sports and music. How does Kitazawa, who works tirelessly to get more people to know about and watch the Nadeshiko League, feel about this song? And what feelings did ZILLION pour into "One Day"? We asked them both.
+The 9-member next-generation dance vocal group ZILLION has released their third pre-debut EP, *One Day EP* (digital release June 1st). The title track "One Day" serves as the official theme song for the "2022 Prenasなでしこリーグ" (Nadeshiko League), and has been featured in match broadcasts and highlights on the YouTube "なでしこリーグチャンネル" since the league's opening on March 19th — making it already familiar to soccer fans everywhere.
 
-INTERVIEW & TEXT BY Hisakatsu Tanaka / PHOTO BY Nobuyuki Seki
+Written specifically for the "なでしこリーグ," the song features lyrics that mirror the dedication of players who trust their teammates and chase their dreams with unwavering focus, intertwining the spirits and hearts of these nine members. Its fresh, uplifting sound has earned widespread praise. An extraordinary opportunity arose for a meaningful dialogue between Tsuyoshi Kitazawa — a former Japanese national soccer team captain and current director of the "なでしこリーグ" — and ZILLION, exploring the beautiful relationship between soccer and music, sports and music.
 
----
+As Kitazawa works tirelessly to introduce the "なでしこリーグ" to as many people as possible and encourage them to watch matches, how does he feel about this song? And what emotions did ZILLION pour into "One Day"? We had the chance to ask them both.
 
-## "It's crucial to have an environment where you can choose your own path in life"
-
-**Q: First, could you tell us about the appeal of the Nadeshiko League and what themes you're currently promoting?**
-
-**Tsuyoshi Kitazawa:** The Weリーグ is Japan's first women's professional soccer league, which launched last September. The "Nadeshiko League" is the highest tier of amateur soccer. The players include students and working professionals, and they're people with diverse lifestyles who come together with a strong passion—that soccer is something they truly love—and they compete. In this day and age, it's very important to have an environment where individual personalities are respected and people can choose their own way of living. For instance, whether there's a "place" for them in their second career is a big factor. And on our end as the receiving side, we're required to create an environment where soccer can be played. When you think about it that way, having a professional league on one hand, and the "Nadeshiko League" on the other—where highly skilled players who aren't professionals compete—I think that becomes a major appeal.
-
-**Q: After watching Nadeshiko League matches, what did the ZILLION members think?**
-
-**Lion:** Everyone could see that the players were students or working various jobs, and they were all coming together as a team to fight for victory—but at the same time, they were visibly enjoying themselves and having fun. That resonates with us too, so watching them, we got fired up and emotional.
+INTERVIEW & TEXT BY 田中久勝
+PHOTO BY 関信行
 
 ---
 
-## "Athletes and artists are really quite similar"
+## "The ability to choose your own way of life is incredibly important"
 
-**Q: In soccer, there are coaches and managers who figure out how to elevate individual players' strengths and personalities into team strength. Similarly, ZILLION has audition judge Shota Shimizu as the director figure, plus choreographers and vocal coaches who work to draw out each member's individuality and strengths. Maybe these are common ground between the two?**
+**Q: First, Kitazawa-san, could you tell us about the appeal of the なでしこリーグ and the themes you're currently championing?**
 
-**Kitazawa:** Also, just like singing and dancing don't come easily to master, both athletes and artists are really quite similar in how they have to build themselves up bit by bit.
+**Kitazawa Tsuyoshi:** Japan's first women's professional soccer league, which launched in September of last year, is the WEリーグ. The "なでしこリーグ" is the highest level of amateur soccer. The players come from various backgrounds—some are students, some are working professionals—and their lifestyles are increasingly diverse. What unites them is a powerful conviction: soccer is something they genuinely love, and they've chosen it as their way of life. In this day and age, I think it's incredibly important to have an environment where individual personalities are respected and people can choose their own path. For instance, whether there's a "place" for us after our athletic careers is a significant factor. On our end—as those supporting the league—we need to create an environment where soccer can flourish. When you think about it that way, having both a professional league and the "なでしこリーグ" as a space where highly skilled non-professionals compete creates real appeal.
 
-**Q: ZILLION had some members who were complete dance beginners at the audition stage, right?**
+**Q: What did ZILLION's members think when they watched a なでしこリーグ match?**
+
+**Lion:** We could see how everyone—whether they're students or juggling various jobs—is fighting together as a unified team to win. And despite all that, they're having a blast doing it. That resonates with us too, so watching them really got us fired up and emotional.
+
+---
+
+## "Athletes and artists are remarkably similar"
+
+**Q: In soccer, the coach and coaching staff work to elevate individual players' strengths into team strength. Similarly, ZILLION has Shota Shimizu as your audition panel chair—essentially your director—plus choreographers and vocal coaches who are focused on bringing out each member's individuality and strengths. Maybe that's a common thread?**
+
+**Kitazawa:** Also, I don't think singing or dancing comes easy to anyone. The way you build skills, layer by layer—I think athletes and artists are remarkably similar in that regard.
+
+**Q: ZILLION actually had members with no dance experience when they auditioned, right?**
 
 **Lion:** Three of us.
 
-**Hiroki:** Like Lion mentioned earlier, watching the matches, we really witnessed that sense of unity and the solidarity of moving toward one shared goal. Especially for those of us with no dance background, I think we had some insecurity about performing and dancing on that stage. But including that, it reminded us of the feeling of rallying together as a group and moving forward together, of bringing everyone along. It was inspiring too.
+**Hiroki:** As Lion mentioned earlier, watching that match showed us the unity and the collective drive toward a single goal. Especially for those of us without dance backgrounds, there was definitely anxiety about performing and dancing. But watching the なでしこリーグ reminded me—and energized me—about how we push forward together as a group, pulling everyone along. It was a real inspiration.
 
-**Kitazawa:** So you mean you had intensive training and got them performance-ready during the audition period?
+**Kitazawa:** So you mean you guys got intensive training during the audition period to catch up?
 
-**Kei:** Yeah, from the audition onwards. We were desperately trying to keep up. And with COVID, some lessons went online, which made things even harder.
-
----
-
-## "It really reaches your heart and strikes something in you"
-
-**Q: Kitazawa-san, what was your first impression when you heard "One Day"?**
-
-**Kitazawa:** It might seem obvious, but first I thought—wow, they all sing really well (laughs). By well, I mean when I've heard it flowing behind match digests, my mood lifts. The thing is, they put their feelings into the lyrics and the singing and have this incredible ability to *communicate*. It really reaches your heart and strikes something in you.
-
-**Q: What feelings did you put into "One Day"?**
-
-**Kashin:** Even if you work hard, sometimes you hit difficulties and walls. But we want people who hear this song during those times to feel that they're not alone, that they have teammates, and that everyone can do their best together. We sing with the hope that this song can give that kind of encouragement.
-
-**Moka:** Within our group, we had the theme of it being a "fight song," and we're singing it toward certain people, but it really resonates with us too. We want to encourage the backs of people fighting alongside their comrades, and if we can deliver even a little bit of courage and hope, that's what we're hoping for.
+**Keiji:** Yeah, we had to scramble just to keep up. It got even tougher when the pandemic hit and lessons went online.
 
 ---
 
-## "Fight songs also connect to sportsmanship"
+## "It reaches your heart—it really strikes you"
 
-**Q: You can really feel how ZILLION—having overcome all sorts of things with your teammates to get where you are—are singing this toward yourselves. Is there a lyric in particular that stands out?**
+**Q: Kitazawa-san, when you first heard "One Day," what was your initial reaction?**
 
-**Kaora:** There's a line before the chorus that goes "I don't want regrets, so I'll keep running / I'm never alone"—and since soccer is ultimately a running sport, it matches really well.
+**Kitazawa:** This might sound obvious, but I was impressed—everyone's vocals are really strong (laughs). I mean, when I hear it playing in the background of match digests on YouTube, my spirits lift. The singers convey emotion so powerfully in the lyrics and melody—there's real impact in how they deliver the message. It genuinely reaches your heart. It really strikes you, you know?
 
-**Hiroki:** Even though we call it a fight song, it's not self-centered. It's more focused on bonds and togetherness, so I think it ties in with sportsmanship too.
+**Q: Tell us what emotions you poured into "One Day."**
 
----
+**Cashin:** No matter how hard you work, sometimes you hit obstacles and walls. But we wanted this song to be there for those moments—to remind people they're not alone, that they have teammates and can push forward together. That's the spirit we put into it.
 
-## "You need the feeling of not wanting regrets each and every time"
-
-**Q: Kitazawa-san, was there a particular line in "One Day" that really got to you personally?**
-
-**Kitazawa:** I was originally a "running" player. In a soccer match, any single player only has about five minutes touching the ball. So the rest of the time you're basically running. During matches, I'd sometimes think, "Does this running even mean anything?" I'd wonder if it was all pointless, or if I didn't get to play in a match, whether all that running training I'd done was wasted, whether it had any meaning. So rather than thinking about the meaning of running, you need the feeling of not wanting to regret it each and every time—that's what allows you to achieve your goals. That's why the line "I don't want regrets, so I'll keep running / I'm never alone" really resonates with me. And "just then the path before you opens up"—that feeling of things suddenly opening up really gives me chills.
+**Moka:** Within our group, we think of this as a "fight song." We're singing to someone, but it resonates deeply with us too. We hope this can give courage and hope to people fighting alongside their teammates—even just a little bit.
 
 ---
 
-## "We wanted to become people who could give even a little encouragement to those suffering through COVID"
+## "A fight song and sportsmanship are connected"
 
-**Q: The word "path" came up—could you tell us why Kitazawa-san pursued soccer and why ZILLION pursued the entertainment path?**
+**Q: Listening to ZILLION, it really comes through that you're singing this to yourselves after overcoming so much together as a group. That's powerful.**
 
-**Luna:** I chose music because I've loved it since childhood and dreamed of becoming a professional. But I wasn't really challenging myself. Then COVID happened, and I felt like I had to take action. I auditioned because I wanted to become someone who could give even a little bit of encouragement to people suffering through the pandemic. COVID changed my mindset, and that was the trigger.
+**Kaora:** There's a line before the chorus that goes "I don't want regrets, so I'll keep running, and I'm never alone." Soccer is fundamentally a running sport, so that really matches.
 
-**Q: Do soccer players similarly take the field with feelings like wanting to cheer someone on or give them courage?**
+**Hiroki:** Even though it's a fight song, it doesn't feel self-centered. It emphasizes bonds and togetherness. I think that connects to sportsmanship itself.
 
-**Kitazawa:** Before international matches, when I'd sing the national anthem—having been selected among so many soccer players to be one of the eleven on the field—there's this sense of pride and responsibility I'd feel in that moment. You feel the responsibility of singing the national anthem as a representative of your country. And the fans sing along with you, and you really feel that sense of "fighting together." When you play without really putting your heart into it, there's no applause. But even if you lose a match, if you play with all your effort, you get huge applause. That invisible-yet-visible part—that might be the feelings aspect we mentioned earlier. The fact that gets transmitted might be something we have in common.
+---
 
-**Q: How old were you when you decided to become a soccer player?**
+## "Every time, you need the feeling of not wanting regrets"
 
-**Kitazawa:** When I was a kid, the J-League didn't exist yet. So to make a living from soccer, you had to go overseas—that's why I had such a strong desire to go abroad. But my hometown (Machida, Tokyo) was a city where soccer thrived, and if I hadn't been born there, I probably wouldn't have played soccer at all.
+**Q: Was there a particular lyric in "One Day" that really got to you, Kitazawa-san?**
+
+**Kitazawa:** I was originally a player who ran a lot, and honestly, in a soccer match you only touch the ball for about five minutes. The rest of the time, you're basically running. So during matches, I'd sometimes wonder, "Is there a point to this? Isn't all this running pointless?" If you don't get to play in a match, you start thinking: "All those running drills I did—was it meaningless? Did it matter?" That's why instead of searching for meaning in the running itself, you need that feeling every single time—not wanting to have regrets. Without that, you can't achieve your goals. So the line "I don't want regrets, so I'll keep running, and I'm never alone"—I really connect with that. And then "just like that, the path ahead opens up"—there's this sudden sense of things clicking into place. It gives me chills.
+
+---
+
+## "We wanted to be something that could give people strength"
+
+**Q: You mentioned the word "path." Could you both tell us—why did you pursue soccer, Kitazawa-san, and why did ZILLION pursue entertainment?**
+
+**Luna:** I've loved music since I was little and dreamed of going pro, but I wasn't really doing anything about it. Then the pandemic hit, and I realized I had to take action. I decided to audition. The reason was—I wanted to be someone who could give strength and encouragement to people struggling through the pandemic. My mindset changed because of COVID. That's what triggered this for me.
+
+**Q: Do soccer players enter matches with that same feeling—wanting to uplift and inspire others?**
+
+**Kitazawa:** Before international matches, when I'd sing the national anthem—being selected out of so many players to represent your country—there's this pride and sense of responsibility you feel in that moment. You're singing the national anthem on behalf of your nation, and there's weight to that. The fans sing along with you, and you feel like you're in this shared struggle together. When your performance lacks heart, the applause is quieter. Even in losses, if you've given everything, you get thunderous applause. That invisible-yet-visible element—it's probably about heart and feeling. The way that gets transmitted might be something we both share.
+
+**Q: When did you decide to pursue soccer?**
+
+**Kitazawa:** When I was a kid, the J-League didn't exist yet. If you wanted to make a living from soccer, you had to go overseas. That's why I desperately wanted to go abroad. But I was born in Machida, Tokyo—a town with a strong soccer culture. If I'd been born anywhere else, I probably never would've played soccer.
 
 ---
 
 ## "Now I'm chasing that dream from a support position"
 
-**Q: Which turned out to lead to you becoming a national team player, and now you're in a position where you're conveying soccer's appeal to people. It's like your life equals soccer.**
+**Q: And that led to you representing Japan, and now you're in a position to share soccer's appeal with the world. Your life has become synonymous with soccer.**
 
-**Kitazawa:** I've always had the desire to win the World Cup. But I couldn't achieve that during my playing career, so now I'm chasing that dream from a position of backing up and supporting the players. Nadeshiko has won the World Cup, but we need to create even more of an environment where women can play sports. We can't do that alone—we need the strength and support of everyone, and I'm feeling that strongly lately.
+**Kitazawa:** I've always wanted to win the World Cup. I couldn't achieve that during my playing career, so now I'm pursuing that dream by supporting and backing up the players. なでしこ has already won the World Cup, but we need to create even more environments where women can play sports. That won't happen without all of your support. I've been feeling that strongly lately.
 
-**Q: We'd be happy if "One Day" became the battle song for those players. Both you and ZILLION members—do you each have a personal battle song you'd like to share?**
+**Q: We'd love it if "One Day" becomes a battle anthem for the なでしこリーグ players. Do both of you have personal fight songs?**
 
-**Wataru:** Mine is Queen's "We Will Rock You." I don't speak English and can't catch all the lyrics, but when I hear that song, it just pumps me up—"Yeah!"—so during the audition period, I'd always listen to it on mornings when there was judging.
+**Wataru:** Mine is Queen's "We Will Rock You." I don't speak English and can't catch all the lyrics, but that song just makes me go "Yeah!" and gets me pumped. During auditions, on days I had to face the judges, I'd definitely listen to it in the morning.
 
-**Kitazawa:** About not understanding the lyrics (laughs)—during my playing days, when I'd head back to the hotel after a match, I'd often listen to the Eagles' "Hotel California." Really shows the era, doesn't it (laughs). Back then I didn't really understand the lyrics, but when my mood was down, there was something nice about that melancholic feeling.
+**Kitazawa:** Speaking of not understanding the lyrics—when I was playing, I'd often listen to Eagles' "Hotel California" on the bus ride back to the hotel after matches. Totally shows my age, right? (laughs) I didn't really understand the lyrics back then, but when I was feeling down, there was something about that melancholic vibe that felt good.
 
-**Tyra:** I have a song by OKAMOTO'S called "Keep On Running." True to the title, it's got constant momentum and speed that never lets up, so I listen to it to pump myself up.
+**Taira:** I have "Keep On Running" by OKAMOTO'S. The title says it all—it's this relentless, high-energy track with constant momentum. I listen to it to pump myself up.
 
-**Hiroki:** Mine is a solo song by Ten from the K-pop group NCT, called "Paint Me Naked." Ten expresses his own color and identity way more strongly in his solo than in the group. The message about valuing diversity and being true to yourself gives me courage and power, so it's my battle song.
+**Hiroki:** Mine is a solo track by Ten from the K-pop group NCT called "Paint Me Naked." Ten expresses himself totally differently than when he's in the group—his individual color really shines through. The message about diversity and valuing yourself gives me courage and power, so that's become my fight song.
 
-**Kashin:** When I'm in a tough spot, I listen to FLOW's "Sign." It's the opening theme for the anime *NARUTO -Shippuden*, and I love NARUTO. The lyrics are about hitting a wall alone but growing through the support of those around you. When I hear it, I often think—thank goodness I didn't give up. When you're feeling down, you get sensitive, so you want positive elements. This song acknowledges the stumbling, but the melody is so roaring and energetic that it gets my engine running again.
+**Cashin:** When I'm in a tough spot, I listen to FLOW's "Sign." It's the opening theme for the anime *NARUTO -Naruto- Shippuden*. I love NARUTO, and the lyrics are about how you hit walls alone but grow through the support of people around you. When I hear it, I think, "I'm glad I didn't give up." When you're feeling down, you get vulnerable, so you need positive elements. This song acknowledges stumbling, but it's got this fiery energy that gets my engine going again.
 
 ---
 
 ## "We'd all listen to ZOO's 'Choo Choo TRAIN' together"
 
-**Kitazawa:** I'm not sure if this counts as a battle song, but during my playing days, our team (Yomiuri Vert) had a lot of Brazilian players. When we'd get on the bus, you'd hear someone tapping a chair, then another sound would come in, then another rhythm would layer on, and gradually this rhythm would build up, and everyone would get into it. That was just daily life for us. We'd arrive at the stadium in a good rhythm like that, and the match would begin. When there was a recent match between the Japanese national team and Brazil, the Brazilian players came off the plane with instruments, doing samba while walking through the airport—it was even on TV. That team had that kind of vibe, so it was more like "let's all get into it together." We'd also listen to ZOO's "Choo Choo TRAIN" together, you know.
+**Kitazawa:** I don't know if this counts as a fight song, but during my playing days, my team (読売ヴェルディ) had a lot of Brazilian players. On the bus, you'd hear someone tapping a chair, then another sound joining in, and another layer adding on top—rhythms building organically until everyone's vibing. By the time we arrived at the stadium, we'd be locked in. That's how we'd enter the game. The other day, when Japan played Brazil, their players came off the plane with instruments and walked through the airport doing samba—it was even on TV. That kind of vibe was just how our team was back then. We'd all get into it together. And for our generation, we'd listen to stuff like ZOO's "Choo Choo TRAIN."
 
-**Q: So the rhythm gets into your body before the match.**
+**Q: So rhythm gets in your body before the match.**
 
-**Kitazawa:** Even when I'm dribbling, there's a rhythm in my own body. When you maintain a rhythm, you feel less fatigue, and the opponent can't read you as easily. If the game flow is one continuous pace and speed, the spectators would get bored too. You need to create variation, so I think it's important to play while feeling rhythm in yourself.
-
----
-
-## "Working with the Nadeshiko League has brought depth to the song"
-
-**Q: What do you think are the points where the "Nadeshiko League," ZILLION, and the song "One Day" resonate? What shared spirit do they have?**
-
-**Hiroki:** I think there have always been lots of fight songs and songs that value friendship and bonds. But "One Day" has the concepts of the "Nadeshiko League" and our ZILLION concept—valuing diversity and individuality while never losing our own identities, cherishing group unity and strengthening our bonds—in a way that creates a resonance we hadn't seen before. Even more, working with the "Nadeshiko League" has brought depth to the song itself.
-
-**Q: Kitazawa-san, hearing that comment, what do you think?**
-
-**Kitazawa:** First of all, Hiroki, I'd like to appoint you as an executive board member of the Nadeshiko League (laughs). I think when someone from that generation communicates these ideas to society rather than me saying it, it's easier for lots of people—especially younger people—to understand. The fact that that generation carries these messages forward is really important. The way ZILLION thinks and speaks—people who will be bearing the future—contains very important keywords. Fundamentally, soccer can't exist without recognizing each other, without recognizing and accepting diversity. Lately, diversity and mutual recognition have become keywords in how we should live as a society. But with ZILLION, unless the group itself is permissive and accepting, you can't achieve things. Since this is a group that's actualizing that, when its members communicate these ideas, it's like they're showing how to live in today's society, and I think everyone finds encouragement in that.
-
-**Hiroki:** I think about valuing diversity and people's individual qualities every day, so when I was asked about this project, I felt like I was given a chance to send this message on a large scale. I'm filled with gratitude.
-
-**Kitazawa:** That's not just something specific to women's soccer—it's wonderful messaging for everyone.
+**Kitazawa:** Even when I'm dribbling, I'm finding my own rhythm. When you're moving rhythmically, you get less tired and the opponent can't predict your movements as easily. If the game's flow stays at the same tempo and speed the whole time, people watching get bored. You need to vary things up. Finding your own rhythm while playing—I think that's crucial.
 
 ---
 
-## "Everyone is the lead—that's an amazing concept"
+## "Collaborating with the なでしこリーグ has given the song depth"
 
-**Q: Beyond being on the Nadeshiko League's executive board, Kitazawa-san also serves as executive board member of the "Japan Women's Soccer League," chairperson of the "Japan Disability Soccer Association," and you're dedicated to development aid, charity, and social contributions. You're also the honorary academy director of "eスポーツ学園," and your motto is to create a world where everyone equally can play soccer. So Hiroki's comment overlaps with that vision, doesn't it?**
+**Q: What do you think is the common thread—the shared spirit—between the なでしこリーグ, ZILLION, and this song "One Day"?**
 
-**Kitazawa:** "Everyone is the lead." It might seem obvious, but hearing it phrased that way—"everyone is the lead"—is really an amazing concept when you think about it. A long time ago, I told Kazu (Kazuyoshi Miura) something like, "It's not just you who's the lead." And Kazu didn't get angry. I tend to be emotional, but Kazu isn't like that. He said to me, "Kii-chan, it's great that you can burn with intensity like that. I don't have that in me." In that moment, I felt respected. When you understand that, the points where you can cooperate become clear, so recognizing and respecting each other is important.
+**Hiroki:** There have always been plenty of fight songs and songs celebrating friendship and bonds. But "One Day" is different. It carries the concepts of both the なでしこリーグ and ZILLION—diversity, respecting individuality, never losing sight of who you are as a person, while also valuing group unity and strengthening bonds. I think it resonates in a way that's unprecedented. More than that—collaborating with the なでしこリーグ has added real depth to this song.
 
-**Q: Kazu not getting upset—that's impressive.**
+**Q: Hearing that, Kitazawa-san, what are your thoughts?**
 
-**Kitazawa:** The fact that he's accomplished so much anyway—that's truly amazing. Lately I feel like younger generations often don't show their emotions openly. When I talk to young people, I get that sense a lot. And ZILLION's members today are like that too—they speak about what's deep in their hearts pretty calmly, don't they?
+**Kitazawa:** First, I want to make Hiroki an executive director of the なでしこリーグ (laughs). I think it's more effective if someone from his generation communicates this to the world than if I say it. The way young people communicate is so important. Groups like ZILLION, who'll shape the future, have such thoughtful perspectives and words that contain important messages. Soccer itself can't exist without recognizing and respecting each other—without embracing diversity. These days, people talk a lot about diversity and respecting one another, but for ZILLION, you can't achieve anything unless the group itself is inclusive. That's what you embody, and having members express these ideas—it's like you're showing the whole society how to live. People find encouragement in that.
 
-**Q: You've been active in both television and YouTube, Kitazawa-san. Do you feel a difference between the two?**
+**Hiroki:** I've always thought deeply about diversity and respecting people's individuality. When I heard about this opportunity, I felt enormous gratitude—to have a chance to communicate this message on such a large scale.
 
-**Kitazawa:** I want to approach it differently so that more people will watch soccer. And environments and grounds alone don't develop soccer players—so I'm always thinking about what needs to be done for that.
+**Kitazawa:** And that's important beyond just women's soccer. I'm grateful for that message.
 
-*The translation stops here. The full interview continues at the source below.*
+---
+
+## "Everyone being the lead—that's an incredible concept"
+
+**Q: Kitazawa-san, beyond being a なでしこリーグ director, you're also a director for the "日本女子サッカーリーグ," chair of the "日本障がい者サッカー連盟," and you're deeply involved in charity and social contribution work. You're also honorary principal of an "eスポーツ学園." It seems your motto is creating a world where anyone, equally, can play soccer.**
+
+**Kitazawa:** Everyone being the lead. When I really think about it, it might seem obvious, but—wow, that's it. Everyone being the lead is such a powerful concept. Years ago, I actually told Kazu (Miura Kazuyoshi), "It's not just you who's the lead." He didn't get upset—he doesn't get emotional like me. He said, "Kii-chan, it's great that you can burn so intensely. I don't have that in me." That's when I felt truly respected by him. Once you feel that respect, you see clearly where you can cooperate, where each person's strengths fit. Respecting each other like that really matters.
+
+**Q: Kazu sounds amazing—never gets rattled.**
+
+**Kitazawa:** And the fact that he's accomplished so much anyway? Incredible. Lately, younger people don't tend to show their emotions as much. When I talk to young people, I notice that a lot. Even ZILLION's members today—you guys calmly articulate things that run deep in your hearts.
+
+**Q: You work on both television and YouTube. Do you feel a difference between the two?**
+
+**Kitazawa:** The idea is to change my approach so more and more people watch soccer. But creating fields and environments doesn't automatically develop soccer players—you have to think constantly about what else is needed. That's why working across different channels helps. Through each one, I pick up reactions and different voices, and I try to use all that input to improve things.
+
+---
+
+## Release Information
+
+**June 1, 2022 — ON SALE**
+EP: *One Day EP*
+
+---
+
+## Profiles
+
+**Kitazawa Tsuyoshi (北澤豪)**
+Former Japanese national soccer team captain. Currently serves as Advisor to the Japan Football Association, Chair of the Futsal and Beach Soccer Committee, Chair of the Japan Disability Soccer Federation, and Director of the Japan Women's Soccer League, working to further develop and promote soccer. Also serves as a JICA (Japan International Cooperation Agency) supporter and UN UNHCR refugee advocate, actively engaging in social contribution work. In 2022, he became Honorary Principal of "eスポーツ高等学院," Japan's first esports-focused high school.
+
+Japan Women's Soccer League  
+http://www.nadeshikoleague.jp/news/2022/0704_1116.html
+
+**ZILLION (ジリオン)**
+A 9-member, mixed-gender next-generation dance vocal group with an average age of 19, formed after winning through rigorous auditions and training over approximately one year from among 5,000+ applicants in Sony Music's "ONE in a Billion" audition. Pre-debuted December 22, 2021 with the digital single "Timeless." On June 1, they released *One Day EP*, featuring "One Day," which serves as the official theme song for "2022プレナスなでしこリーグ."
+
+ZILLION OFFICIAL SITE  
+https://www.zillion-official.com
 
 ---
 

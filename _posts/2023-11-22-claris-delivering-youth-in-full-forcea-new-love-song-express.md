@@ -11,187 +11,287 @@ source_name: "thefirsttimes.jp"
 
 ---
 
-# ClariS Interview: "ふぉりら" – A New Chapter in Bright, Clear Love Songs
+# ClariS Interview
 
-ClariS has released their new single "ふぉりら." Coming three months after their previous release "コイセカイ," this is their 27th single overall. The title track was written specifically as the ending theme for TV anime 'Kanojo mo Kanojo' Season 2. It's a cute and sweet love song absolutely brimming with "cuteness," and in the music video set at a school, the members don full uniforms and perform a dance choreographed by themselves. As Clara and Karen approach their 13th debut anniversary this October, they continue to open new doors with each release. We spoke with them about their latest work.
+ClariS has released their new single "ふぉりら." Coming three months after their previous release "コイセカイ," this is their 27th single overall. The title track was written as the ending theme for TV anime "Girlfriend, Girlfriend" Season 2. It's a cute and sweet love song packed with "cuteness," and the music video, set in a school, features the members in school uniforms performing a dance choreographed by themselves. We spoke with Clara and Karen, who continue to open new doors with each release even as they approach their 13th anniversary this October.
+
+## CONTENTS
+
+I was able to sing while feeling like I was confessing to someone, like I was experiencing love myself
+
+Challenging new things that only this anime could do
+
+It's like an unspoken thought in your heart—an emotion you can't really say out loud
+
+We went back to feeling like high school girls, in uniforms too
+
+If you can feel both the fun parts of dancing together and a little bit of that rival-like quality in the choreography, that would make me happy
+
+"幻想恋慕" is like reading a classic work. Another love song that's climbed one more step
+
+"君色" captures that "total girl" cuteness where your whole world changes because of someone you like
+
+Because we've been given so many opportunities to deliver our songs, I want to bring out colors that only shine in those moments
 
 ---
 
-## "We felt like we were confessing to someone, or experiencing love ourselves as we sang"
+## I was able to sing while feeling like I was confessing to someone, like I was experiencing love myself
 
-**Q: First, tell us about your feelings when you found out you'd be handling the ending theme for TV anime 'Kanojo mo Kanojo' Season 2.**
+**Q: First, can you tell us how you felt when you found out you'd be doing the ending theme for TV anime "Girlfriend, Girlfriend" Season 2?**
 
-**Clara:** Among the anime we've worked with so far, this felt like a type we hadn't really done before. Since it's an anime with lots of cute girls appearing, I was excited wondering what kind of song it would be, and the image grew in my mind that we could show a completely new side of ClariS. I was really happy about that.
+**Clara:** It felt like a different type of work compared to the anime we've worked with before. There are so many cute girls in this anime, so I was excited wondering what kind of song it would be, and I got the impression we might be able to show a new side of ClariS. I was really happy about that.
 
-**Karen:** Like Clara, it felt like fresh content, so there was excitement about what would happen, but also a bit of nervousness (laughs). Plus, since the anime is set in high school, it felt really nostalgic too. Watching the anime together, we found ourselves remembering our school days and youth.
+**Karen:** Like Clara, it was fresh content, so there was this sense of anticipation about what would happen, and also some nervousness (laughs). Plus, since the anime is set in high school, it felt nostalgic. While watching the anime, we both remembered our youth and school days.
 
 **Q: What kind of youth did you remember?**
 
-**Clara:** This anime really depicts a lot of everyday school life—going to school, attending classes, that sort of thing. So rather than remembering special days like the school festival, I found myself remembering the everyday as a whole and feeling nostalgic. And those thrilling romantic feelings you have in high school...
+**Clara:** This anime really depicts everyday school life—going to school, attending classes. So rather than remembering special days like school festivals, we remembered our everyday lives overall and felt nostalgic. And that kind of heart-throbbing romance from high school days...
 
-**Karen:** Like just passing by someone and feeling happy.
+**Karen:** Like how you're happy just from passing by someone.
 
-**Clara:** Right, those romantic feelings you can only experience in that moment are portrayed so well. Watching it made me feel nostalgic, but also gave me that heart-pounding excitement.
+**Clara:** Right, those kinds of feelings you can only experience in that moment. Watching it makes you feel nostalgic and gives you butterflies.
 
-**Karen:** It's like experiencing that flutter now, thinking "If I'd been dating someone back in high school, would I have felt like this?"
-
----
-
-## "Because of this anime work, we wanted to challenge something new"
-
-**Q: How did you feel when you received the new song "ふぉりら"? I was a bit surprised—it's cuter and sweeter than anything before, and there's even rap in it.**
-
-**Clara:** There were other candidate songs, but we felt like this was something we could only do because of this anime work, and we wanted to challenge something new. We're marking our 13th anniversary on October 20th, and even so, we're still challenging genres we haven't tried before. We always tell our fans "We'll show you a new ClariS every time," and I think this song really embodies that. In a sense, it also represents ClariS opening a new door, so it's become a song I really love.
-
-**Karen:** There's newness to it, but through the genius melodies and arrangements of Shingo Shigeaki, it also has that ClariS feel. The song is packed with playfulness, so it was fun to sing from the moment we started recording. We've never expressed "liking someone" with such full force before. We'd deliberately avoided choosing songs like that, and while we've had songs that convey "like" indirectly or in ways listeners could interpret as "like," expressing those feelings so directly felt fresh. We felt like we were confessing to someone, or experiencing love ourselves as we sang.
+**Karen:** It's like, if I'd been in love back in high school, would I have felt this way? I'm getting those heart-throbbing feelings now.
 
 ---
 
-## "It's like an unspoken feeling in your heart—something you can't really say out loud"
+## Challenging new things that only this anime could do
 
-**Q: Karen was right—the lyrics really do convey "like" directly.**
+**Q: When you received the new song "ふぉりら," what did you think? I was surprised—it's cuter and sweeter than anything you've done before, and there's even rap.**
 
-**Clara:** It straightforwardly expresses those feelings a high school girl experiences once—emotions with nowhere to go. It's like an unspoken feeling in your heart—something you can't really say out loud. I think girls who listen will relate, thinking "Yeah, I've definitely felt like that before." And since those hazy emotions are expressed so cutely, I was careful in how I sang to make sure everyone could feel that.
+**Clara:** There were other candidate songs, but we felt like this was an anime where we wanted to challenge ourselves with something new. We're reaching our 13th anniversary on October 20th, and even still, we're taking on genres we haven't tried before. We keep telling our fans, "We'll show you a new ClariS each time," and I think this song really embodies that. It opens a new door for ClariS, so it's become a really favorite song of mine.
 
-**Karen:** It's less like "poetry" and more like a girl speaking her raw emotions. It's written about how you'd say "Yeah, exactly. You don't bring it up on purpose, right? Because if you do, it'll fall apart," and like Clara said, I think lots of girls will relate to it. That's why, whereas we usually sing unison parts with a unified approach, this time we treated each other as individual girls.
-
-**Clara:** Right. Not rivals, but like the different characters in 'Kanojo mo Kanojo.'
-
-**Karen:** Actually, we deliberately didn't align our feelings when recording this time. If we'd sung the solo parts the other way around, it would probably sound different, and since the vocal lines match each character, I think we were able to bring out our own individuality. 
-
-**Clara:** The rap part ended up sounding like whisper vocals.
-
-**Clara:** Yeah. You'd expect cool rap (laughs).
-
-**Karen:** We'd told the fans beforehand only about the rap part. So they probably expected something more like "Chekira!" vibes (laughs).
-
-**Clara:** We did explore whether to sing it cool and energetic or cute, but given the lyrical content, we wanted everyone to feel the cuteness, so we went with whispered, breathy rap. The intro and B-section also have whispered vocals rather than rap, so the contrast with the chorus where we deliver emotions straight-on should be enjoyable.
-
-**Karen:** Not just the rap—the A-section, B-section, and chorus all have different rhythms, which makes this a really distinctive song. I think it turned out to be a super catchy track.
-
-**Q: And as mentioned, it's packed with playfulness.**
-
-**Clara:** It is. The effects on "karamawari" (spinning) were new for us, and even listening ourselves, it was different from when we recorded it—the song had leveled up even more. Plus the intro includes a section with the vocals played in reverse.
-
-**Karen:** The "3, 2, 1" has my freshly-recorded voice with an energetic voice layered over it, but that came from data at the beginning of "ナイショの話" (our 4th single, 2012). And that "haah" sigh sound that comes after "nanchatte" (just kidding) in the second verse—that was taken from "眠り姫" (from the album 'PARTY TIME,' 2014).
-
-**Clara:** Wait, they brought in just that one "haah" from a past song?!
-
-**Clara:** Most people probably think it was recorded for this song, but when we heard the finished version, even we were like "Was that recorded?" (laughs).
-
-**Karen:** We were thinking it might've been captured while we were nervous or something (laughs). But when I asked Shigenaga about it, he said "I wanted to add a bit of playfulness, so I brought it in." I thought it was the best!
-
-**Clara:** There are so many elements packed in there. I'd really like people to listen carefully—not just to our voices, but to the sounds in the back, the harmonies, and everything.
+**Karen:** There's newness to it, but through Shinsuke Shigenaga's genius melodies and arrangements, he brought out that ClariS quality too. The song is full of playfulness, so it was fun from the recording stage itself. We've never expressed "like" this directly and passionately before. We'd intentionally avoided it, or conveyed it indirectly so listeners would interpret it as they wanted. But having a song where you're throwing your feelings straight out was so fresh. I was able to sing it while feeling like I was confessing to someone, like I was experiencing love myself.
 
 ---
 
-## "We went back to being high school students, and wore uniforms"
+## It's like an unspoken thought in your heart—an emotion you can't really say out loud
 
-**Q: And you made a music video too. What was the concept?**
+**Q: As Karen said, the lyrics really do express "liking someone straight up."**
 
-**Clara:** Like I keep saying, since it's an anime set in high school, we wanted to have a bit of fun, and we went back to being high school students ourselves. So we wore uniforms.
+**Clara:** It expresses straightforwardly those feelings a high school girl experiences once—the kind you can't really go anywhere with. It's an emotion you can't really say out loud, but it's like a soliloquy in your heart. I think girls who listen to it will find themselves relating to it, thinking, "Yeah, I've felt that way before." And since that confused feeling is expressed so cutely, I made sure to convey that through my singing.
 
-**Q: With the midriff showing, no less.**
+**Karen:** It's less like "poetry" and more like a girl just talking about her feelings. It's written like, "Yeah, right? You wouldn't say it out loud, would you? Because if you did, it would all fall apart." So like Clara said, I think a lot of girls can relate. That's why we usually sing unison parts with groove, but this time, we approached it as individual girls.
 
-**Clara:** That's right. We wanted to show a slightly more wild side, a different side from usual.
+**Clara:** Yeah. Not rivals, but like different characters in "Girlfriend, Girlfriend."
 
-**Karen:** It's rare for us. The skirts were short too. We wanted to break our usual image in a good way. This song was the one to do that with. This time Clara designed the costumes too. Do you have any points?
+**Karen:** This time, we actually recorded without matching our thoughts to each other. If we'd sung each other's solo parts instead, I think it would have sounded different. The vocal lines match each character, so I think we were able to bring out our own individuality.
 
-**Clara:** Oh, points? (laughs) Since the word "like" comes up so much, I added pink elements inside the uniforms. We usually differentiate the characters' costumes between the two of us, but this time both of us have short skirts. To make sure they don't look the same at first glance, Karen has shorts while I have a skirt. We made them so we could show our own character through the necktie ribbons and socks and things.
+**Q: The rap part has a whisper-like quality to it.**
 
-**Q: How was shooting at the school?**
+**Clara:** Yeah, it does. You'd think it would be cool rap (laughs).
 
-**Karen:** It had been a while since I'd set foot in a school. Since Clara and I went to different schools in high school, for just that one day, it made me feel what our youth would have been like if we'd gone to high school together. Plus, we could do things at a school you'd normally get in trouble for during the actual school day.
+**Karen:** We'd only told the fans about the rap part beforehand, so they probably thought it would be more like "Cheki-ra!" (laughs).
 
-**Q: Things you'd get in trouble for?**
+**Clara:** We explored whether to sing it in a cool, energetic way or a cute way. But given the lyrical content, we wanted people to feel the cuteness, so we went with a whisper-like rap with a breathy quality. The intro and B-verse aren't rap either, but we're singing them whisper-style. The contrast with the chorus where we throw our feelings out straight should be enjoyable.
 
-**Karen:** Running down the hallway, bringing a phone to school, having hair longer than shoulder-length and leaving it down anyway, wearing makeup—all the things you're not supposed to do. We could do them because it was an MV. I definitely couldn't do any of that normally, so doing a little "bad stuff" made it super fun!!
+**Karen:** Not just the rap, but the rhythm changes completely in the A-verse, B-verse, and chorus. That's a really distinctive quality of the song, and it's got such an addictive quality to it.
 
-**Clara:** Karen kept saying from the fitting stage onwards, "It's making me happy that we can attend the same high school," "I'm happy we can take photos in the same uniform." During the MV shoot, she kept that energy up all day. Karen's always energetic anyway (laughs), but she was like 1.5 times more excited and having fun. I had a great time too. And when we danced in the classroom sitting at desks, I was remembering student life. Getting to come back to school in the world of the MV made me really happy, and even though we're not students anymore, there was something wonderful about being able to go back (laughs). It was also the first time we shot with lots of dancers, so we got to feel that student life with bigger numbers.
+**Q: And as you mentioned, it's full of playfulness too.**
 
-**Karen:** It was like the school festival.
+**Clara:** It is. The effects on "からまわり" were new to us, and even listening to ourselves, it was different from when we recorded it—it's an even more powered-up song. Plus there's reversed singing in the intro.
 
-**Clara:** Yeah. It was really a memorable day. We kind of recaptured our youth through that whole day.
+**Karen:** The "３.２.１" has my freshly recorded voice overlaid with an energetic voice, and that came from the opening of "ナイショの話" (4th Single / 2012). And that "はぁ" sigh after "なんちゃって" in the second verse came from "眠り姫" (Album "PARTY TIME" / 2014).
 
-**Karen:** For me, the memories aren't even about the MV anymore—I've switched them over to actual high school memories.
+**Q: They actually dug up that old data just for that one "はぁ"!?**
 
-**Q: (laughs) The dance scene with 20 dancers is quite a sight too. And I heard the choreography this time was something you two came up with.**
+**Clara:** Most people probably think it was recorded for this song, but when we heard it, even we were like, "Did we record this?"
 
-**Clara:** Yes, that's right. This is our first title track where we've done the choreography together. The song is super catchy, and the word "like" gets repeated so much in the chorus, so we aimed for moves that people could easily remember and want to copy. Until now, we've had a lot of ballet-like movements and soft movements, but this song maybe isn't suited for that.
+**Karen:** We thought maybe a sigh was captured while we were nervous (laughs). But when we asked Shigenaga-san, he said, "I wanted to add a little playfulness, so I brought it in." I thought that was amazing!
 
-**Karen:** Right, it's not that elegant of a song. We created it from scratch with Clara, exploring movements linked to the nouns in the lyrics, referencing all kinds of choreography, and we're confident in this dance.
-
----
-
-## "We want people to feel both the fun of dancing together and a slightly rivalry-like quality from the moves"
-
-**Q: I love the flow where you go from bunny ears to cat ears and then do a straight punch.**
-
-**Karen:** At "聴き耳" (listening ears) we have rabbit-like ears, and at "邪魔したい" (want to interfere) it's a bit cat-like.
-
-**Clara:** The straight punch after that is to express "It's obvious I'm in a bad mood so why aren't you noticing?!" And...
-
-**Karen:** We wanted to show the scene from 'Kanojo mo Kanojo' where Saki (Sasaki) punches Naoya (Mukai).
-
-**Clara:** But Karen does this punch with so much force and power!
-
-**Karen:** I watched karate videos to practice! (laughs)
-
-**Clara:** So I'm standing opposite her and singing kind of nervously. Plus, since there are lots of different girls in the anime, we wanted to express that dynamic too.
-
-**Karen:** Sometimes the girls keep each other in check, sometimes they realize the other person's actually nice and get close. We wanted to express all that through dance, so we move close together and apart.
-
-**Clara:** At the very beginning of the intro there's a solo appeal time for each of us. This time, we'd be happy if you could feel both the fun parts of dancing together and the slightly rival-like quality from the moves.
-
-**Q: Looking at the "Dance Video," Karen's movements are so big it looks like your jacket's about to come off.**
-
-**Karen:** I just got so into it (laughs). During shoots and live performances, I get so much more energy than in practice. I just end up pouring it all out because it's fun.
-
-**Clara:** The chorus has symmetrical choreography that we really align on, so I was dancing with the mindset of trying to stay unified. But when I saw the finished video later, Karen was dancing so sharply (laughs). I was kind of loose with it, so I was wondering if it was okay. But I thought that difference in character actually came through nicely. I'd be happy if people could receive that as part of our character too.
-
-**Karen:** It's like carnivorous versus herbivorous (laughs).
+**Clara:** There are so many elements packed in, so we'd love for people to listen carefully—not just to our voices, but to the background sounds and harmonies.
 
 ---
 
-## "'幻想恋慕' feels like reading a classical work. A love song that's taken another step up"
+## We went back to feeling like high school girls, in uniforms too
 
-**Q: (laughs) Tell us about the B-sides too. "幻想恋慕" is also a Shigenaga composition, right?**
+**Q: You also made an MV. What was the concept?**
 
-**Clara:** It's hard to believe the same person wrote both. It has a completely different image. There are Japanese instruments in it, with some cool elements, creating this fantasy-like world. The word choice in the lyrics uses words that match Japanese instruments—words with a Japanese feel to them—and this kind of catchiness is different but still present.
+**Clara:** As I keep saying, since this is an anime set in high school, we wanted to have some fun, so we decided to go back to feeling like high school girls ourselves. We wore school uniforms.
 
-**Karen:** There's definitely a gap from "ふぉりら" in each word. This one feels like reading a classical work. You sense the character alone, pining for someone they can't meet, building up their feelings, growing increasingly emotional. It's comparatively mature, so while it's still about love and romance, it feels like a love song that's taken another step up.
+**Q: And with midriffs showing, no less.**
 
-**Q: Is the other person someone they've broken up with, someone far away, or someone they'll never see again?**
+**Clara:** Yeah. We wanted to show a more uninhibited side, a bit different from usual.
 
-**Clara:** It's a song open to all kinds of interpretation. It's the total opposite of "ふぉりら," where we expressed things directly. I think it's because of the Japanese instruments and the Japanese-style words, but it's elegant somehow—a love song that conveys feelings without using the word "like." The song has coolness and strength to it, so I changed how I sang completely and made sure it came across with a slightly lower resonance. I think it's a vocal tone ClariS hasn't really done before.
+**Karen:** It's rare. The length is short too. We really wanted to break our previous image in a good way. And this was the song to do it with. Clara came up with the costume concept too. Do you have any special points?
 
-**Karen:** If we just lowered our voices, the song would feel heavy, so while singing together with Clara, we decided to keep it from being just low—we wanted to drop the resonance while keeping the brightness in the chorus sections. This one's more about presenting that unison feeling between the two of us.
+**Clara:** Special points? (laughs) Since the word "like" comes up so much, I put pink elements inside the uniform. We usually differentiate the characters through costume, but this time we both have short lengths. I made sure it didn't look the same at first glance—Karen has short pants and I have a skirt. And with the necktie ribbon and socks and such, we brought out each character's individuality.
+
+**Q: How was filming at the school?**
+
+**Karen:** It had been a while since I'd set foot in a school. Clara and I went to different high schools, so for that one day, I got to experience what it would have been like if we'd gone to high school together. Plus, we got to do things that would normally be against school rules because it was an MV.
+
+**Q: Things you're not supposed to do?**
+
+**Karen:** Like running in the hallways, bringing phones to school, having long hair down when it's supposed to be up, wearing makeup—all the things you can't do! It was so fun to be able to do slightly bad things that we absolutely couldn't do normally!
+
+**Clara:** Karen kept saying from the fitting stage, "It's like we're going to the same high school! I'm so happy we can wear the same uniform and take photos!" She kept that energy the whole day. Karen's always energetic (laughs), but she was like 1.5 times more energetic than usual. I had so much fun too. When we were in the classroom dancing, I remembered student life. I was really happy to come back to school in this MV world. Even though we're past school age, it felt great to be able to go back (laughs). Plus, it was our first time filming with so many dancers, so with the larger group, it felt even more like student life.
+
+**Karen:** It felt like a school festival.
+
+**Clara:** Yeah. It was really a memorable day. We got our youth back through that one day.
+
+**Karen:** For me, the MV memories have already turned into actual high school memories.
+
+**Q: (laughs) The dance scene with 20 dancers is a real highlight too. And apparently you two choreographed it?**
+
+**Clara:** Yes, that's right. This is the first title track where we've done the choreography ourselves. The song is so catchy, and the chorus repeats "like" so much, so we wanted to create choreography that's easy for people to remember and makes them want to copy it. Until now, we've mostly done ballet-like movements and soft motions, but this song just doesn't fit that.
+
+**Karen:** Exactly. It's not that elegant of a song. We worked from scratch with Karen, looking for movements tied to the nouns in the lyrics, referencing various choreography styles. We're confident in this dance.
 
 ---
 
-## "'君色' is packed with the cuteness of a girl whose whole world changes because of the person she likes"
+## If you can feel both the fun parts of dancing together and a little bit of that rival-like quality in the choreography, that would make me happy
 
-**Q: And then there's "君色." That's a love song too, right?**
+**Q: I really love the flow from rabbit ears to cat ears and then a straight punch.**
 
-**Karen:** All three songs are love songs!
+**Karen:** With "聴き耳" we're doing rabbit-like ears, and "邪魔したい" is a bit more cat-like.
 
-**Clara:** And they all have completely different approaches.
+**Clara:** And the straight punch after that expresses, "I'm clearly upset, so why don't you notice?!" 
 
-**Karen:** Do they want to make us fall in love? (laughs)
+**Karen:** We also wanted to recreate the scene from the anime where Saki punches Naoya.
 
-**Clara:** "君色" straightforwardly portrays a cute girl's feelings. It's another song with that heart-pounding excitement, something that feels closer to school days.
+**Clara:** But Karen punches with such force!
 
-**Karen:** In "ふぉりら," each girl is living with her own sense of self, but in "君色," as the title suggests, she wants to be dyed by her favorite person's color. That's right up front. She's probably enjoying becoming the type her crush likes. The song is packed with that "quintessential girly" cuteness of someone whose whole world changes because of the person they like. Just listening to the song makes you think "Hmm, I kind of want to experience that too."
+**Karen:** I watched karate videos to practice!
 
-**Q: How do you feel about the protagonist who changes to match her crush's preferences?**
+**Clara:** So I'm singing while facing her, feeling a bit nervous (laughs). Plus, since the anime has lots of different girls.
 
-**Clara:** Personally, I'm the type where if someone says "Doesn't that suit you?" or "I like that makeup on you," I'll immediately adopt it and keep using that color. So right now, I've pretty much been dyed Karen's color (laughs).
+**Karen:** Sometimes the girls are checking each other out, but then they realize "Oh, this person's actually nice" and become closer. We wanted to express that in the dance too, so we move close together and apart.
 
-**Karen:** Because you say things like "I like today's outfit!"
+**Clara:** There's even a moment at the very beginning of the intro where we each get solo appeal time. This time, if you can feel both the fun parts of dancing together and a little bit of that rival-like quality in the choreography, that would make me happy.
 
-**Clara:** I get dyed over immediately! "This bangs style looks good," "I like the angle of your eyebrows today"—you say things like that. I take it seriously and end up getting dyed more and more Karen colors, so I relate to this a lot. It's not just romance, but singing this song made me think about Karen a bit.
+**Q: In the "Dance Video," Karen's movements are so big her jacket almost falls off.**
 
-*The translation stops here. The full interview continues at the source below.*
+**Karen:** I just got too into it (laughs). When we're actually filming or performing live, we get so much more energy than during practice. I just let it all out because I'm having so much fun.
+
+**Clara:** The chorus isn't symmetrical—it's properly synchronized choreography, so I was dancing while trying to match Karen. But when I watched the finished footage later, Karen was dancing so crisp and clean (laughs). I was a bit loose, so I was worried. But that brought out character too, which felt nice. I hope people accept that as part of our individual character.
+
+**Karen:** It's like the difference between carnivores and herbivores.
+
+---
+
+## "幻想恋慕" is like reading a classic work. Another love song that's climbed one more step
+
+**Q: Tell us about the coupling tracks. "幻想恋慕" is also a Shigenaga song, right?**
+
+**Clara:** You wouldn't think the same person made it—the image completely changes. It has traditional Japanese instruments and a cool element to it, creating a fantastical, storybook-like world. The word choices in the lyrics also use words that fit the Japanese instruments, words with a Japanese feel. I think this has a different kind of catchiness to it.
+
+**Karen:** Even individual words have a real gap from "ふぉりら." This one feels like you're reading a classic work. It conveys the feeling of longing for someone you can't see, building up those feelings alone, and having these big emotions. It's more adult-sounding, so it's the same kind of love and affection, but it feels like we've climbed one more step on the love-song staircase.
+
+**Q: Is the person someone you've broken up with, someone far away, someone you'll never see again?**
+
+**Clara:** It's a song that lets you imagine many things. It's the complete opposite of "ふぉりら," which was so direct. I think it's because of the traditional instruments and Japanese language, but it's reserved, expressing love without even using the word "like." The song has coolness and strength to it, so I changed my singing impression completely, bringing out a slightly lower resonance. I think it's a vocal tone we haven't really done before as ClariS.
+
+**Karen:** If we made the voice itself lower, it would become a heavy song, so while singing with Clara, we decided to keep it not just low in pitch but lower in resonance, with a stretched-out chorus voice. This one really lets you feel the unity between us two in unison.
+
+---
+
+## "君色" captures that "total girl" cuteness where your whole world changes because of someone you like
+
+**Q: There's also another song, "君色," which is a love song too, right?**
+
+**Karen:** Three love songs!
+
+**Clara:** And all three have completely different approaches.
+
+**Karen:** Do they want to make us fall in love?
+
+**Clara:** "君色" straightforwardly expresses a girl's feelings, and it's got that heart-fluttering, heart-throbbing quality—kind of closer to the student days, I'd say.
+
+**Karen:** "ふぉりら" has individual girls who are confident in themselves, but "君色" shows upfront, true to its title, this desire to be dyed in the color of the person you like. The protagonist is probably enjoying becoming the type the person she likes prefers. The song captures that "total girl" cuteness where your whole world changes because of someone you like. Just hearing the song made me think, "Wow, I kind of want to experience something like that too."
+
+**Q: What do you think of the protagonist who gets dyed in the colors of the person she likes?**
+
+**Clara:** Personally, I'm the type who'll immediately adopt something if someone tells me, "This looks good on you" or "I like your makeup like this." So right now, I'm kind of dyed in Karen's colors (laughs).
+
+**Karen:** You keep saying "I like today's outfit!"
+
+**Clara:** You win me over right away! You tell me "this bangs look good" or "I like the angle of your eyebrows today," and I just adopt it. I keep getting dyed in Karen's colors, so I really relate to it. It's not just romantic love, but singing this song made me think of Karen. It was that kind of song.
+
+**Karen:** Listening to Clara talk now, I'm wondering if I'm the type who gets dyed in colors too... But honestly, I do want to know what the person I like likes, and I want to share things. But if you ask if I get "dyed"... I don't think I do (laughs). I think I'm the one doing the dyeing. Hearing Clara talk, I'm realizing that. And thinking about how one or two words I say can move someone else's emotions so much—I'm going to be more careful about what I say going forward.
+
+**Clara:** You should be.
+
+**Q: (laughs) All three songs together, what kind of release is this for ClariS?**
+
+**Clara:** Even though all three songs are love songs, I think we've shown a new side of ClariS again, and this is a release that makes us want to grow even more from here.
+
+**Karen:** "ふぉりら" is pop and playful, "幻想恋慕" is subdued and mature, "君色" is sparkling. Three very different songs. But they're not heavy love songs or anything. I think they're songs you can listen to with a completely open mind. At our age, I never thought we'd be delivering songs that make you feel butterflies like this, so I'd be happy if people could feel this new side of us.
+
+---
+
+## Because we've been given so many opportunities to deliver our songs, I want to bring out colors that only shine in those moments
+
+**Q: Looking ahead, this year you've had live house performances, your first release events, appearances at festivals and events, plus numerous appearances on TV music programs. It's been a very active year.**
+
+**Clara:** Really, from the start of the year, we've been able to challenge ourselves with so many things. A way of working we've never done before—coming down to Honshu so much from Hokkaido (laughs).
+
+**Q: I imagine you didn't have much time to spend in Hokkaido.**
+
+**Clara:** Actually, there was a period of about a month where we didn't go back, and it made me feel a little lonely.
+
+**Karen:** But that used to be normal for us.
+
+**Clara:** Right. This year we've had so many chances to meet people in different places, so it's been really fulfilling. At the release events, we had the chance to talk with fans at close distance for the first time, and we felt like we were returning to our origins in a way. Since our 10th anniversary, we've been taking on lots of new things, but there's still so much more waiting for us. Getting to experience all of it with Karen is so much fun. Each moment has been deep and memorable. And it's made me want to work harder so everyone can keep thinking ClariS is great through our songs and stories.
+
+**Karen:** We can hardly believe our current situation ourselves. We keep saying to each other, "Is this really us?" It's been so fulfilling. The time between when we can meet next keeps getting shorter and shorter, so that month-long gap we had was really lonely. It's like being in a long-distance relationship. Even though we couldn't see anyone for 2 years and 10 months during COVID, after just one month we got lonely (laughs). I felt a bit selfish about it, but all these opportunities we're getting are thanks to our fans and the staff supporting us. It's a place created by the love of so many people, so we want to give our all every time. And because we're getting so many chances to share our songs—at events, on TV—we've started thinking about how we want to bring out colors that only shine in those moments. That shift in how we think is growth for us too, I'd say. We want to treasure that feeling and deliver the best performance we can in every place we go.
+
+---
+
+INTERVIEW & TEXT BY ATSUO NAGAHORI
+PHOTO BY YUKI OHASHI
+
+---
+
+## Song Links
+
+## Release Information
+
+**ON SALE: 2023.11.22**
+
+**SINGLE "ふぉりら"**
+
+Limited First Edition
+Regular Edition
+Limited Time Production Edition
+
+© Hiroyuki Ohno, Kodansha / "Girlfriend, Girlfriend" Production Committee 2023
+
+---
+
+## Live Information
+
+**ClariS AUTUMN LIVE 2023 ～Arcanum～**
+
+November 24 (Fri) Zepp DiverCity (Tokyo)
+Open 18:00 / Start 19:00
+
+November 25 (Sat) Zepp DiverCity (Tokyo)
+Open 12:00 / Start 13:00 (Daytime)
+Open 17:00 / Start 18:00 (Evening)
+
+ClariS AUTUMN LIVE 2023 ~Arcanum~ Information
+https://claris-room.com/ClariS-Autumn-Live.html
+
+**2024**
+
+ANIPLEX 20th Anniversary Event -THANX-
+January 7 (Sun) Tokyo Garden Theatre
+
+Odaiba!! Super Dimensional Music Festival Winter Fest 2024
+February 24 (Sat) Pia Arena MM
+
+---
+
+## Profile
+
+**ClariS**
+
+A two-person unit consisting of Clara and Karen. In October 2010, they released their debut single "irony" (OP theme for TV anime "My Little Sister Can't Be This Cute"), and have since actively released 27 singles, 6 original albums, and best albums. On October 20, 2020, they reached their 10th major debut anniversary. At a distribution live that marked their career debut showing their faces, ClariS, who had been shrouded in mystery, became a major topic of discussion. In 2022, they released the single "ALIVE," which became the OP theme for TV anime "Lycoris Recoil," had their first titular program "ClariS New Chapter" air, and made their THE FIRST TAKE debut, trending on social media. In June 2023, they released their first concept EP "淋しい熱帯魚" (Lonely Tropical Fish), covering songs by Wink. The unit name "ClariS" comes from Latin words meaning "bright, clean, radiant," etc.
+
+ClariS OFFICIAL SITE
+https://www.clarismusic.jp/
 
 ---
 

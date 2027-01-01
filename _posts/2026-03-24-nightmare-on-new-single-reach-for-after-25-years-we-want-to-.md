@@ -11,201 +11,250 @@ source_name: "barks.jp"
 
 ---
 
-# NIGHTMARE Interview: "We Want to Show a New NIGHTMARE"
+# NIGHTMARE Wraps Triumphant 25th Anniversary, Steps Into 26th Year With New Single "Reach for"
 
-In 2025, NIGHTMARE completed their 25th anniversary with their fifth Budokan performance in 13 years as a band—a spectacular finale to "Tenka Daibouso." Now, as they head toward their 26th year, the band is moving forward with renewed energy.
+In 2025, NIGHTMARE completed their triumphant 25th anniversary with their fifth performance at Nippon Budokan—their first in 13 years as a band. Now, moving into their 26th year, they're embarking on a new chapter.
 
-## Their 25th Anniversary Campaign Complete
+## New Releases & Tour
 
-On March 25th, they're releasing their 33rd single "Reach for" for the first time in approximately two and a half years. On April 22nd comes the live Blu-ray "NIGHTMARE TOUR 2025 Kaisei Tenka Daibouso Final Performance Yayoen 2025.11.09 Nippon Budokan"—recorded at last year's Budokan show. Starting in April, they've also announced the nationwide tour <NIGHTMARE TOUR 2026 "Reach for">. We sat down with the band to discuss their 25th anniversary wrap-up, the new single, and much more.
-
----
-
-**Q: Before discussing the new material, I'd like to wrap up the 25th anniversary activities. Now that it's over, how are you feeling?**
-
-**YOMI (Vo):** I think this has been the best anniversary we've done so far. The fans supported us, and I really felt their love. It became a year where we could say, "Let's keep working hard going forward."
-
-**Coffin (G):** We did a lot of live shows. We've always felt that NIGHTMARE is a strong live band, so through this anniversary, I think we were able to strengthen that side even more.
-
-**Sakito (G):** Despite various things happening, it turned out to be an anniversary where we could do the activities we'd imagined. I think there are often things that don't go as planned even if you prepare beforehand, but this time things went surprisingly smoothly.
-
-**Ni~ya (B):** It was definitely the overseas stuff. Our first solo shows in Asia, events in Brazil, European tours—everywhere exceeded our expectations in terms of excitement. That really boosted our confidence. So now I want to do even more overseas.
-
-**RUKA (Dr):** Both the people coming to see us and the people around us—when there's a clear, easy-to-understand goal like "We're doing a 47-prefecture tour" and a solid flow leading toward the 25th anniversary finale, I realized how much easier it makes things.
+On March 25th, they'll release their 33rd single "Reach for" after a hiatus of approximately two and a half years. On April 22nd comes a live Blu-ray documenting last year's Budokan performance, titled *NIGHTMARE TOUR 2025 回生 天下大暴走 最終公演 夜宴 2025.11.09 日本武道館*. These will drop in consecutive months. From April onward, they've also announced the nationwide tour <NIGHTMARE TOUR 2026 "Reach for">. We sat down with the band to talk about wrapping up their 25th anniversary year, the new single, and more.
 
 ---
 
-**Q: After that 47-prefecture tour, you wrapped up the 25th anniversary with the Budokan show <NIGHTMARE TOUR Kaisei Tenka Daibouso Final Performance Yayoen>. What was the concept behind this show?**
+**Q: Before we discuss the new material, let's look back on the 25th anniversary activities. Now that it's all done, how are you feeling?**
 
-**Sakito:** Basically, it was a culmination of the tour. A collection of everything.
+**YOMI (Vo):** I think this was the best anniversary year we've had. The fans stuck with us throughout, and I really felt their love. It was a year that made me want to keep pushing forward.
 
-**Q: This was your fifth Budokan performance as a band. How did it feel?**
+**柩 (G):** We did a lot of live shows. We've always felt that NIGHTMARE is a band with strong live presence, so I think through this anniversary we were able to strengthen that even more.
 
-**YOMI:** Mentally, I was able to approach it without tensing up too much. But personally, I over-sang during rehearsal and messed up my voice adjustment, so my condition on the day wasn't great—that's a bit of a regret. Otherwise, it was really good.
+**咲人 (G):** Despite various things happening, it became an anniversary where we could do the activities we'd envisioned. Even though you can plan things, they often don't go as imagined—but this time, things went surprisingly smoothly.
 
-**Coffin:** When the live started and I looked at the audience, I thought, "Oh, so this is what the Budokan view looks like"—it felt nostalgic. Since we'd done over 40 shows leading up to it, we were able to relax and not force anything.
+**Ni～ya (B):** Definitely the overseas aspect. Doing our first solo shows in Asia, the Brazil event, the European tour—everywhere was more lively than we expected. That really built our confidence. So moving forward, I want to do more overseas too.
 
-**Sakito:** Personally, I wasn't at the level where I could say "Yeah, we've got this," so there was some anxiety. But for the opening, we came out on a bike. Do you know about that?
+**RUKA (Dr):** What struck me was how important it was to have clear, easy-to-understand goals and a solid flow—like announcing a 47-prefecture tour and everything building toward the 25th anniversary finale. It really made things easier for us, the fans, and everyone involved.
 
-**Q: Of course! Since I couldn't make it to the venue that day, I saw it on SNS—you came out on a modified decorated bike and I was blown away. Actually, before the Budokan show, I did an interview for another publication, and you mentioned something like "At the Budokan, maybe we'll come out in tokko outfits on bikes like in this artist photo."**
+---
+
+**Q: After completing that 47-prefecture tour, you held <NIGHTMARE TOUR 回生 天下大暴走 最終公演 夜宴> at Nippon Budokan as the grand finale of your 25th anniversary. What was the concept?**
+
+**咲人:** Basically, it was the culmination of the tour. The complete collection of everything we'd built.
+
+**Q: This was your fifth Budokan performance as a band. What are your impressions?**
+
+**YOMI:** Mentally, I was able to approach it without too much tension. Personally though, I sang too much during rehearsal and messed up my throat conditioning, so my performance condition on the night wasn't ideal—that's a bit of regret. Beyond that, it was really great.
+
+**柩:** When the live started and I looked out at the audience, I got this nostalgic feeling like "Oh, so this is what the Budokan looks like." Since we'd done over 40 lives leading up to it, I was able to relax and let loose in a good way.
+
+**咲人:** Personally, I wasn't confident I'd reached the level of "alright, we can do this," so there was some anxiety. But then our opening—we came out on a decorated bike. You know about that, right?
+
+**Q:** Of course! I couldn't attend the venue that day, but when I saw the SNS posts about you riding out on a customized decorated bike, I was blown away. Actually, before performing at Budokan, I did an interview for another media outlet. At that time I asked, "What if you came out at Budokan in your 特攻服 [tokkou-fuku/punk aesthetic uniform] and rode out on a bike like in this artist photo?" (laughs)
 
 **YOMI:** Oh yeah, yeah, yeah!
 
-**Sakito:** So you're a fortune teller!
+**咲人:** So you're a fortune teller!
 
-**Q: Right?!**
+**Q:** Right?!
 
-**Sakito:** When was that interview?
+**咲人:** When was that interview?
 
-**Q: During the √25 interview period.**
+**Q:** During the √25 interview season.
 
-**Ni~ya:** That probably wasn't decided yet at that time.
+**Ni～ya:** That probably wasn't decided yet at that point.
 
-**Sakito:** So maybe that comment influenced it!
+**咲人:** So maybe your comment had some influence on it.
 
-**Q: Wow! (laughing) So please continue the story after you came out on the bike?**
+**Q:** Wow! (moved) So please, continue with what happened after you rode out on the bike?
 
-**Sakito:** Right, so when I came out, I was initially wondering if people would laugh, but the reaction was surprisingly positive. There was laughter, but it looked like everyone was getting hyped from our perspective, so I was able to let loose. Even during the day's rehearsal, I had mechanical troubles with my amp and all sorts of things, but because I'd let loose, I wasn't panicked during the actual performance. This might be the first time I've played the Budokan so relaxed, without forcing it.
+**咲人:** Right, so when we came out, I was wondering if people would laugh at first, but the reaction was actually really positive. There was laughter, but from our perspective everyone seemed pumped up, so we just went for it. Even during rehearsal that day I had some equipment troubles—my amp was acting up and other stuff—but because I'd already committed to it, I wasn't panicked during the actual performance. This might've been the first time I ever played Budokan while this relaxed. I really wasn't tense at all.
 
-**YOMI:** He was so relaxed that Ni~ya and others were napping in the green room (laughs).
+**YOMI:** Yeah, you were so relaxed that Ni～ya was literally napping in the dressing room (laughs).
 
-**Ni~ya:** I was! Behind Zoji (=YOMI's nickname) while he was doing his makeup.
+**Ni～ya:** I was! Right behind while you were getting your makeup done.
 
-**YOMI:** When I saw that, I felt reassured and wasn't as nervous.
+**YOMI:** When I saw that, it put my mind at ease too. I wasn't that nervous after that.
 
-**Coffin:** But some people get nervous after they finish napping, right?
+**柩:** But there are people who get nervous *after* their nap, aren't there?
 
-**Ni~ya:** Yeah! People definitely get nervous before the actual performance.
+**Ni～ya:** Exactly! You definitely get nervous before a show.
 
-**YOMI:** And yet he could sleep (laughs).
+**YOMI:** I'm amazed you can even nap like that (laughs).
 
-**Coffin:** For him, sleep and nervousness aren't connected at all, I'm sure.
+**柩:** Sleep and nerves are just separate things for him, I'm sure.
 
-**Ni~ya:** Exactly. They say the Budokan has a demon living in it, right? So before we started, I was worried something would go wrong. But once it started, nothing happened. The live was exciting, and like Sakito said earlier, all the fans accepted that opening, so the nervousness eased and we had a great start.
+**Ni～ya:** Yeah. People say the Budokan has a demon living in it. So before we started, I was worried something would go wrong. But when it actually began, nothing happened. The live went great. Like 咲人 said earlier, since all the fans accepted that opening with the bike, it relieved the tension and we got a really good start.
 
-**RUKA:** I don't remember much, honestly. But that opening bike! I normally ride an electric bike, so riding a non-electric one after so long, I was like "This is so heavy!" I was probably pedaling with strange tension (laughs). The first song was "Believe," but my legs were trembling and I couldn't really hit the bass drum. I've become someone who can only ride electric bikes now.
+**RUKA:** I don't really remember much of it. But that bike opening! Normally I ride an electric bike, so it'd been forever since I rode a regular one. I remember thinking "This is so heavy!" and I was probably putting weird force into pedaling. The first song was "Believe," but my legs were trembling and I couldn't really stomp the bass drum properly. My body's reached the point where I can't ride anything but electric bikes now (laughs).
 
-**Q:** (laughs) The bike opening will definitely be a highlight when the live Blu-ray comes out on April 22nd.
+**Q:** (laughs) The bike opening will definitely be a highlight of the live Blu-ray coming out April 22nd.
 
-**Sakito:** Yeah. During the live, RUKA comes out first and we all come out on modified bikes, so we're looking all tough and aggressive. But YOMI just looks... normal (laughs).
+**咲人:** Yeah. During the live, we came out in order starting with RUKA, all on these customized bikes looking kinda tough (laughs). But Zoji—YOMI—somehow looked completely normal riding his (laughs).
 
-**YOMI:** No wait! Because it's a modified bike with all these parts, it's heavy. And the other members' bikes have these oni-like handlebars, right? Mine was like that at first too, but when I tried riding it, I thought "I'm gonna crash," so I had them switch mine back to normal handlebars. That's why I ended up looking that way. It's the handlebars' fault.
+**YOMI:** No! It's just that the customized bike itself is really heavy with all these parts attached, you know? And the other members' bikes have these demon-horn-style handlebars. Mine started that way too, but when I tried riding it like that I thought "I'm gonna crash," so I asked them to change mine back to regular handlebars. That's probably why my posture looked different. It's the handlebars' fault.
 
-**Q:** Note to viewers: pay attention to YOMI's bike handlebars and posture!
+**Q:** So people should pay attention to YOMI's bike handlebars and posture too.
 
-**YOMI:** Also, I really liked "BIRTH," so I'd love for people to notice that too.
+**YOMI:** Also, I really liked "BIRTH," so I'd love for people to check that out when they watch.
 
-**Q: During the 47-prefecture tour, you reviewed your past works album by album and performed songs you don't usually play, letting fans enjoy NIGHTMARE's history. Now that you've revisited your old material, what did you feel?**
+**Q: During the 47-prefecture tour, you organized setlists that looked back at your releases album by album, and performed songs you don't normally play, letting fans enjoy NIGHTMARE's history. Reflecting on that, what did you feel performing your older songs?**
 
-**YOMI:** I realized a lot of songs were "Wow, this is actually really good." I was able to appreciate the quality of those past songs in a new way.
+**YOMI:** I realized there were a lot of songs from back then that felt way better than I remembered. I really got to appreciate the quality of those old songs.
 
-**Coffin:** I thought things like "Oh, so this is the nuance when we play it now," which was interesting. The atmosphere felt a bit different from my initial impression. I don't remember specific songs, though.
+**柩:** I noticed how different some songs felt with our current approach. The vibe had changed from what I originally thought, even if I can't specifically recall which songs. The atmosphere was different.
 
-**Sakito:** We played a lot of songs we rarely do—some that we'd only ever done during those album-era tours. When we started playing them, the fans who came would react like "Wait, you're playing this?!" I was glad to feel that reaction in real time, and it gave me a real sense of purpose. Personally, I also felt that my approach to some songs had changed since the old days. There were songs I couldn't fully pull off back then, and even listening to the recordings made me uncomfortable. That's gone now. It's like bumping into an old friend you haven't talked to in years and suddenly you can chat normally. And aside from music theory, I realized there are a lot of interesting songs. So I want to keep digging up old material and playing them regularly. Going forward, too. I learned a lot.
+**咲人:** We performed some songs we rarely do—songs we literally only performed during that album's tour back in the day. When we'd start playing, the fans would react like "Wait, you're doing this one?!" Feeling those reactions happen in real-time was really rewarding. Plus, I noticed my approach to some of those songs was totally different from back then. There were songs from before where I'd give the recording a hard listen later because there was some resistance to it—but that's gone now. It's like meeting an old friend you haven't talked to in forever and suddenly being able to just have a normal conversation again. Beyond the technical stuff, I really felt we have a lot of interesting songs. So I definitely want to dig up the old material and perform it regularly going forward. It was a real learning experience.
 
-**Ni~ya:** I also found that our old songs have a lot to teach us. I'd notice things like "Oh, that lyric is cool" or "That chord progression is awesome," and there were discoveries. Plus, when we actually played them as a band, there was something fresh about them. And when we showed that to the fans at live shows, their reactions made me happy. It was a great experience for that tour.
+**Ni～ya:** I also learned a lot from our old songs. I'd notice good word choices, cool chord progressions, interesting phrases. And there was freshness in actually performing them as a band. When we showed them to the fans live, their reactions made me really happy. It was a great experience overall.
 
-**RUKA:** This is something I don't fully understand myself, but it feels like my playing style changed—or my sense of rhythm changed. I'm not sure what caused it, but the songs that are easy for me now are different from back then. My comfortable rhythmic feel has completely changed.
+**RUKA:** This is something I don't really understand myself, but I noticed my playing style has changed—or maybe my sense of rhythm has. I'm not sure what caused it, but my strengths as a drummer are totally different now than they were back then.
 
-**Q: How has it changed?**
+**Q: In what way?**
 
-**RUKA:** Like "BIRTH," that kind. Those feel easier to me now. Back then, I only understood it as "slow." I had no idea what people meant by "the space between notes." I just thought the tempo was slow, that's it. But now I'm starting to get it, in a vague way. I'm learning to feel the spacing. That's the biggest thing I noticed.
+**RUKA:** Like with "BIRTH" and that type of song—I'm better at that stuff now. Back then, I just thought "this is slow," that was it. When people talked about "pacing" or "pocket," I didn't understand at all. I just thought it was slow tempo. But now I kind of grasp it? I'm starting to feel the pocket. That's the biggest thing I noticed.
 
 **Q: That's a major shift.**
 
-**RUKA:** But I don't even know if it's good or bad (laughs). Sometimes that youthful, rushing energy is better. But yeah, things have changed.
+**RUKA:** But honestly, I'm not even sure if it's good or bad. Sometimes the youthful rush of the old way is better. Either way, things have changed.
 
 ---
 
-**Q: Let's shift gears and talk about the new single. The title track "Reach for" is composed by Sakito.**
+**Q: Let's shift gears now and talk about the new single. The title track "Reach for" is composed by 咲人.**
 
-**Sakito:** We recorded for the single a while back. This song is actually from two years ago.
+**咲人:** We'd already been recording for the single for a while. This song is actually from two years ago.
 
-**Q: Were the recordings finished back then too?**
+**Q: Was the recording finished back then too?**
 
-**Sakito:** Yeah, even the mixing was done. We haven't changed anything—it's the same version from then. From two years ago, when there was this energy of "We're heading toward our 25th anniversary."
+**咲人:** Yeah, even the mix was done. We kept it exactly as it was—didn't change anything. It's from that era when we were heading toward the 25th anniversary, so that spirit is captured in it.
 
-**YOMI:** Were you writing songs like "Labyrinth" around then?
+**YOMI:** Was this when you were working on "Labyrinth" and stuff?
 
-**Sakito:** Yeah, maybe around that time.
+**咲人:** Oh, maybe yeah.
 
-**Coffin:** Wasn't it around when you did the野音 (outdoor show)?
+**柩:** Wasn't this around when you did the野音 show?
 
-**YOMI:** It was around then, or maybe a bit before.
+**YOMI:** It was around that time, or maybe slightly before.
 
-**Sakito:** Yeah, so it was already done by 2024. But at that time, it felt like something wasn't quite right. Last year we put out a conceptual mini-album (√25), so this song's turn never came. There was another song we were working on specifically for a single release. But with that one, both the song style and the lyrical theme didn't feel right as the first release after the 25th anniversary. We waited till the last minute, but this felt more appropriate, so they swapped it in at the very end.
+**咲人:** So yeah, it was all done by 2024. But at the time we felt like something was off. Last year we put out a conceptual mini-album (√25), so this song's turn didn't come around. We were working on a different single track, but that one—in terms of melody and lyrical themes—just didn't feel right as the very first release after wrapping up the 25th anniversary. So we asked them to wait, and at the very last minute we decided this was the more fitting choice.
 
 **Q: I see. What was the theme when you wrote it?**
 
-**Sakito:** The feeling was "It's our 25th anniversary—and we're just getting started." I wanted to gradually remove the rough edges, get polished, but then sharpen ourselves all over again. That's the song I wrote.
+**咲人:** The feeling of "25th anniversary done, but we're far from finished." I wanted to sharpen up what's gotten duller and rounder over time. That's the vibe I was going for.
 
-**Q: And that's why the lyrics include the band name.**
+**Q: That explains why you sing the band name in the lyrics.**
 
-**Sakito:** Exactly.
+**咲人:** Exactly.
 
 **Q: What about the sound?**
 
-**Sakito:** When I was making it, I was unsure about the final direction. We usually have someone on keys, but this time we had Kazutoshi Yokoyama—who plays for BUCK-TICK and others—finish up the keyboard parts, and it became really cool. My guitar recording schedule has been super late lately. I work from a template once all the other elements are done, so once I added guitar, the final picture became clear. Because the chorus is so catchy, there's a drippy, fuzzy feeling elsewhere—and there's no guitar solo. That contrast is what feels good to me.
+**咲人:** When we were producing it, I was honestly uncertain about the final direction. Then I had 横山和俊 (Kazutoshi Yokoyama), who usually does keyboards for us, step aside. Instead, I brought in Yokoyama-san, who works with BUCK-TICK and others, to finish the synth parts—and it turned out really cool. My guitar recording schedule has been super delayed lately. I wait until all the elements are ready, so once I added guitar, the final picture came into focus. The chorus is pretty straightforward, so the rest has this murky quality. There's no guitar solo either. I think that contrast works well.
 
-**Q: The intro guitar tapping is cool too!**
+**Q: The tapping guitar in the intro is awesome too!**
 
-**Sakito:** I knew from the beginning I wanted that in there. The song was probably built around that. I was doing low string tapping like that in another project before, but we stopped doing that one. Since the vibe seemed right, I thought, "Let's do this with our band instead." That's kind of how this song came together.
-
----
+**咲人:** I always knew that was going there from the start. The song might not even exist without that. I'd worked with that kind of low-string tapping on a different project before, and that one never went anywhere. But the vibe felt good, so I thought we should try it with NIGHTMARE. That actually became the seed that grew into this whole song.
 
 **Q: How did you all receive "Reach for"?**
 
-**YOMI:** For me, it feels like a proper title track.
+**YOMI:** I felt like it was a proper title track.
 
-**Coffin:** It's catchy. Especially in the chorus—it expands and feels catchy. The guitar riff is fun to play.
+**柩:** It's catchy. Especially the chorus—it widens and spreads out. Guitar-wise, the riff is fun.
 
-**Ni~ya:** When the song starts, it feels like something heavy is coming, but once the chorus hits, you're like "Oh, this is a single." That kind of song.
+**Ni～ya:** When the song first kicks off you're like "whoa, something heavy just showed up," but then the chorus hits and you're like "oh, this is definitely a single." That's the feeling.
 
-**RUKA:** When I first heard it, it felt darker than the final version. It became really polished afterward. Oh, and there's that "Doon" sound in the B-section that feels like your insides are being sucked out. When you listen on headphones, you really feel it. That part somehow got addictive.
+**RUKA:** When I first heard it, I think it was darker than the final version. It got really polished and bright. Also, there's that "doon" sound in the B-section—it feels like your insides are being scooped out? You feel it even more with headphones. That sound's kinda addictive.
 
-**Sakito:** I love that sound. It's from club-style music—"doon" is the only way to describe it (laughs).
+**咲人:** I love that part. It's the kind of sound you hear in club music. There's no better word for it than "doon" (laughs).
 
-**Ni~ya:** Was that Shoji Murakami? The "doon"?
+**Ni～ya:** Was it Shoji Murakami who does the "doon" bit?
 
-**Sakito:** Stop giving it weird associations (laughs).
+**咲人:** Stop trying to give weird impressions to things! (laughs)
 
-**Q: The second track "[N]" is an RUKA composition. What does the title mean?**
+**Q: Track 2, "[N]," is an RUKA composition. What does the title mean?**
 
 **RUKA:** NIGHTMARE.
 
-**YOMI:** Hmm, that's different from what I heard before.
+**YOMI:** Huh? That's different from what I heard earlier.
 
-**Coffin:** Does N mean something different every time?
+**柩:** Does the meaning of N change every time?
 
-**Sakito:** Depending on the interview, I might say "It's Ni~ya's N" (laughs).
+**咲人:** Depending on the interview, it might be "Ni～ya's 'N'" sometimes (laughs).
 
-**Q: Maybe that's why it has brackets—it keeps changing (laughs). When was this song written?**
+**Q: Maybe the brackets around [N] exist because it keeps changing (laughs). When did you write this one?**
 
-**RUKA:** Last year, when the single project came up. I can't do intentional songwriting, so I wanted to make something with a rushing vibe, but it somehow turned into something different. I think my energy ran out partway through. The lyrics—I heard while making this that "the WORLD" was celebrating its 20th anniversary since release. So I thought, let me write the future of that song.
+**RUKA:** Last year, when they first mentioned doing a single. I can't really write songs to order, so I wanted to write something with that sense of speed, but it somehow turned into something completely different. Probably my energy ran out halfway through. For the lyrics, while I was writing it, I heard that "the WORLD" was hitting its 20th anniversary. So I thought, why not write about the future of that song?
 
-**Q: So not related to Ni~ya's N at all.**
+**Q: So it has nothing to do with Ni～ya's N after all.**
 
-**Sakito:** Well, with lyrics like "the faded / far away / turn back the needle"—if you imagine Ni~ya fishing...
+**咲人:** Well, if you think about it in terms of "消えた　彼方　針を戻して" [the fading distance, turning the needle back]—if we assume that's about Ni～ya fishing...
 
-**Coffin:** So it got caught on something? (a snag)
+**柩:** Like a snag? (when fishing line gets caught on underwater rocks)
 
-**Ni~ya:** It connects! Like snapped off. Maybe the song is saying "I lost my hook, so let me rewind and start again."
+**Ni～ya:** Oh, it connects! Like *snap*, and the line breaks. Maybe it's saying because he lost his catch, let him turn the needle back and start over.
 
-**Q: I don't think it's a song about fishing (laughs).**
+**Q:** This isn't a fishing song (laughs).
 
-**Ni~ya:** Sorry (laughs). When all the parts were recorded and I heard this song, YOMI's vocal delivery had explosive power! I felt like it had transformed in such a good way.
+**Ni～ya:** Sorry (laughs). When we finished recording all the parts and heard this song, YOMI's vocal power was incredible! It really transformed into something great.
 
-**Sakito:** With RUKA's songs, I often get to do cool guitar work. This one has an arpeggio, right? The demo had a different feel. I was told I could change it however I wanted, so I made several patterns and had RUKA choose from them.
+**咲人:** With RUKA's compositions, I often get chances to do good guitar work. This song has arpeggios, right? The demo had a different feel. But RUKA said I could change it however I wanted, so I made a few versions and had RUKA pick from them.
 
-**Q: There's synth backing the arpeggio guitar.**
+**Q: Behind the arpeggios, there's synth layered in.**
 
-**Sakito:** RUKA wanted the synth and guitar to be in unison, so that's how it turned out. The solo was played freely.
+**咲人:** RUKA wanted the synth and guitar to feel like they're in unison. The solo part is nice and flowing.
 
-**Coffin:** I focused on backing. The song has so much melodic impact that I went with a stance of just adding backing to RUKA's distinct melody.
+**柩:** I focused on backing. The song has such an impactful melody that my stance was just to add backing to RUKA's very RUKA-like melody.
 
-**YOMI:** I was conscious of singing like "the WORLD." During pre-production, I realized that "the WORLD"-ness was the theme, so I deliberately tried to sing in a way that evoked the old "the WORLD." And I really worked hard at bringing attack, punch, and power to the chorus. There's a part where the chorus repeats twice at the end, and if we're in a stuffy live house with low oxygen... I might pass out. Literally collapse.
+**YOMI:** Vocally, I was conscious of singing it "the WORLD"-style. During pre-production I realized that was the theme, so I deliberately drew on the old "the WORLD" feeling. Then in the chorus, I pushed hard on the attack, punch, and power. The latter half has back-to-back choruses, and honestly, if the venue's oxygen is thin like some live houses get, I might actually collapse (laughs).
 
-*The translation stops here. The full interview continues at the source below.*
+**Q: You know the upcoming nationwide tour schedule, right? It's basically all live houses.**
+
+**YOMI:** Yeah. I'll give it my all.
+
+**Q: Track 3 is "煽動者" (Agitator), also composed by 咲人.**
+
+**咲人:** I wrote this after seeing a documentary of Yukio Mishima in a discussion with members of Zengakuren. The heat of that era, the atmosphere, the strong convictions—it's something we don't have now. I'm not endorsing it or anything, but that passionate energy felt cool, so I made a song based on it.
+
+**Q: I can just picture fans going wild at live shows with this one.**
+
+**咲人:** Yeah, that's exactly what I was going for. The lyrics intentionally use aggressive language so it reads that way, and the sound is deliberately not clean—it's really distorted. I ran guitar through an effect that sounds like bass synth and distorted it. When we play this live, I literally can't move my feet because I'm constantly stepping on a pedal.
+
+**Q: The aggressive chorus—is everyone singing?**
+
+**YOMI:** Me, Ni～ya, and 柩. At live shows, I'd love it if the audience chanted along with us too.
+
+**咲人:** I really love YOMI's vocals on this track. They have real teeth to them. Especially that vocal break at the final chorus—it's honestly my favorite vocal in the whole EP.
+
+**YOMI:** That makes me happy! I sang it like Mishima was possessing me spiritually! (laughs)
+
+**Q: <NIGHTMARE TOUR 2026 "Reach for"> kicks off April 4th. What kind of tour will this be?**
+
+**YOMI:** We'll definitely be doing "Reach for."
+
+**柩:** Of course we are (laughs).
+
+**YOMI:** We've finished our 25th anniversary and we're in our 26th year. I want to show a new NIGHTMARE.
+
+**Q: It'll be a while since we see NIGHTMARE without the 特攻服.**
+
+**YOMI:** Right. Though we might wear them again occasionally, this tour will be in costume. Personally, since we did a lot of old material during the 25th anniversary, I want to build a setlist heavier on newer songs.
+
+**柩:** Same as what YOMI just said—I'd like to showcase NIGHTMARE as we are now on stage.
+
+**咲人:** It's a tour under the single's name, but I think the new tracks fit with everything, so I want to bring the same heat we had last year to this one.
+
+**Ni～ya:** So should we do "メドレーⅣ" [a medley combining recent songs]?
+
+**YOMI:** There you go, strangling yourself again!
+
+**Ni～ya:** I was just thinking, what about doing a medley of recent stuff... never mind (laughs).
+
+**RUKA:** It's not decided yet, but I think the setlist will be really difficult to plan. For the 25th anniversary, each era had its album theme. This time it's a single. It's been a while since we've toured around a single, so fitting in old material while showing something different is genuinely tough. We've got time, so I'll keep puzzling over it.
+
+**Q: Is NIGHTMARE planning to keep running in rampage mode throughout the year?**
+
+**YOMI:** Absolutely!
+
+---
+
+Interview & Text: Yoshie Tojo
+Photography: Ryusei Araguma
 
 ---
 

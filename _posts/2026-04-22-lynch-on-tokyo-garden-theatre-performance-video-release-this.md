@@ -11,149 +11,268 @@ source_name: "barks.jp"
 
 ---
 
-# lynch. Interview: "This Live Performance Holds an Incredibly Important Position in Our 20-Year History"
+# lynch. Interview: "This Live Performance Holds a Very Important Place in Our 20-Year History"
 
-On April 22, lynch. will be releasing a new video work.
+On April 22, lynch. will release a new video project.
 
-The lengthy title reads: *'lynch. 20TH ANNIVERSARY XX FINAL ACT "ALL THIS WE'LL GIVE YOU" 25.12.28 TOKYO GARDEN THEATER'*—and as it indicates, this release captures their year-end performance at Tokyo Garden Theater, which marked the culmination of various 20th anniversary activities that continued throughout the previous year. This was their first-ever show at the venue.
+It bears the lengthy title: "lynch. 20TH ANNIVERSARY XX FINAL ACT 'ALL THIS WE'LL GIVE YOU' 25.12.28 TOKYO GARDEN THEATER." As the title suggests, it documents the year-end concert at Tokyo Garden Theater—a venue lynch. had never headlined before—which served as the culmination of the various activities commemorating their 20th anniversary that continued throughout last year.
 
-The two-disc set contains the live performance on one disc, while the other features a documentary including interviews. It's not only a chance to experience that memorable day from multiple angles, but the work also has the quality of allowing listeners to reassess lynch.'s history up to this point while imagining their future. For this feature, we sat down with all five band members ahead of the release.
+The two-disc set contains the live performance on one disc and a documentary featuring interviews on the other. Not only does it allow viewers to experience that momentous day from multiple angles, but it's also a work that invites us to reconsider lynch.'s history thus far while imagining their future. For this feature, we spoke with all five band members present.
 
----
+　　　◆　　　◆　　　◆
 
-**Q: First off, I'd like to hear how you're all remembering that live performance now.**
+**Q: First, could you tell us how you currently remember that live performance?**
 
-**Hatsuki (Vo):** The DISC-2 interview was actually conducted a few days before the live show. During it, I said something like, "If nothing goes wrong, we should pull it off without getting nervous." But in reality, we did get nervous, and even as things were going well, we had that CO2 accident and all that—so things didn't proceed exactly as planned. I kind of realized, "Yeah, that's just how it is." Life doesn't always go smoothly, you know? (laughs) Of course it was a good live, and it became an amazing day, but achieving a perfect 100 is pretty difficult.
+**Hazuki (Vo):** The interview on DISC-2 was actually conducted a few days before the live, and in it I said something like, "If nothing goes wrong, we should be able to pull it off without getting too nervous." But in reality, I did get nervous, and as things were going well, we had that CO₂ accident and other things didn't go exactly as planned. I realized, well, that's just how it is. Life doesn't always go smoothly, you know? (laughs) Of course it was a good live and it became an amazing day, but achieving a perfect 100 points is quite difficult.
 
-**Q: There's no way to completely avoid accidents anyway.**
+**Q: There's really no way to completely avoid accidents, is there?**
 
-**Hatsuki:** That's right. But I came away feeling that even though it's challenging, that's just how it goes—you move forward by overcoming those kinds of things.
+**Hazuki:** That's true. Even though it's difficult, I felt like we have to overcome those kinds of things and keep improving.
 
-**Q: How was it for you, Yusuke? In the pre-live interview, you mentioned something like, "The key will be whether we can produce the kind of quality sound befitting that venue."**
+**Q: How about you, Yusuke? In your pre-interview, you mentioned something like "the key will be whether we can produce sound that suits that venue."**
 
-**Yusuke (G):** When I heard the recording data from the actual live performance, including the recording quality itself, I felt like we'd gotten close to what I was aiming for. The performance itself wasn't perfect, but I think we reached about 70-80% of where I wanted to be, so I'm glad we managed to get there.
+**Yusuke (G):** When I listened to the recorded audio data from that day, including the recording quality, I felt we'd gotten close to my ideal, and performance-wise, while not perfect, I think we reached about 70 to 80 percent of where I wanted to be. So I'm glad we managed to get there.
 
-**Q: So you're also glad the live could be turned into this release?**
+**Q: So there's a sense of relief that you were able to turn that live into a finished product?**
 
-**Yusuke:** Yeah. Though it would've been even better without that CO2 incident (laughs). But aside from that, I think it went well.
+**Yusuke:** Yeah. Though it would've been even better without that CO₂ incident (laughs). But other than that, I think it went well.
 
-**Akira (Dr):** Well, what happened already happened, so there's no point dwelling on it, but to be honest, I did feel a bit unsettled about that accident. It wasn't anyone's fault, and there were various reasons—compatibility with the venue's electrical system and things like that. But it showed us one more thing that lynch. needs to solve going forward, so I'll take that as a positive.
+**Akira (Dr):** Well, what happened, happened, and there's not much we can do about it. But honestly, I was a bit frustrated by that accident. It wasn't anyone's fault in particular—there were various reasons like compatibility issues with the venue's power supply—but it made clear another thing lynch. needs to address going forward. So I'm okay with that.
 
-**Q: So it comes down to "better safe than sorry," right?**
+**Q: It basically comes down to "better safe than sorry," doesn't it?**
 
-**Akira:** Yeah. But I realized we need to be careful not just about the performance itself, but about those other aspects too. Of course, aside from that issue, I think it was a really good live.
+**Akira:** Right. But I realized we need to pay attention not just to the performance itself but to all the other aspects as well. Of course, aside from that issue, I think it was a great live.
 
-**Akinori (B):** What really stands out in my memory is the sense of relief and accomplishment I felt after the live ended—something I'd never quite experienced before. After all, it was the culmination of the 20th anniversary project, which all five of us had thrown ourselves into over the course of a year. So while the accident means I can't exactly say "everything went smoothly" (laughs), I had a really strong sense that we'd given it everything we had.
+**Akari (B):** What really stands out in my memory is the sense of relief and accomplishment I felt after the live ended—something I'd never experienced before. Since this was the culmination of our 20th anniversary project, something all five of us have been working hard on for an entire year... I mean, considering that accident, I can't really say it ended "without incident" (laughs), but I had a really strong sense of having done everything we could.
 
-**Q: Is that sense of accomplishment why you shaved your beard? (Note: Akinori shaved during the interval between the main set and the encore)**
+**Q: Is that why you shaved your beard? (Note: Akari shaved between the main live and the encore.)**
 
-**Akinori:** Oh, that was just a spur-of-the-moment thing (laughs).
+**Akari:** Oh, that was just a spur-of-the-moment thing (laughs).
 
-**Q: And you, Reo?**
+**Q: What about you, Reo?**
 
-**Reo (G):** As the 20th anniversary project started and each ACT progressed, I felt like we were accelerating more and more. Going through that momentum and eventually reaching the final of the entire project at a large venue like Tokyo Garden Theater—I approached that day with the tension that brings, along with a sense of accomplishment from finally getting here. When we actually performed, I also realized I want to do shows in even bigger venues. At the same time as feeling gratitude for being able to mark a milestone at Garden Theater, I also saw what comes next—a new goal and vision. In that sense, I think this became a really important live show in our 20-year history. I hope that when we look back on it later, we can see it as a really important turning point.
+**Reo (G):** As the 20th anniversary project began and each ACT progressed, I had the impression we kept accelerating. Going through that momentum and finally arriving at this major venue, Tokyo Garden Theater, for the final act of the entire project—I approached that day with both the tension of that and a sense of accomplishment like, "We finally made it here." After actually doing the live, I also felt the desire to perform in even larger venues, and through putting everything out there at Garden Theater, I could see what our next goals and visions might be. In that sense, I think this became an incredibly significant live in lynch.'s 20-year history. When I look back on it later, I hope I'll think it was a really good turning point.
 
-**Q: You've had commemorative lives at various milestone moments before, but this time especially, with the retake release and the subsequent tour, the consciousness of "we really need to make this a major milestone" must have been even stronger.**
+**Q: There have been several commemorative lives at important milestones over the years, but this time, with the re-recorded album release and the accompanying tour, there seemed to be an even stronger awareness that "we really have to make this a major milestone."**
 
-**Reo:** That's definitely true. I felt that throughout the whole year. When we were doing lives at venues all around the country, I didn't want anyone thinking, "Huh? Nothing's changed since they formed—and not in a good way." We wanted people to think, "They've become a really good band. I'm glad I've been supporting them for 20 years." That's the mindset we had traveling around the country, and that's the consciousness I held throughout the year. The Garden Theater live was the culmination of all that, so I felt it even more strongly.
+**Reo:** That's definitely true. We had that sense throughout last year. When we toured live houses across the country, I didn't want anyone to think, "Hmm, they haven't changed at all since their formation—and not in a good way." I wanted people to feel like, "They've become such a good band. I'm so glad I supported them for these 20 years." That's the spirit with which we toured the country, and we maintained that awareness all year. The Garden Theater live was the culmination of that whole flow, so I felt it even more strongly.
 
-**Q: What did you feel about the Garden Theater venue itself?**
+**Q: What did you think about the Garden Theater venue itself?**
 
-**Hatsuki:** I thought it was bigger than I imagined. That kind of wide, spacious view—there's not many other venues quite like it. There are venues with a similar atmosphere, but Garden Theater is particularly large in capacity. And of course we performed comfortably there. But honestly, I really wanted to sell it out completely (laughs). We really wanted to fill even the top floor. That's one of the things we want to achieve next.
+**Hazuki:** I was surprised by how big it actually was. That kind of expansive view is pretty rare. There are venues with a similar atmosphere, but Garden Theater has such a large capacity. That said, we had a great time performing there. Honestly, I really wanted it to be completely sold out (laughs). I really wanted every single seat, even the highest levels, to be filled. That's one of the things I want to achieve next time.
 
-**Yusuke:** It's definitely a large venue, but I didn't feel like the distance was overwhelming, which I found a bit strange actually.
+**Yusuke:** It is a spacious venue, but I didn't feel the distance as much as I expected. That felt kind of strange to me as we were playing.
 
-**Q: The front row is quite close to the stage, isn't it? At large venues, there's often a big gap there.**
+**Q: The front row of the audience is quite close to the stage, isn't it? At many large venues, there's a significant gap.**
 
-**Akira:** That's exactly what I felt right when the live started. "The front row people are so close!" I thought. But when I looked further back, there was this wall of people extending far back. That was pretty unique. Also, unlike typical large venues, there wasn't that weird acoustic quirk you sometimes get, so it was really easy to perform. I didn't feel any difficulty performing during the live at all.
+**Akira:** What I felt immediately when the live started was exactly that. I remember thinking, "The people in the front row are so close!" But when I looked further back, there was this wall of people, which felt pretty unique. Also, unlike many large venues, there weren't any weird acoustic quirks, so it was very easy to play—almost like doing a show at a small live house. I didn't feel any difficulty during the performance at all.
 
-**Akinori:** It was easy to perform, the audience was close, we could see everything, and it felt great. Plus, that size of venue represents a natural extension for lynch.—it didn't feel like an impossible capacity to sell out. It was a really rewarding venue to perform at.
+**Akari:** It was easy to play and the audience was close enough that I could see the whole venue and it felt great. Plus, that size is like a natural extension for lynch. now. I didn't feel like completely selling it out was impossible for us, so it felt really rewarding as a venue.
 
-**Q: So basically, it wasn't unrealistically huge—it's big, but right-sized for lynch. as you are now.**
+**Q: So basically, it wasn't an unrealistically large size. Big, but appropriate for lynch. right now.**
 
-**Reo:** Right. Though I will say, aside from special occasions like this, there's definitely a desire that's emerged to be able to consistently do shows of that scale. It was such a great venue. But, as Hatsuki mentioned, the fact that we couldn't completely sell it out is something we need to acknowledge. I'd like us to become a band that can do that kind of live show as naturally as anything else.
+**Reo:** Exactly. Though I have to say, I'd like to be able to do lives at that scale consistently, not just at milestone moments. It was such a good venue. But considering the fact that, as Hazuki mentioned, we couldn't completely sell it out, I'd like us to become a band that can do those kinds of lives as naturally as breathing.
 
-**Q: So not as something exceptional, but as part of your routine.**
+**Q: Not as a special exception, but as something routine. In that sense, I think you cleared a checkpoint you wanted to pass at this point in a really good way.**
 
-**Hatsuki:** Right. I think that's the perfect answer (laughs).
+**Hazuki:** Yes. I think that was literally the perfect answer (laughs).
 
-**Q: Actually, watching this live footage, the first thing you notice is the beautiful image quality and excellent sound. Were there things you discovered anew when checking the footage?**
+**Q: When actually watching this live video, the first thing I noticed was the sheer image quality and sound quality. Were there any things you discovered anew during the video check phase?**
 
-**Hatsuki:** No, not really. Watching it, I was just like, "Yeah, that's how it was" (laughs). There wasn't anything I was dissatisfied with either... so yeah, I guess it really was an acoustically excellent venue. There was no difference between what we experienced there in real-time and how it came out. When the live performance sound itself was murky and unclear, you'd notice a difference, but that wasn't the case at all. It turned out pretty much how we envisioned it.
+**Hazuki:** No, not really. I just watched it thinking, "Yeah, that's how it was" (laughs). I had no complaints either... so I guess that just confirms the venue had great acoustics. There was no difference from what we felt on the day. If the sound had been unclear during the actual performance, I'd probably notice a difference, but that wasn't the case at all. It came out pretty much as we imagined it would.
 
-**Q: What about the documentary section? Isn't it actually kind of annoying having cameras following you around during technical rehearsals and all day on the live date?**
+**Q: What about the documentary portion? Doesn't it feel a bit cumbersome having cameras following you around during the rehearsal and throughout the entire day of the live?**
 
-**Hatsuki:** Not at all—it actually felt cool, like we were a super popular band (laughs). Like a dome-level artist or something. "I used to watch stuff like this and dream about it," you know?
+**Hazuki:** No, actually I kind of felt like, "Oh, this is cool—like we're a super popular band!" (laughs) Like a dome-level artist, you know? I found myself remembering, "I used to see documentaries like this all the time and dream about it."
 
-**Q: Like having déjà vu while seeing yourself in a familiar documentary format.**
+**Q: Having yourself in a familiar documentary format, in a sense.**
 
-**Hatsuki:** Exactly. Plus the image quality was so beautiful, so watching it was actually fun.
+**Hazuki:** Exactly. And since the image quality was so beautiful, it was fun to watch.
 
-**Q: I handled the interview segments for the footage too, but even though I was speaking with each person individually, everything connected so smoothly. You weren't all saying identical things, but everyone was pointing in the same direction, which was really interesting to observe.**
+**Q: I also conducted interviews for the film, and while I spoke with each member individually, the way the content connected so cleanly, and how everyone was clearly facing the same direction despite not saying identical things—that was interesting to witness.**
 
-**Akinori:** The only time we really watch our own interview footage in detail is during these kinds of checks, but yeah, I definitely felt that. There was a situation where all of us needed to face the same direction, given the flow from last year. We were all heading toward the same point. We also spent a lot of time together as a band, so maybe that showed up in the footage.
+**Akari:** Honestly, the times I really examine my own interview footage are usually just during the video check, but I definitely felt that. Over the course of last year, there was a situation where we all needed to face the same direction, so everyone was moving toward a single point. We were also spending a lot of time together, so maybe that came through in the footage.
 
-**Q: This time, there's also going to be a special theatrical screening before the official release. That was something you all wanted, right?**
+**Q: This time, you're also doing pre-release screenings at movie theaters, which was something you requested, right? (Interview conducted in mid-March)**
 
-**Hatsuki:** Yeah. We used to do this pretty regularly, but it got harder during the pandemic and we haven't done it much since. We've had a bit of a break from releasing live video works entirely, so being able to do a screening event like this again is exciting. I really do think watching it on a movie theater screen versus at home on a monitor or TV is a completely different experience.
+**Hazuki:** Yes. This kind of thing is actually pretty rare now, but we used to do it a lot. During the COVID period, it became difficult, and we haven't really done it since then.
 
-**Q: Plus there will be stage greetings. I'll be hosting those—what should we talk about?**
+**Reo:** Right, we had to avoid large gatherings back then, and events with big crowds felt inappropriate. It's been quite a while since we've even released a live video project, so we're happy we can do a screening event like this again. The impression really is completely different between watching it at home on a monitor or TV versus seeing it on a theater screen.
 
-**Hatsuki:** Hmm... can we talk about the album yet? We can say a fair amount at this point actually.
+**Q: Plus, there will be a stage greeting this time. I'll be hosting, but what should we talk about?**
 
-**Q: Really? You made that declaration on stage at Garden Theater—"We're making something incredible"—so where are you at with it now?**
+**Hazuki:** Hmm, I wonder? Can we talk about the album yet? We can probably say a fair amount at this stage.
 
-**Hatsuki:** Where are we, like, percentage-wise? Maybe 40%?
+**Q: Really? You made a declaration at Garden Theater that "we're working on something amazing," but how far along are you actually?**
 
-**Reo:** No, wait—the instrumental tracking is done, so we're probably at 60%. We're actually starting guitar reamp sessions tomorrow, and once we get through that, the instrumental will be complete.
+**Hazuki:** How much... maybe 40 percent?
 
-**Hatsuki:** But I still have to do all the vocals, and we haven't written a single lyric yet. So from my perspective, it might only be 30%.
+**Reo:** No, the orchestral recording is already done, so we're more like at 60 percent? Starting tomorrow, we're beginning guitar re-amping work, and once that's done, the arrangement will be complete.
 
-**Q: Obviously you can't be too specific at this stage, but what's your general sense of what kind of album it's shaping up to be?**
+**Hazuki:** But I haven't recorded vocals yet, and I haven't written a single lyric. So thinking about it that way, I'd say I'm probably only at about 30 percent personally.
 
-**Hatsuki:** In some ways, it's shaping up to be something really conceptual. It's not like we were aiming for that from the start—it's just how it's naturally turning out. Rather than being a balanced, model-student kind of album, it's looking like it'll be something pretty one-of-a-kind and idiosyncratic.
+**Q: Obviously it's hard to make specific announcements at this stage, but what's your rough sense of what kind of album this is shaping up to be?**
 
-**Q: You mean conceptual in the sense of musically cohesive, not necessarily narrative-driven?**
+**Hazuki:** In a way, I feel like it's becoming very conceptual. Though not because we aimed for that from the start—it's just how it's turning out as a result. Rather than a well-balanced, model student kind of album, it feels like it's becoming a very one-of-a-kind, individualistic album with a distinct personality.
 
-**Hatsuki:** Right. The songs have kind of ended up clustering around the same target, so to speak. We do have experimental songs and pieces aiming for something expansive, but...
+**Q: You mean conceptual in the sense of having a focused musical direction, not necessarily storytelling?**
 
-**Reo:** Yeah. But the direction is crystal clear. When people hear the finished product, I think our intention—"this is the approach we're taking"—will come across very distinctly.
+**Hazuki:** Right. The songs have ended up clustering around that focal point. Of course there are experimental songs and songs that seek expansiveness too, but...
 
-**Akinori:** It's seriously cool (laughs).
+**Reo:** Yeah, but the direction is clear. When you hear the finished product, I think our intention—"this is how we're going to attack this"—will come through very clearly.
 
-**Yusuke:** But there's still time, and we're still in the process of looking for things we can do, things we can try... so I'd say I'm at about 40% myself, personally.
+**Akari:** It's incredibly cool (laughs).
 
-**Akira:** There are still songs whose full form isn't clear, so even though I'm involved, I have this sense of anticipation about how they'll turn out. My own work is already done, so now I'm just waiting.
+**Yusuke:** Though we still have some time, and we're still searching for things we can do and try... my sense is around 40 percent right now.
 
-**Q: I'm really looking forward to it. When watching the Garden Theater show, I felt that even though some of these songs were written at quite different periods, there wasn't any obvious time lag or jarring shift in style. So thinking about lynch. after all these years—what do you think has changed and what has stayed the same about your music?**
+**Akira:** Since there are still songs where the full picture isn't visible, even though I'm involved, there's a sense of anticipation about where things are heading. My part is already done, so now I'm just waiting.
 
-**Hatsuki:** That's tough to answer. If I'm just talking about the early to middle period, I'd say what hasn't changed is probably that desire to create cool songs with immediate impact—songs with that explosive feel from the start. That's something we've been after the whole time, and I think we still are. What *has* changed is the precision with which we execute that. We've honed the tricks, the placement of sounds, whatever—basically all the tools to make something cool sound even cooler. There are definitely other changes too, but it's hard to articulate... This might not be the most accurate way to put it, but when I think back to the era of songs like "GALLOWS," "AVANTGARDE," or "D.A.R.K.," I really feel our youth back then. But if I call that a change, it sounds like we're old now, which I hate (laughs).
+**Q: I'm looking forward to it. When I watched the Garden Theater show, I also noticed that songs created in different eras were mixed together—there was quite a time gap—but I never felt an obvious sense of incongruity or extreme stylistic shift. So what has changed and what has stayed the same in lynch.'s music over these long years?**
+
+**Hazuki:** That's a tough question to answer. If we're just talking about the period from early to mid-career, I'd say what hasn't changed is probably the pursuit of cool songs that make listeners feel good right from the opening—songs with explosive impact and immediate power. That's something we've been after from the start, and I think that hasn't changed. What has changed is the precision. We've honed the techniques, sound placement, and other tricks that make those cool things feel even cooler. There have obviously been other changes after that too, but... it's difficult to articulate. Though maybe not perfectly put, when I think back to songs like "GALLOWS," "AVANTGARDE," or "D.A.R.K.," I sense a lot of youthfulness. But if I say that's changed, it sounds like we're aging now, which I'm not fond of (laughs).
 
 **Q: It's maturation, not aging.**
 
-**Hatsuki:** I'm not really fond of that word either (laughs). But the thing is, even when we do high-energy songs now, there's a lot more thought and care going into it than there was back then.
+**Hazuki:** I'm not really fond of that word either (laughs). But when we play an energetic song, there are definitely more refined touches now than there were back then.
 
-**Q: Right—and you mentioned before that when you retook some of those indie-era songs, you found yourself wondering, "How was I able to sing like that back then?"**
+**Q: You once mentioned that when you re-recorded songs from your indie days, you thought, "How was I able to sing like this back then?"**
 
-**Hatsuki:** Yeah. The fact that I can't produce those same kinds of sounds anymore—that's just straightforward "aging" (laughs). My voice doesn't come out the same way. We were probably reckless back then.
+**Hazuki:** Right. Not being able to sing the same way now is simply "aging" (laughs). I literally can't produce those sounds anymore. We were reckless back then, I guess.
 
-**Reo:** But on the flip side, you have so much more experience now. Ten, fifteen years ago, we didn't have the knowledge or experience, so we had to just do what we could do. In other words, we had fewer options back then. So we never looked back—and that directness was definitely part of our charm. But now we have experience from activities outside of lynch., so we have more options to choose from, and we need time to think things through. Sure, more choices mean more things to worry about, but I think that's where our credibility comes from now.
+**Reo:** But that comes with increased experience. Ten or fifteen years ago, we didn't have enough knowledge or experience, so we had to take a certain approach—there were fewer options. So we never looked back. That directness was definitely part of our appeal, but now we have experience from activities outside of lynch. as well, which gives us more choices and requires more deliberation. More choices means more worries, but I think that's where our current credibility comes from.
 
-**Q: It's kind of like a pitcher who used to only throw fastballs, having mastered all kinds of breaking pitches, now chooses to go with a fastball for strategic reasons?**
+**Q: So it's like a pitcher who could only throw fastballs and had to rely on pure speed now having learned various breaking balls but choosing to go with the fastball?**
 
-**Reo:** Exactly. So I think the weight of each individual sound and word has changed. Hatsuki says he doesn't have anything he wants to convey, but actually, listening from beside him, I think those are words that were chosen from among multiple options.
+**Reo:** Exactly. So each sound and word carries more weight now. Hazuki talks about having "nothing to say," but I think the words that come out are actually carefully chosen from among many options. That's what I sense listening from right next to him.
 
-**Q: The credibility that comes from having multiple options and consciously choosing definitely increases the impact, and I'd say there are also layers of effort involved in aspects we never hear. That elevates the resolution of the music itself.**
+**Q: The credibility definitely increases when you're choosing from multiple options, and I imagine you're putting effort into elements that aren't directly audible either. That's how the resolution of the music increases.**
 
-**Yusuke:** I'm not the type to overthink details, so it's hard to explain, but yeah, as we've built our history and gotten to perform in bigger venues, our awareness of what works in spaces like Budokan or Garden Theater—how to use that space—has definitely shifted. So now we can think, "Maybe we could pull off this kind of song, this kind of expansive feel?" We can throw breaking pitches now, and we're aware of that. So yeah, I definitely feel these changes.
+**Yusuke:** I'm not really the type to think too carefully about these things, so it's hard to explain, but yeah—through years of activity and playing larger venues, I think our sense of which songs suit certain spaces like Budokan or Garden Theater, and how to present those spaces, has evolved. So now I can think, "With today's approach, this kind of song with this kind of expansiveness could work," and I'm aware that I've learned to throw pitches other than fastballs. I do sense those kinds of changes.
 
-**Q: Like, when you're conceptualizing a song meant to create a shared experience with the audience, the venue you're imagining—whether it's a live house or an arena—completely changes the atmosphere and scale of the song itself.**
+**Q: When creating a song aimed at achieving audience unity, imagining whether that's for a live house or an arena would certainly make a difference in atmosphere and song scale.**
 
-**Akira:** Right. And after twenty years, with all the changes we've gone through, the quality of that fastball we've been throwing all along has changed too. Even if what we're doing hasn't fundamentally changed from the start, the quality and precision keep improving.
+**Akira:** Right. And after doing this for 20 years and going through various changes, even the quality of the fastballs we've been throwing from the beginning has evolved. The things we do might not have changed, but their quality and precision keep improving.
 
-**Akinori:** This might be a bit of a tangent, but until about ten years ago, the music and band scene was cycling through new styles and techniques at breakneck speed, and there was a lot of experimentation with incorporating those things. But lately, I think there are more bands focusing on deepening their own trusted style. Rather than chasing newness, there's more of a focus on confronting yourselves and asking, "Is this really necessary for us?"
+**Akari:** This might be a bit off-topic, but until about ten years ago, new musical styles and techniques were appearing rapidly in the music industry and the band scene, and there was considerable experimentation trying to incorporate them. But lately, I think more bands are concentrating on perfecting their own style. Rather than always chasing newness, bands are asking themselves whether they really need these new things. I think that mentality has spread.
 
-*The translation stops here. The full interview continues at the source below.*
+**Q: Just as the year-end live at Garden Theater captured and concluded the 20th anniversary journey and is preserved in this video project, the new album seems poised to show how lynch. will move forward having absorbed all that history. And there's one more thing I'd hope for: as mentioned earlier in our talk, that we'll get to see lives at this scale more consistently. This video project, in that sense, sets a kind of standard for what live performances appropriate to lynch.'s current status should look like.**
+
+**Reo:** Exactly. A few years from now, I'd love to look back and say, "Using that live as a starting point, we became able to do lives at this scale consistently." That's actually our current goal. So it's not our "aim"—it's our "goal."
+
+Interview and text by Yuichi Masuda
+
+---
+
+**"lynch. 20TH ANNIVERSARY XX FINAL ACT 'ALL THIS WE'LL GIVE YOU' 25.12.28 TOKYO GARDEN THEATER [Limited Edition]"**
+Release Date: April 22, 2026 (Wednesday)
+Details: https://www.kingrecords.co.jp/cs/g/gKIXM-90653/
+
+KIXM-90653~4 ¥16,500 (tax included)
+Blu-ray (2 discs)
+
+**Contents:**
+- Disc 1: lynch. 20TH ANNIVERSARY XX FINAL ACT "ALL THIS WE'LL GIVE YOU" 25.12.28 TOKYO GARDEN THEATER (Live Performance Video) / With Audio Commentary
+- Disc 2: 20TH ANNIVERSARY DOCUMENTARY MOVIE
+- Special packaging: Outer case / Digipak / 36-page photo book
+
+**Purchase Bonuses:**
+- Tower Records Original Bonus: Live Photo Booklet
+- Manufacturer Special Bonus: PASS-style Sticker
+
+**Playlist "ALL THIS WE'LL GIVE YOU"**
+Celebrating lynch.'s 20th anniversary conclusion at Tokyo Garden Theater (December 28, 2025). The setlist from that performance compiled as a playlist. Relive the heat and excitement of the live!
+URL: https://lnk.to/20251228_ATWGY
+
+---
+
+**New Album "CLIMAX"**
+Release Date: July 1, 2026
+
+**Limited Edition**
+KICS-94256
+¥6,600 (tax included)
+CD + Blu-ray
+Special packaging: Outer case / Digipak
+Details: https://www.kingrecords.co.jp/cs/g/gKICS-94256/
+
+**Standard Edition**
+KICS-4256
+¥3,500 (tax included)
+CD (Same content as limited edition)
+Details: https://www.kingrecords.co.jp/cs/g/gKICS-4256/
+
+**Purchase Bonuses:**
+- Tower Records Original Bonus: Details TBA
+- Manufacturer Bonus: Details TBA (Target stores to be announced later)
+*Bonuses available while supplies last.
+
+**Early Pre-Order Campaign**
+Pre-order through the King Records official online shop "KING RECORDS STORE" during the campaign period to receive both the product and an early pre-order bonus B2 promotional poster.
+*You'll receive both the early pre-order bonus and manufacturer bonus!
+
+Target Product:
+"CLIMAX" [Limited Edition] releasing July 1, 2026
+KICS-94256 / ¥6,600 (¥6,000 excluding tax)
+*Standard edition does not qualify for bonuses.
+*Purchase bonuses are also applicable.
+
+Target Shop:
+King Records Official Online Shop "KING RECORDS STORE"
+
+Campaign Period:
+April 18, 2026 (Saturday) – May 31, 2026 (Sunday) 11:59 PM
+
+Early Pre-Order Bonus:
+B2 Promotional Poster
+*Note: This will not include signatures.
+Details: https://www.kingrecords.co.jp/cs/t/t20051/
+
+---
+
+**Release Event Information**
+
+**lynch. "CLIMAX" Release Commemoration Signing Event:**
+- July 5, 2026 (Sunday) 12:30 – Tower Records Shinjuku Store, In-store Event Space
+- July 13, 2026 (Monday) 5:00 PM – Tower Records Umeda NU Chayamachi Store, In-store Event Space
+- September 13, 2026 (Sunday) 1:00 PM – Tower Records Nagoya Parco Store, In-store Event Space
+
+Target Product:
+"CLIMAX" [Limited Edition] releasing July 1, 2026
+KICS-94256 / ¥6,600 (¥6,000 excluding tax)
+*Standard edition is not eligible for this event.
+*Those wishing event participation tickets will not be eligible for Tower Records original bonuses.
+*Signatures will be added to your purchased product, so please remember to bring it with you.
+
+Details: https://www.kingrecords.co.jp/cs/t/t20052/
+
+---
+
+**lynch. TOUR '26 "IGNITE THE CLIMAX"**
+- July 12 (Sun) Osaka BIGCAT – 4:15 PM doors / 5:00 PM start
+- July 18 (Sat) Obihiro MEGA STONE – 4:30 PM doors / 5:00 PM start
+- July 20 (Mon, National Holiday) Sapporo cube garden – 4:30 PM doors / 5:00 PM start
+- July 21 (Tue) Sapporo cube garden – 6:30 PM doors / 7:00 PM start
+- July 25 (Sat) Shizuoka SOUND SHOWER ark – 4:15 PM doors / 5:00 PM start
+- August 8 (Sat) Okayama CRAZYMAMA KINGDOM – 4:15 PM doors / 5:00 PM start
+- August 9 (Sun) Matsuyama SALONKITTY – 4:30 PM doors / 5:00 PM start
+- August 11 (Tue, National Holiday) Takamatsu Olive Hall – 4:30 PM doors / 5:00 PM start
+- August 21 (Fri) Nagano CLUB JUNK BOX – 6:30 PM doors / 7:00 PM start
+- August 23 (Sun) Niigata LOTS – 4:15 PM doors / 5:00 PM start
+- August 28 (Fri) Sendai RENSA – 6:15 PM doors / 7:00 PM start
+- August 29 (Sat) Koriyama Hip Shot Japan – 4:30 PM doors / 5:00 PM start
+- August 31 (Mon) Zepp Shinjuku (TOKYO) – 6:15 PM doors / 7:00 PM start
+- September 4 (Fri) Yokohama BAY HALL – 6:15 PM doors / 7:00 PM start
+- September 10 (Thu) Kyoto MUSE – 6:30 PM doors / 7:00 PM start
+- September 12 (Sat) Nagoya DIAMOND HALL – 4:15 PM doors / 5:00 PM start
+- September 26 (Sat) Fukuoka DRUM LOGOS – 4:15 PM doors / 5:00 PM start
+- September 27 (Sun) Kumamoto B.9 V1 – 4:15 PM doors / 5:00 PM start
+
+*Further details to be announced
+
+**Related Links:**
+- lynch. Official Website
+- lynch. Official X
+- lynch. Official YouTube Channel
 
 ---
 

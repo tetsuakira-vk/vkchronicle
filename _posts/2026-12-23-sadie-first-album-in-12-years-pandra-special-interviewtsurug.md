@@ -11,127 +11,301 @@ source_name: "barks.jp"
 
 ---
 
-# Sadie Releases New Album 'PANDRA' for First Time in 12 Years
+# Sadie Releases PANDRA—Their First Album in 12 Years
 
-Sadie will release their new album 'PANDRA' on December 23rd—their first in 12 years.
+Sadie released their album PANDRA on December 23rd, marking their first release in 12 years.
 
-This marks their first full album since resuming activities, and is an ambitious work where all five band members composed for the first time in Sadie's history.
+This is the band's first full-length following their activity restart, and it's an ambitious work—the first in Sadie's history where all five members contributed compositions.
 
-The album contains 10 new tracks in total: the single "悪の花" (released September 23rd), plus "Valhalla," "CRUEL," "DEVIL OR ANGEL," "Withered rain," "BLACK HOLE," "UNFAIR," "die in obscurity," "STAY REAL," and "白銀-shirogane-." It's a completely fresh work with no re-recordings of past songs—all new material.
+The album contains 10 tracks: the single "悪の花" (released September 23rd), followed by "Valhalla," "CRUEL," "DEVIL OR ANGEL," "Withered rain," "BLACK HOLE," "UNFAIR," "die in obscurity," "STAY REAL," and "白銀-shirogane-." It's a completely new work composed entirely of previously unreleased songs, with no re-recordings of past material.
 
-We'll be bringing you member interviews about this album over three installments. In this first part, we feature the guitar duo: 剣 and 美月.
+We'll be presenting member interviews about this album across three installments. In this first part, we feature the guitar duo: Ken and Mitsuki.
+
+◆◆◆
+
+▲Ken (G)
+
+**Q: It's been almost three years since Sadie restarted their activities at the March 2024 live. What's changed compared to before the hiatus?**
+
+Mitsuki (G): I think we've definitely become vessels capable of expressing parts that were lacking in our past selves—parts we couldn't fully nail down back then.
+
+Ken (G): Of course, we've each accumulated technical skills over time, and more than anything, we've played countless more shows, so there's a real difference in how calm we feel when we step on stage. There's this sense that we can create a good show just from reading the atmosphere in the room without having to plan every detail, and I feel that calmness—or sometimes I don't (laughs)—even in casual conversations. When we first restarted, everyone was definitely being careful, but as time passed, some of that carefulness wore away. In both good and bad ways, it feels like each of our individual qualities have been recombined.
+
+**Q: Since we have this two-person interview, why don't you both tell each other what you feel has stayed the same and what's changed?**
+
+Mitsuki: The thing that hasn't changed is how quickly you voice your thoughts right at the start. When something's off—"hey, that's not right"—Tsurucha is always the one in the band who brings up the problem first. What's changed is that while Tsuru is second-to-last in Sadie, in RAZOR he's the oldest member. His position has completely shifted. He's probably playing roles similar to what Shao and Aki do in Sadie, and soundwise he's definitely become the backbone, so compared to back then... I feel weird saying this, but he's become really mature. I hang out with the RAZOR guys too, so I think, "Managing all that must be tough!" (laughs).
+
+Ken: There was definitely a position I had to take on, and because of that I've at least picked up some basic social skills. When you're running a band, there are deadlines, and I came to understand how important it is to complete tasks, so in a way you have to be pragmatic about it. You can't really get away with saying childish things anymore.
+
+**Q: And what about changes and things that haven't changed for Mitsuki?**
+
+Ken: Your respect and manner toward your seniors remains consistently excellent. As for what's changed—you're no longer the youngest in Sadie; you've become an equal partner. Especially during the production of THE REVIVAL OF SADNESS (released February 2024), which was our first self-cover work, I was the one writing out individual arrangements and Shao's harmony phrases. But things got so busy that I couldn't handle all the fine details, and that's when Mitsuki stepped in and organized the session files for me. With the new song "悪の花," he even took the session file I just threw at him, worked out the arrangement with Shao, and sent the data back.
+
+**Q: Speaking of "悪の花," which you just mentioned—it was released in September as our first completely new work since the restart. Why did we wait until now to release new material?**
+
+Mitsuki: We definitely felt the desire to release new material from the moment we restarted. But when we performed the old songs live, whether it was harmonies or synchronized parts like piano, the audio quality of those original recordings was pretty poor. Plus there were rights issues, so re-recording the existing songs ended up being a higher priority.
+
+Ken: To add to that, fans who came to support us through our individual activities started saying, "Well, let's listen to Sadie too." But there was no way for them to actually get our material. Rights issues were tied up in streaming and distribution platforms too, so we decided to start by re-recording the old songs to sort all that out. That way we could make both old and new fans happy.
+
+**Q: So you released three self-cover albums—THE REVIVAL OF SADNESS, THE REVIVAL OF DARKNESS, and THE REVIVAL OF MADNESS—and now that the revival series is finished, you can finally release new material.**
+
+Ken: Right. We did consider releasing new songs alongside the revival works, but it came down to timing issues. Personally though, I really wanted to get new material out as soon as possible, so about six months after we restarted, I'd already uploaded a demo of "悪の花." I threw the session file to Mitsuki to work on arrangements with Shao. We had Kage do fine-tuning on the drum phrases and section rearrangements, then they sent it back to me... basically we were just moving forward with it. At that stage, we hadn't decided that this song would be the first new track after our return.
+
+Mitsuki: I definitely felt like we needed something with a catchy melody and a touch of sadness—it was exactly that ideal song.
+
+**Q: Personally, it felt like, "Finally, here's the Sadie song we've been waiting for!" Fans were commenting things like "new song but it feels nostalgic," and the music video has already passed 700,000 views on YouTube.**
+
+Ken: We always take songwriting seriously, but in a lifetime, there are only a limited number of songs where you think, "This is it!" "悪の花" is one of them, and even now, three months after release, I still think to myself about that intro lead phrase—"Did I really come up with this? It's so damn cool." Shao reconstructed the chorus melody, and we managed to deliver something that's new for Sadie while also feeling somehow nostalgic, plus it has explosive power—something really critical. The response ended up being more than we imagined. We were surprised by reactions from people who only half-knew Sadie and from overseas too.
+
+Mitsuki: Because Tsurucha presented a song like that, I made songs that would become a different weapon for Sadie.
+
+**Q: Like "BLACK HOLE" on the new album PANDRA?**
+
+Mitsuki: Exactly. And "STAY REAL" toward the end is also mine.
+
+Ken: Around early spring this year, we started talking about making an album, and we all began creating demos. "悪の花" was positioned as what you'd call the advance single. The song selection meeting was around August, I think?
+
+Mitsuki: Yeah. It was pretty last-minute.
+
+Ken: Compared to song selection meetings before the hiatus, the quality of the songs was just night and day! I bring demos that are about 90 percent complete with even scratch vocals, but everyone's demos had such high resolution. You could immediately tell what they were going for.
+
+Mitsuki: Along with everyone getting their tracks polished, when I heard Tsurucha and Aki's demos I'd think, "Oh yeah, that's how they do it"—it was nostalgic. It was clear enough that if you were a fan you could guess who wrote what. But the biggest thing was Kage coming with a song saying, "I want to try challenging myself a bit." That might be a Sadie first too. Since it's his first time having people listen to his own composition, during the selection meeting he was the most nervous (laughs). That's track 7, "UNFAIR."
+
+**Q: It has a beautiful atmosphere—very Sadie indeed.**
+
+Mitsuki: It's close to songs like "嘆きの幸福" (The Bliss of Sorrow). The drums seem complicated though.
+
+Ken: This time we wanted to include everyone's songs. It ended up being 10 tracks total: three from me, two each from Shao, Aki, and Mitsuki, and one from Kage.
+
+**Q: That's why the album feels distinctly Sadie while also having more diversity and breadth. From the opener "Valhalla," there's this strong oriental, ethnic flavor—it immediately grabbed my attention.**
+
+Ken: "Valhalla" is Shao's song, and I got the sense he wanted to present that exotic feeling as the album's face. So we sandwiched "悪の花" as track two, and "CRUEL" uses diminished chords to create a linked sound image. The tempo is actually pretty rare for Sadie—around 130 to 150 BPM. It's somewhat upbeat, but that's actually the tempo range RAZOR excels at. It's like I brought the tempo sensibility I've cultivated over these 10 years into Sadie.
+
+▲Mitsuki (G)
+
+**Q: It's a song with ethnic elements, catchiness, Sadie's trademark intensity—lots of different facets. I got the impression of Tsurucha's sensibility merged with Sadie's sound. But track 6, "BLACK HOLE," has this clap-driven groove—very characteristically you, Mitsuki.**
+
+Mitsuki: It's pure mixture. In the old Sadie, I'd basically provide ad-libs with my voice throughout the song, but in RAZOR, Tsurucha sings quite a bit too, and Aki's started doing vocals, so I thought—what if we did a vocal relay with everyone? That's where this song came from.
+
+Ken: So I'm actually singing on it too.
+
+Mitsuki: We deliberately created tons of scene changes, threw in various homages and playful elements, and Aki takes over when the scene shifts, and Tsurucha comes in for the C-melody, each trading off with Shao. The drums—well, it's hard for Kage to sing, so we gave him a 16-bar drum solo spot. I really wanted it to be a fun song where every member gets their moment in the spotlight.
+
+**Q: That makes sense why the chorus feels so powerful. Meanwhile, track 9, "STAY REAL," is both intense and has this grand scope to it. I wonder if this is something you cultivated from your career during the hiatus?**
+
+Mitsuki: Maybe so. Watching Shao through The THIRTEEN all these years, I noticed how his strength is conveying a message within that intensity, and it felt like that got even sharper over time. In that sense, I wanted to make a song that was a pattern Sadie didn't have before. That's why, even though the backing is metal—where normally the A-melody would go into English shouting—I specifically asked for it to be in Japanese because we needed a message. Usually I don't specify vocals much, you know. The image was something that could work as the closer of a live set.
+
+**Q: That guitar solo in the interlude seems to resonate with the emotional cry in the lyrics—it's like you internalized Shao's lyrics and feelings and then poured them into your playing.**
+
+Mitsuki: I played that solo after the vocals were done. More like strumming passionately, emotionally.
+
+**Q: I see. And the final track, "白銀-shirogane-," has an MV out too. Should we consider it the lead track for the album?**
+
+Ken: Yeah, that's right. As the follow-up lead to "悪の花," I personally felt like it had to be either something really intense, a ballad, or a rock song with especially good melody. Other members brought lead contenders too, and there are directions like "Grieving the dead soul" or "Crimson Tear." But then I realized—Sadie's never really done a ballad MV before. Just like "サイレントイヴ." I thought a ballad could work as the lead—something that stays in the listener's heart, something that shows the band's depth. That's what I was thinking, but ultimately Shao made the final call. He's the band's primary spokesperson.
+
+Mitsuki: There was definitely a proposal to show Sadie's intense side. It was really just a matter of which to choose. So we all told Shao, "You decide," and he said, "I'm thinking let's go with the ballad," so that's what we went with.
+
+**Q: This MV has also crossed 250,000 views. How was shooting your first ballad MV?**
+
+Ken: I was the one who presented the song, but I definitely wavered on the tempo during the MV shoot. Since we've basically never shot a ballad MV throughout our band history, it was tricky in some ways. But we managed to have fun with it.
+
+Mitsuki: I had the impression that ballads tend to have lots of image shots, but watching the finished product, there was no awkwardness. Everyone's matured. There's presence, composure—people can actually sit with silence now. That's really impressive. If we were younger, we probably would've flailed around without knowing what to do (laughs).
+
+**Q: With the album closing on a ballad, it creates this lingering aftertaste. How do you feel you've created the work as people involved in it?**
+
+Mitsuki: Sadie has gone through different eras, and we've deliberately made closed-off albums at times. But I do feel like this variety—"this is the Sadie feel"—comes through stronger, and we've gotten more individually pronounced. It's like... all these different colors layered on top of each other until it becomes pure black.
+
+**Q: So because it's more colorful, it somehow becomes deeper black.**
+
+Mitsuki: Exactly. All the colors overlapping creates that black.
+
+Ken: I was slammed during the final production stages and ended up handing off the mixing and final touches to Mitsuki, so I still haven't had a calm listen through the whole album. For the tour next year, the setlist will probably center on these new songs, so I really need to start practicing. But yeah, I haven't really gotten to absorb it all yet.
+
+**Q: The tour, "THE BLEEDING BLACK MASS," starts January 8th, which is also Mitsuki's birthday—and it's kicking off in Shiga, your hometown.**
+
+Mitsuki: Right. Shiga is also Tsurucha and Kage's hometown, and the live production team has been really considerate about the details. This is our first album tour since GANGSTA—12, 13 years ago. Those previous albums included some singles, and even "悪の花," the only single on this one, we've only played live once or twice. Having almost the entire 10-song lineup be different from usual—I think that might be a Sadie first. That's pretty nerve-wracking, honestly. I'm still nervous about it.
+
+Ken: Me too. In my case, the nerves are doubled because I have so many other tasks on my plate outside of Sadie. Of course, when we do it, we've gotta have fun with it, and if I just knock out the tasks one by one, the anxiety should naturally fade. But yeah, I'm basically operating in a state of "anything could happen."
+
+**Q: Hearing that, I really appreciate Mitsuki's support more and more.**
+
+Ken: Seriously! At this point, if Mitsuki said "I can't do this anymore," the band would literally stop. He's helping us out on that level.
 
 ---
 
-▲ 剣 (G)
+PANDRA
+Released December 23, 2024
 
-**Q: It's been almost three years since Sadie resumed activities at the live in March 2024. What's changed compared to before the hiatus?**
+**【Limited Edition】**
 
-美月: I think we've definitely become vessels capable of expressing the parts that were lacking in our past selves, the parts we couldn't quite play through completely.
+Catalog #: TMZR-1048 / ¥6,000 (tax included)
+CD (10 tracks) + M-CARD (individual + group art, 6 variations, random 1 included)
+Format: three-panel sleeve case, 36-page booklet
 
-剣: Of course, technically speaking, each of us has accumulated our own experience, and above all, our live performance count is incomparably higher now. When we take the stage, there's a different sense of composure. There's this feeling where we can create a good show just from reading the atmosphere in the room, without having to nail down every detail. Even in everyday conversations, you feel—or don't feel—that sense of composure sometimes (laughs). I think right after we came back, everyone was definitely being careful around each other, but as time's gone on, some of that caution has disappeared. In both good and bad ways, it feels like each member's individual characteristics have been re-synthesized.
+**CD Track List**
+01. Valhalla
+02. 悪の花
+03. CRUEL
+04. DEVIL OR ANGEL
+05. Withered rain
+06. BLACK HOLE
+07. UNFAIR
+08. die in obscurity
+09. STAY REAL
+10. 白銀-shirogane-
 
-**Q: So since we've got you both here together, could you each share what you think has and hasn't changed about each other?**
+**M-CARD Contents:** "白銀-shirogane-" Music Video, "白銀-shirogane-" Behind the Scenes
 
-美月: The thing that hasn't changed is how he'll just blurt out his impressions right at the initial stage—like, "that's wrong here." He's usually the first one in the band to bring up problems. What has changed is that he was second from the bottom in Sadie's hierarchy, but in RAZOR he's the eldest, so his position has completely changed. I'm sure he's playing the roles that 真緒 and 亜季 play in Sadie now, and he's completely become the backbone of the sound too. So compared to back then... it's weird for me to say this, but he's become incredibly mature (laughs). I hang out with the RAZOR guys sometimes too, so I always think, "Man, keeping those guys together must be exhausting!"
+**【Standard Edition】**
 
-剣: There's definitely the aspect where I had no choice but to take on that position. But thanks to that, I've at least picked up some basic social responsibility. When you're running a band, there are deadlines, and I've come to understand the importance of completing tasks. So I have to approach things in a certain businesslike way. I can't really do childish things anymore.
+Catalog #: TMZR-1049 / ¥4,000 (tax included)
+CD 10 tracks
+Format: 24-page booklet
 
-**Q: And what about things that have and haven't changed about 美月?**
+**CD Track List**
+01. Valhalla
+02. 悪の花
+03. CRUEL
+04. DEVIL OR ANGEL
+05. Withered rain
+06. BLACK HOLE
+07. UNFAIR
+08. die in obscurity
+09. STAY REAL
+10. 白銀-shirogane-
 
-剣: His manners and conduct toward senior members are still consistently excellent. What has changed is that he's become an equal partner rather than Sadie's youngest member. For instance, when we were making our first self-cover album 'THE REVIVAL OF SADNESS' (released February 2024), I was writing out individual arrangements and 真緒's harmony phrases, but it got so busy that I couldn't attend to the finer details anymore. That's when 美月 stepped in and organized the session files for me. With the new song "悪の花" too, he took the session file I just handed off, arranged it with 真緒, and sent the data back.
+---
 
-**Q: Speaking of "悪の花," which you just mentioned—it was released in September as the first completely new song since your revival. Why did you wait until this timing to release new material?**
+**Release Commemoration Events**
 
-美月: We definitely wanted to release new music from the moment we came back. But when we were performing our existing songs live, the audio quality of the original recordings was pretty poor—both in terms of the harmonies and synchronized parts like piano. Plus there were rights issues involved, so re-recording our old material took priority over making completely new songs.
+December 23 (Wed) 19:00~ Little Hearts Tokyo (Venue: CREAM LIVE ASAKUSA)
+Talk & Jacket Signing
 
-剣: To add to that, the fans who'd come to support each member during their individual activities would then start listening to Sadie, but there was no way for them to actually get our music. Because rights issues are involved with streaming and digital distribution, we decided to first focus on newly recording our existing songs so we could sort all that out. That way we could make both new and old fans happy.
+January 9 (Sat) 14:00~ Little Hearts Osaka
+Jacket Signing & 6-Shot Photo
 
-**Q: So you released three self-cover albums—'THE REVIVAL OF SADNESS,' 'THE REVIVAL OF DARKNESS,' and 'THE REVIVAL OF MADNESS'—and now that you've finished that revival series, you've finally been able to release new material.**
+January 15 (Fri) 19:00~ Tower Records Shinjuku
+Talk & Jacket Signing
+*Members: Ken, Mitsuki, Aki
 
-剣: Right. We did consider releasing new songs alongside the revival albums, but it came down to timing. Personally though, I really wanted to get new material out as soon as possible, so about six months after we restarted, I'd already demos for "悪の花." I sent the session file to 美月 and had him and 真緒 work on the arrangement. We had 景 work on refining the drum patterns and rearranging sections, then sent it back to me. We just kept moving forward like that. At that point, we hadn't decided this song would be our first new release after the revival yet.
+January 22 (Fri) 19:00~ Tower Records Ikebukuro
+Extended Talk & 6-Shot Photo Session
 
-美月: I definitely felt that we needed a song with a catchy melody and something with a bit of melancholy to it—and it was exactly that ideal song.
+February 13 (Sat) Part 1: 12:00~ Kai-Ketsu Iikai Conference Room HALL-B
+Talk & Personal Item Signing
 
-**Q: Personally, it felt like, "Yes, this is exactly what we needed from a Sadie song!" The fan comments even said things like "it's new but nostalgic." And the YouTube MV has already surpassed 700,000 views.**
+February 13 (Sat) Part 2: 15:00~ Kai-Ketsu Iikai Conference Room HALL-B
+Individual 2-Shot Talk & Jacket Signing
 
-剣: We always create songs seriously, but in a lifetime, there are only so many songs where you think, "This one's got it!" "悪の花" is definitely one of those for me. Even now, three months after releasing it, I look back at the intro lead phrase and think, "Wow, I really came up with that—it's so cool" (laughs). 真緒 reworked the chorus melody, and we managed to create something that's new as a Sadie song but somehow familiar too, while having this explosive impact. The result was more reaction than we'd imagined. We were surprised by the response from people who knew a little about Sadie and even from overseas.
+February 26 (Fri) 19:00~ Little Hearts Tokyo (Venue: AzabuBalloon)
+Talk & Jacket Signing
+*Members: Shao, Aki, Kage
 
-美月: Since 剣 presented us with this kind of song, I created a song that would be a different type of weapon for Sadie.
+March 19 (Fri) 19:00~ Tower Records Kinshicho Parco
+Talk & Jacket Signing
+*Members: Shao, Mitsuki, Kage
 
-**Q: Like "BLACK HOLE" on the new album 'PANDRA'?**
+March 22 (Mon, National Holiday) Part 1: 13:00~ Kai-Ketsu Iikai Conference Room HALL-B
+Talk & 6-Shot Photo Session
 
-美月: Yeah, that's right. And "STAY REAL" toward the end is also my song.
+March 22 (Mon, National Holiday) Part 2: 15:00~ Kai-Ketsu Iikai Conference Room HALL-B
+Individual 2-Shot Talk & Jacket Signing
 
-剣: Starting in early spring this year, we talked about making an album, so we each started making demos. "悪の花" was positioned as a kind of lead single. The song selection meeting was around August, I think?
+---
 
-美月: Yeah, it was pretty last-minute actually.
+**Sadie TOUR 2027 THE BLEEDING BLACK MASS**
 
-剣: Compared to the selection meetings before we went on hiatus, the song quality was just completely different! I bring demos that are about 98% complete with rough vocals already in them, but everyone else's demos also had really high resolution. You could immediately understand what they wanted to do.
+January 8 (Fri)
+Shiga U☆STONE
+OPEN 18:00 / START 18:30
 
-美月: Everyone's work was refined too, and hearing 剣 and 亜季's demos, I'd think, "Oh, right, that's how they do it!"—it felt nostalgic. It was clear enough that if I were a fan, I could guess who wrote each song. But the biggest thing was that 景 came in wanting to try composing something, which I think might be a first in Sadie's history. This was his first time having anyone listen to his song, so he was the most nervous at the selection meeting (laughs). That's the 7th track, "UNFAIR."
+January 10 (Sun)
+Okayama IMAGE
+OPEN 17:00 / START 17:30
 
-**Q: It's a song with beautiful atmosphere, very Sadie-like.**
+January 11 (Mon, National Holiday)
+Hiroshima Second Clutch
+OPEN 17:00 / START 17:30
 
-美月: It's kind of close to something like "嘆きの幸福." Though the drums sound pretty complicated.
+January 16 (Sat)
+Hamamatsu FORCE
+OPEN 17:00 / START 17:30
 
-剣: This time, we wanted to include songs from everyone. So it turned out to be three songs from me, two each from 真緒, 亜季, and 美月, and one from 景—10 tracks total.
+January 17 (Sun)
+Nagoya E.L.L
+OPEN 17:00 / START 17:30
 
-**Q: That's why the album feels distinctly Sadie while also having more variety and range. The opening track "Valhalla" has a really strong oriental, ethnic feel that immediately grabbed my attention.**
+January 20 (Wed)
+Shin-Yokohama NEW SIDE BEACH!!
+OPEN 18:00 / START 18:30
 
-剣: "Valhalla" is 真緒's song, and I could sense he wanted to present that exotic feel as the face of the album. So we sandwiched "悪の花" in second, then "CRUEL" uses diminished chords to create a sound that links back to the first track. The tempo is actually pretty rare for Sadie—around 130-150 BPM. It's fairly upbeat, but honestly, this is a tempo range RAZOR specializes in. It's like I've brought the tempo sense I've developed over these past ten years into Sadie.
+January 23 (Sat)
+HEAVEN'S ROCK Saitama Shintoshin VJ-3
+OPEN 17:00 / START 17:30
 
-▲ 美月 (G)
+January 24 (Sun)
+Kawasaki Serbiana Night
+OPEN 17:00 / START 17:30
 
-**Q: It's a song with ethnic elements, catchy parts, and Sadie's signature intensity—lots of different sides to it. I could feel 剣's style combined with Sadie's style, but on the other hand, "BLACK HOLE" in the 6th position is a clap-driven, very 美月-like song.**
+January 29 (Fri)
+Fukuoka DRUM Be-1
+OPEN 18:00 / START 18:30
 
-美月: It's pure fusion. With old Sadie, I'd basically add ad-libs with my voice throughout the song, but in RAZOR, 剣 sings quite a bit and 亜季 even started doing vocals, so I thought it might be fun to do vocal relay with everyone. That's where the idea for this song came from.
+January 30 (Sat)
+Fukuoka DRUM Be-1
+OPEN 15:00 / START 15:30
 
-剣: So I'm actually singing on it too.
+February 6 (Sat)
+Kobe VARIT.
+OPEN 17:00 / START 17:30
 
-美月: I deliberately created scene changes throughout, and threw in references and playful elements. The A-section is me, then when the scene changes it's 亜季, and in the C-section 剣 trades off with 真緒. I basically gave 景 a 16-bar drum solo since it was too hard for him to sing (laughs). I wanted to create a fun song where every member gets their moment in the spotlight.
+February 7 (Sun)
+Matsuyama Salon Kitty
+OPEN 17:00 / START 17:30
 
-**Q: That explains why the chorus has so much power. By contrast, "STAY REAL" in the 9th position is an intense song with a grand feel, and I think that's something you developed during your time away from Sadie.**
+February 10 (Wed)
+OSAKA MUSE
+OPEN 18:00 / START 18:30
 
-美月: Maybe so. I've been watching 真緒 this whole time with The THIRTEEN, and I've seen how her ability to convey a message within the intensity has become even more refined. So I wanted to create a song pattern that old Sadie never had. That's why, even though the backing is metal so normally the A-section would go into an English shout, I told her I wanted a message, so could it be in Japanese? I don't usually specify things about vocals like that (laughs). The image was more of a song that would work at the end of a live performance.
+February 11 (Thu, National Holiday)
+KYOTO MUSE
+OPEN 17:00 / START 17:30
 
-**Q: The guitar solo in the break seems to resonate with the cry of the heart in the lyrics, like you've internalized 真緒's lyrics and feelings and are expressing them through the guitar.**
+February 27 (Sat)
+Kashiwa PALOOZA
+OPEN 17:00 / START 17:30
 
-美月: I recorded that guitar solo after the vocals were done. It was more like I was tearing into it, really emotional.
+February 28 (Sun)
+Mito Lighthouse
+OPEN 17:00 / START 17:30
 
-**Q: I see. And then the final track "白銀-shirogane-" has an MV released too—should we see this as the lead track of the album?**
+March 6 (Sat)
+SPiCE SAPPORO
+OPEN 17:00 / START 17:30
 
-剣: Yeah. As the lead track after "悪の花," I personally thought it had to be either something really intense or a ballad—or rock with exceptionally good melody. Other members brought songs they thought could be leads too, and there were directions like "Grieving the dead soul" or "Crimson Tear." But then I realized—Sadie has never actually done a ballad MV before. We've got "サイレントイヴ," but that's about it. So I thought it might be good to do a ballad as the lead—something that stays in the listener's heart, something that shows the band's depth. But ultimately, 真緒 made the final decision. He's the band's main voice.
+March 7 (Sun)
+SPiCE SAPPORO
+OPEN 15:00 / START 15:30
 
-美月: There was definitely a proposal to show the intense side of Sadie, so it came down to what we'd choose. So everyone on the team said, "Just let the vocalist decide," and when 真緒 said, "I'm thinking we should go with the ballad," we went with that.
+March 12 (Fri)
+Koriyama CLUB#9
+OPEN 18:00 / START 18:30
 
-**Q: That MV has already surpassed 250,000 views. How was shooting your first ballad MV?**
+March 13 (Sat)
+Sendai MACANA
+OPEN 17:00 / START 17:30
 
-剣: Even though I'm the one who presented the song, I had a lot of doubts about the pacing while shooting the MV. Since we've basically never done a ballad MV in our band history, that part was difficult, but we were able to have fun doing it.
+**Sadie 22nd Anniversary Live DEVIL'S TABOO**
 
-美月: I had the image that ballads would have a lot of image shots, but when I saw the finished product, there wasn't any awkwardness to it. Everyone's matured, you know? There's gravitas, and they can really hold the space. I was like, "That's the Sadie difference." If we were younger, I'm sure we wouldn't have known what to do (laughs).
+March 21 (Sun)
+Zepp Shinjuku
+OPEN 16:45 / START 17:30
 
-**Q: With the album closing on a ballad, it creates a lot of lingering resonance. As the people who made it, what kind of work does this feel like to you?**
+All shows: ¥7,700 (tax included)
+Advance sales start December 6 (Sun) 10:00 via Lawson Ticket
+https://l-tike.com/sadie/
 
-美月: Sadie's had different eras, and we've sometimes made very closed-off albums intentionally, but I really feel like the variety is what defines Sadie now. And the individuality is even stronger. It really is all these different colors, painted over each other until it becomes pitch black.
-
-**Q: So it's like the more colorful it becomes, the blacker it gets?**
-
-美月: Yeah, exactly—when all the colors overlap, it becomes black.
-
-剣: I was pretty busy toward the end of production, so I ended up leaving the mixing and final touches to 美月. I haven't actually been able to listen to all the songs with fresh ears yet. For next year's tour, the setlist will probably center around this album's tracks, so I really need to start practicing. I'm kind of in a pinch (laughs).
-
-**Q: So your tour 'THE BLEEDING BLACK MASS' kicks off on January 8th, which is 美月's birthday, and it's starting in Shiga, your hometown.**
-
-美月: Yeah. Shiga is 剣 and 景's hometown too, so the live production team was really considerate about everything. This will be the first album tour since 'GANGSTA'—that's about 12, 13 years ago. Our previous albums had some singles included on them, and even "悪の花," which is the only single on this release, we've only done live once or twice. Having an almost entirely different 10-song lineup feels like it might be a Sadie first, to be honest. It's pretty nerve-wracking. I'm still nervous about it.
-
-剣: I'm nervous too. In my case, I've got so many other tasks besides Sadie that the nerves are pretty real. Of course, since we're doing this, we just have to enjoy it and tackle things one at a time. If we get through the tasks systematically, the anxiety should naturally resolve. But it's definitely true that I'm operating in a constant state of "you never know what's around the corner."
-
-**Q: Hearing that, it really drives home how grateful you must be for 美月's support.**
-
-剣: Honestly, yeah! At this point, if 美月 said, "I can't do this anymore," the band would literally stop functioning. I'm getting that much help from him.
-
-*The translation stops here. The full interview continues at the source below.*
+◆Sadie Official Website
 
 ---
 

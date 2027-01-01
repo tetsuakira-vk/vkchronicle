@@ -11,109 +11,150 @@ source_name: "barks.jp"
 
 ---
 
-# Arlequin Presents "The World of Bundles - SONOSEKAI - 2026" Vocal Dialogue Vol. 1: Akatsuki × Chiaki "If I couldn't feel regret, we'd never be equals again"
+# Interview: Akatsuki (Arルカン) × Senshi (DEZERT)
+## "If I couldn't feel bitter about it anymore, we'd never be equals again"
 
-Arlequin's second event in four years, <The World of Bundles - SONOSEKAI - 2026>, brings together powerful bands including MUCC, Kizu, DEZERT, and Amai Bouryoku on Sunday, March 1st at EX THEATER ROPPONGI in Tokyo. What kind of live will Arlequin create alongside these deeply connected bands? Including the high expectations evident from tickets selling out immediately, this promises to be a memorial night.
+The Arルカン-organized event ＜束の世界 -SONOSEKAI- 2026＞ is being held for the second time in four years.
 
-Ahead of the event, BARKS is running dialogue features between Akatsuki and vocalists from each band. Our first guest is DEZERT's Chiaki. Having been involved since the band's formation, and having held the two-man project <Double Lariat> in 2016, the two have appeared at each other's hosted events with remarkable consistency ever since. Both have continued walking forward steadfastly and clumsily while honing their unique identities, with their careers spanning over a decade. As comrades living in the same era, they spoke candidly about their respective "nows."
+On March 1st (Sunday) at EX THEATER ROPPONGI in Tokyo, powerful bands including MUCC, キズ, DEZERT, and 甘い暴力 will come together. What kind of live will Arルカン create alongside these bands with deep connections? Including the high expectations reflected in tickets selling out immediately, it's sure to be a memorial night.
 
----
+Before the event, BARKS has arranged a conversation between Akatsuki and the vocalists of each band. The first to appear is DEZERT's Senshi. They've had ties since the band's formation, and since holding the two-man project ＜ダブルラリアット＞ in 2016, they've appeared at each other's main events with high frequency. Both bands have continued walking forward with unwavering individuality, honing their unique styles over a career spanning more than ten years. As companions living in the same era, they spoke candidly about each other's "present" anew.
 
-**Q: First, tell me why you offered DEZERT this opportunity.**
+　　　◆　　　◆　　　◆
 
-Akatsuki: They've always been on my mind as a matter of course, and they're an important band to me, so I'd really be in trouble if they didn't perform.
+**Q: First, could you tell me the reason you offered DEZERT a spot?**
 
-Chiaki: We're always invited to major hosted events, and since we're comrades, if the schedule works out, we perform. This time Akatsuki contacted me, and at that point I didn't even know who the other performers would be, but I immediately said, "Let me check my schedule" (laughs). Then I had a live the very next day anyway, but it worked out.
+Akatsuki: They're a band that's always naturally been in my consciousness, and they're an important band to me, so I'd be in trouble if they didn't perform.
 
-Akatsuki: (laughs) I also wanted to do this dialogue because, even though we've done interviews in the past, there's been a blank period these past few years. During that time, the band's stride and direction have each become our own, so I wanted to talk about those aspects.
+Senshi: They always invite us to their big events, and since we're bandmates, if the schedule works out, we perform. When Akatsuki contacted me this time, I didn't know who else was performing yet, but I immediately said, "Let me check my schedule." Then it turned out we had a live the next day, but it was fine anyway (laughs).
 
-**Q: You performed at the previous <The World of Bundles - SONOSEKAI-> too, and looking back, you really have performed together many times. Most recently in 2025 there was the three-man live <VISUAL SCARLET> including Kizu—what was your impression seeing each other's performances?**
+Akatsuki: (Laughs). Beyond that, I wanted to do an interview because even though we've done them in the past, there's been a bit of a gap these past few years. During that time, our band's pace and direction have each become our own, so I wanted to talk about those aspects.
 
-Akatsuki: I got the impression you're steadily doing what you've decided to do. It's simple language, but I thought it was a good live. You were holding a debriefing right after it ended (laughs), and including things that haven't changed, it seems like the things that don't change are properly changing even so. It was still early in your 47-prefecture tour, so I felt good about the atmosphere of you all working things out.
+**Q: You performed at the previous ＜束の世界 -SONOSEKAI-＞ as well, and looking back, you've really shared the stage many times. Most recently in 2025, there was a three-way live ＜VISUAL SCARLET＞ including キズ. What kind of impression did you get seeing each other's performances?**
 
-Chiaki: Regarding Arlequin, my impression hasn't changed. I met Akatsuki when Arlequin had just formed and was rapidly growing, and through eating together and talking about various things, he still holds the question "What do you want to become?" Even setting aside my own situation, I've been thinking "How will this go?" for about ten years now. It's not about what to do as Visual Kei, you understand? For example... I don't know what he thinks, but with Kizu you can kind of see their vision, right? With Arlequin, I can't quite tell. In that sense, maybe we're similar.
+Akatsuki: I got the impression that they're steadily doing what they've decided to do. It's a simple way to put it, but I thought it was a good live. Right after it ended, they were having a reflection session (laughs), and including how they haven't changed in that regard, the things that haven't changed are staying the same while properly evolving. Since it was still early in their 47 prefectures tour, I also felt and sensed the atmosphere of things being worked out.
 
-Akatsuki: I do think we're a messy band (laughs). Actually, Chiaki keeps throwing that question at me, and after the <VISUAL SCARLET> live, he said it to me too. Something like, "Hey, don't you have more to say?"
+Senshi: My impression of Arルカン hasn't changed. When they formed Arルカン and were rapidly growing, I met Akatsuki, and through eating together and talking about various things, he still carries that question: "What do you want to become?" Setting aside his own situation, I've been thinking "I wonder how this will develop" for about ten years now. It's not about Visual Kei or anything like that, you know? For example... I don't know what he thinks, but with キズ, I can kind of see the vision of what they want to become. With Arルカン, I don't really get it. In that sense, maybe we're similar to them.
 
-Chiaki: Ah yeah, that's right! Well, it was a three-man right after both DEZERT and Kizu's Budokan shows, so I figured everyone would be watching with that context. I think both we and Kizu thought about what to do next after Budokan, so as a band that publicly stated we're aiming for Budokan, I was wondering what you'd express. You don't have to say anything, but I was curious what kind of expression you'd show, and you just kind of did it normally, didn't you?
+Akatsuki: I think it's a band that's jumbled even in my own mind (laughs). Actually, Senshi has been constantly throwing that question at me, and even after the ＜VISUAL SCARLET＞ live ended, he said something to me. Like, "Hey, you've got more to say, right?"
+
+Senshi: Ah yeah, that's right! No, it was a three-way right after DEZERT and キズ's Budokan performances, so I figured everyone would be watching with that context in mind. Both we and キズ probably thought about what comes next after the Budokan, so I was wondering what Arルカン would say as a band that's publicly stated they're aiming for the Budokan. You don't have to say anything, but I was thinking what kind of expression you'd offer, and then you just kind of did it normally, right?
 
 Akatsuki: Yeah.
 
-Chiaki: So that's why I said "Why not?" (laughs). It's up to you guys with your stance, but there's that kind of impactful line, right? (laughs) I was thinking you'd prepare something, but it ended pretty matter-of-factly. I even thought at first it was an Arlequin-hosted event.
+Senshi: So that's why I said, "Why'd you do that?" (laughs). It's your stance so you're free to do what you want, but there's definitely something that would hit people, you know! (laughs). I thought you'd be preparing something, but you wrapped it up pretty quickly. I even thought at first it was an Arルカン-organized event.
 
-Akatsuki: I also felt that if these three bands were to do an event together next time, I wanted it to be under Arlequin's name, but I couldn't quite envision how to make that happen. Then Kurumi approached us about the three-man, and I figured it was better to throw myself into it rather than just agonize over it. Like Chiaki said, I could predict it would definitely work better if we showed an eager stance, but I personally wasn't oriented that way. Rather, I wanted to show what we'd been doing during the blank time before that band exchange.
+Akatsuki: As for me, if these three bands were to do an event next, I wanted it to be organized by Arルカン, but I couldn't quite picture how to make it happen. Then Kurumu suggested a three-way, so instead of agonizing about it myself, I figured it was better to throw myself into that. Like Senshi said, I could've predicted it would work better if I showed some kind of forward-leaning attitude, but I wasn't personally in that vector. Rather, I wanted to show what we'd been doing during that gap since the last time we shared a stage.
 
 **Q: I see.**
 
-Akatsuki: Lately I've been wrestling with the question: how can we cherish that live time the most? The reason I'm suddenly conscious of this is that in my early days as Akatsuki, I was being pulled too much by factors outside myself and wasn't properly spending the time I should have been forming Akatsuki the vocalist. I couldn't draw boundaries between myself and others, and couldn't make decisions and give clear answers on my own. Over the past few years that curse has finally lifted, and I can now think first about how I can cherish that time. So that day too, I needed to do that first. Showing that this is what we've been doing during the blank time since the last band exchange was my must-do.
+Akatsuki: Recently, I've been dealing with the question of how I can most treasure the time during a live. And the reason I'm suddenly conscious of this is because when I first formed the band, I was too pulled by factors outside myself, and I couldn't properly spend the time that should've shaped Akatsuki of Arルカン. I couldn't draw good boundaries between myself and others, and couldn't make my own decisions and give clear answers. After several years, that curse has finally lifted, and now I can first think about how I can treasure that time myself. So on that day too, I needed to do that first. Showing that this is what we've been doing during the gap since the last time we shared a stage—that was a must for me.
 
-**Q: Not comparing yourselves to DEZERT and Kizu, who've experienced Budokan?**
+**Q: Not a comparison with DEZERT and キズ, who've experienced the Budokan?**
 
-Akatsuki: Of course that was part of it too, but I felt I needed to take this step first. During <VISUAL SCARLET>, it was a vaguer sensation than what I'm articulating now, but lately I've been able to process things more concretely. The scenery has changed, I've made a commitment, and the stage itself has shifted. While taking in what Chiaki said, I can now clearly articulate what I was like. So at <The World of Bundles - SONOSEKAI - 2026>, I think I can show something different than at <VISUAL SCARLET>. For Professor Chiaki here (laughs).
+Akatsuki: Of course there was that aspect too, but I felt I needed to take this step first. During ＜VISUAL SCARLET＞, it was a vaguer sensation than what I'm articulating now, but recently I've gotten better at processing it clearly myself. The scenery has changed, my resolve is set, and I feel the stage itself has shifted. While taking in what Senshi said, I've now become able to articulate clearly what I was doing. So at ＜束の世界 -SONOSEKAI- 2026＞, I think I can show something different than at ＜VISUAL SCARLET＞. For Professor Senshi (laughs).
 
-Chiaki: Oh.
+Senshi: Oh nice.
 
-Akatsuki: When I was troubled about things, I went to eat with Chiaki even when we first did Shibuya Public Hall, and consulted with him. Remember eating pasta?
+Akatsuki: When I was troubled, even when I first did Shibuya Public Hall, I went out to eat with Senshi and consulted him. While eating pasta.
 
-Chiaki: Yeah, we did.
+Senshi: Yeah, that happened.
 
-Akatsuki: I'm sure it's not an interesting story from Chiaki's perspective, but I felt a disconnect with how the band was progressing smoothly. I was pretty seriously troubled and asked for advice.
+Akatsuki: I know it's probably not an interesting story from your perspective, but there was this discomfort with how the band was progressing so smoothly. I was pretty serious about it and consulted him.
 
-Chiaki: I remember being really happy when you first shared a worry with me. I was doing things blindly without any friends, so it was like gaining a comrade to struggle alongside. There were other bands around the same time like NOCTURNAL BLOODLUST, but we weren't really telling each other about our worries. So when you consulted me about "Are you worried about this?" I was happy. But over these ten years I've realized: this guy doesn't listen to people's advice!
+Senshi: I remember being really happy the first time I received his troubles. Since I had no friends and was feeling my way in the dark, it was like I'd gained a comrade to struggle alongside. There were other bands of our generation at the time, like NOCTURNAL BLOODLUST, but nobody really talked about their struggles with each other. So being consulted about "am I even supposed to worry about this?" made me happy. But over these ten years, I've come to realize something. This guy doesn't listen to advice!
 
 Akatsuki: Hahahaha!
 
-Chiaki: You ask people right away when you're unsure, but ultimately you have your own answer, and you consult to clarify the outline of that answer, right? I almost thought "I'll stop giving advice" (laughs). But as a friend and comrade, I think we can have conversations that make the outline clearer. Lately I've started thinking maybe you're not actually troubled at all.
+Senshi: He asks people immediately when he's confused, but ultimately he already has his own answer, and he's consulting to sharpen the outline of that answer, right? I realized that. So I thought, "Maybe I shouldn't give him advice anymore" (laughs). Joking aside, as a friend and bandmate, I try to have conversations that can make the outline clearer. Though at this point, I'm starting to think he's not even worried anymore.
 
-Akatsuki: Maybe not (laughs).
+Akatsuki: Anymore (laughs).
 
-Chiaki: Also, with you, Akatsuki, you worry when things are going well but not when they're going badly.
+Senshi: Also, in Akatsuki's case, he worries when things are going well, and doesn't worry when things are going badly.
 
-Akatsuki: You really get it (laughs). Even if I have an answer inside, I consult because I can't be confident. Like I said before, I couldn't draw boundaries between myself and others back then, so I couldn't properly receive what I really wanted, and I think that's why it ended up as "You don't listen to anything." Chiaki's been a victim of that too (laughs). In that sense, I actually worry less these past few years, and even when I do worry, I can now think about what to do about it. Chiaki said we're "comrades struggling together," but I finally feel like I'm standing on that foundation now. So I want to ask what DEZERT is thinking about now. I think I can understand better than before.
+Akatsuki: You've got me figured out (laughs). Even if I have an answer within myself, I consult because I can't be confident about it. Like I said before, when I couldn't draw good boundaries between myself and others, I couldn't properly receive what I was really seeking, so it probably ended up as "this guy doesn't listen to anything." Senshi's been a victim of that too (laughs). In that sense, the opposite is true these past few years—I don't worry as much, and even when I do, I can now think about what I need to do. Senshi said we were "comrades struggling together," and now I finally feel like I'm standing on that foundation. So I really want to hear what DEZERT is thinking about now. I think I can understand better than before.
 
-Chiaki: Hmm... After doing Budokan, I really didn't think anything special about it. Whether it's Budokan, Makuhari, maybe even Saitama Super Arena or Tokyo Dome, I don't think I'd feel anything. So then the question becomes, why are we doing it? So for me now, it's not about what I want to do, but why I want to do it. That's become my struggle. I present that kind of conflict and struggle as songs, and I think being a band means vibrating and resonating with fans. I've continued that struggle in 2025, and while the whole band might not struggle together, I think that's okay too. I'm as usual. Each of us searches for answers while doing superhuman work.
+Senshi: Hmm... After doing the Budokan, honestly I didn't think much of anything. Whether it's the Budokan, Makuhari, maybe even Saitama Super Arena, Tokyo Dome—I probably wouldn't think anything about any of it. So then the question becomes, why do it? That's where my struggle lies now. Not what I want to do, but why I want to do it. I present that struggle itself as songs and resonate and empathize with fans alongside them—that's what a band is, I think. Throughout 2025, I've been fighting that fight, and even if the whole band isn't struggling together, that's fine too. It's still the same. Everyone's searching for their own answer while doing superhuman work.
 
-Akatsuki: I really understand how you arrive at something simple while searching for various things. Arlequin does a lot of lives, and all the members are live junkies. But when I faced the question of how to cherish each one of those days—whether the venue is small, whether we're going somewhere different musically, or how many people are there—that each day becomes genuinely satisfying, I realized. So when I thought about what it means to play in a bigger place, I thought maybe it's like a reward. I started thinking that around our twelfth-anniversary live on October 26 last year, and I realized that the emotion all of us and the fans hold every day explodes a bit more dramatically that day.
+Akatsuki: I really understand how you arrive at simple places while searching through various things. Arルカン also does a lot of lives, and all the members are live junkies. But when I tried facing how to treasure each day, no matter the venue size or whether we're playing in other genres or how many people are there—I realized that we're genuinely fulfilled, day by day, show by show. So then I thought, what does it mean to perform at a bigger place? I came to think of it as a kind of reward. That realization came during my band's 12th anniversary live on October 26th last year. The emotion that we and our fans hold every day explodes in a more flashy way on days like that.
 
-**Q: You went to see DEZERT's Budokan live. What emotions came up?**
+**Q: You went to see DEZERT's Budokan performance, right? What kind of emotions came up?**
 
-Akatsuki: I was really glad I went. Before, I heard from Psycho le Cemu's seek about not being able to go to MUCC's first Budokan, even though they're rivals. When SORA first contacted me asking "Want to come?", I couldn't answer immediately either. But I thought I really should go, and I did, and it was exactly right. I could witness how DEZERT had connected dots one by one to get there, and of course I felt frustrated, but if I reached the point where seeing that didn't make me frustrated anymore, I don't think we could ever be equals again... Probably at that moment, I'd be dead as Arlequin's vocalist. I'm glad I could feel every bit of the good emotion and the unsettled feeling without missing anything. I could reconfirm how precious this relationship is.
+Akatsuki: I'm really glad I went. I once heard from seekさんof Psycho le Cemu that they couldn't go to MUCC's first Budokan performance, even though they were rivals. When SORA first contacted me asking "Do you want to come?", I couldn't answer right away either. But I thought I really should go, and when I did, I was right to. I witnessed DEZERT connecting all the dots they've been placing, and of course I felt bitterness, but if I couldn't feel bitter about that anymore, we'd never be equals again... Probably at that point, I'd be dead as a vocalist for Arルカン. I'm glad I didn't hold back any of the good emotions or the unsettling feelings, and felt them all. I could re-confirm to myself how precious this relationship is.
 
-Chiaki: I think "big venues as a reward" is exactly right. How people interpret the word "reward" differs, but for me it's a place to shine, so to speak—a place to present my work. As long as tickets aren't impossible to get, I'd want friends and family too if I had family to come see me, and honestly even if it's Makuhari, if people involved can make it, I want them all to come see. So I don't think "We did it!" about Budokan at all—not even one percent—and I don't really care much about people's comments. But how I feel seeing someone else's presentation is naturally an important emotion. Last year I went to see some other friends' band lives too, and I think it's necessary to receive what comes from that. Because people don't go just for fun, right? Akatsuki probably doesn't think "I got to hear this song at Budokan, yay!" at a DEZERT live (laughs).
+Senshi: The idea of a big venue as a reward is exactly right. How people interpret the word "reward" varies, but for me it's a showcase, a stage for presentation. As long as it's not the case that nobody can get tickets, I'd want friends to come, family if I have them, and honestly everyone involved to come watch, even if it's Makuhari. So honestly, I don't feel even one bit of "we did it" about the Budokan, and I don't really care about reviews. But how you feel about someone else's presentation is naturally an important emotion. I also went to check out lives from bands outside my circle of friends last year, and I think what you receive there is necessary. Because you wouldn't go to enjoy it, right? There's no way Akatsuki would go to DEZERT's live thinking "If I can hear this song, I win!" (laughs).
 
-Akatsuki: Actually, I was kinda happy to hear "Nerve and Gravity" at Budokan (laughs). But that's different from being an audience member.
+Akatsuki: Though honestly at the Budokan I was a little happy to hear "神経と重力" (laughs). But it's different from being an audience member.
 
-Chiaki: Haha! Isn't everyone going to find something? So I want to go see Arlequin's Budokan live soon.
+Senshi: Haha! I think everyone wants to find something when they watch. That's why I'm eager to go see Arルカン's Budokan live soon.
 
-**Q: You mentioned wanting to hear about the blank time in this dialogue, and hearing Chiaki's story now—do you feel parts that have changed from before, or parts that haven't?**
+**Q: You mentioned wanting to hear about the gap period in this interview. After hearing what Senshi just said, do you feel changes from before, or do you sense things that haven't changed?**
 
-Akatsuki: I basically think nothing has fundamentally changed. But Chiaki carries the DEZERT name, writes songs and lyrics, a huge part of it, and I think he's been accumulating lots of small realizations as the world he sees expands. I kind of sense that from songs too, probably. And just as Chiaki said, the stance of presenting what you're struggling with through songs is exactly what's being embodied, so I think that's really good.
+Akatsuki: I think fundamentally it hasn't changed. But Senshi bears the banner of DEZERT and continues to shoulder the major responsibility of writing songs and lyrics. I think he's accumulated many small realizations while his visible world keeps expanding. I could sense that probably through the songs and all. Just as Senshi said—his stance of presenting what he's worried about through songs is exactly embodied, so I think it's really good.
 
-**Q: Both of you seem like frontmen who constantly worry and think while continuing with your bands, and you're strongly conveying that recently it's not one-directional—you really want to reach each individual person who comes.**
+**Q: Both of you come across as frontmen who constantly worry and think while continuing your bands, and communicate through your words on stage. Recently, you're also strongly urging that you want to reach each individual person who comes, rather than in a one-way direction.**
 
-Akatsuki: I'm not sure if the expression is right, but I do feel like things are becoming more exposed.
+Akatsuki: I'm not sure if that's the right expression, but it does feel like we're becoming more exposed.
 
-Chiaki: I was never that sharp of a personality anyway, and I'm probably more earnest than most people. What I want to do hasn't changed from the beginning, but I try changing the equation, sometimes the answer comes out but the math doesn't work, sometimes I get a clean equation but the answer won't come. I repeat things like that. Wanting to write good songs, wanting to do good lives, wanting to present on bigger stages—I'm just an ordinarily ambitious human, always have been.
+Senshi: I'm not the sharpest personality, and I'm probably serious-minded compared to most people. My desires haven't changed since the beginning, but within that I try changing the equation, or the answer's determined but the math doesn't work out, or I get a clean equation but no answer comes—I keep repeating that. Just wanting to write good songs, wanting to do good lives, wanting to try doing a presentation at a bigger place—utterly ordinary superhuman stuff, always.
 
-**Q: It seems like being genuinely human is a shared trait between you two.**
+**Q: There's a feeling that taking being human seriously is a common point for both of you.**
 
-Chiaki: Isn't everyone?
+Senshi: Isn't that true for everyone?
 
-Akatsuki: Is that so?
+Akatsuki: Is it?
 
-Chiaki: People called geniuses might be different. Oh, but one thing that's changed recently—I stopped looking at the internet.
+Senshi: People called geniuses might be different. Oh, something that's changed recently—I stopped looking at the internet.
 
-**Q: Like checking comments about yourself?**
+**Q: Like checking social media about yourself?**
 
-Chiaki: Yeah, I realized SNS just doesn't suit me. Even if I try not to be influenced by different opinions, I definitely get influenced by some of it, so I barely look anymore now. I'm just trying to enjoy it for myself. Unnecessary information flows in through recommendation sections and AI analysis too, so it's noisy. Living through the transition from Heisei to Reiwa's difficult music industry, I'm swept along where I get swept along, but I'm standing firm where I don't want to be swept along. I'm not sure if I'm actually standing firm though.
+Senshi: Yeah, I realized social media really just isn't for me. Even when I try not to be influenced by all kinds of opinions, there's definitely parts where I get influenced, so I barely look anymore. I'm thinking of just enjoying it myself. Unnecessary information flows in through recommendation columns and AI analysis anyway, which is annoying. Living in this difficult music industry from the Heisei era into the Reiwa era, I go with the flow where I go with it, but where I don't want to go with it, I plant my feet firmly. Though I'm not sure if I'm succeeding.
 
-Akatsuki: I'm more of a person who looks at SNS, but the thing is, I don't listen to people (laughs). The balance between being honest and being stubborn hasn't changed since way back, so I think I have a filter where I quickly check things I think are cool and just let things pass that I don't quite get. But regarding what Chiaki said about "knowing where to stand firm and where to be swept along," I don't think I've reached that level yet. I'm probably still pretty vague about it and maybe haven't even gotten to the point of worrying about it.
+Akatsuki: I'm probably someone who looks at social media, but the thing is, people's words just don't stick with me (laughs). The balance between being honest and being stubborn hasn't changed since way back, so I think I have a filter where I look at things and go "that's nice" and check it out, or if I don't get it, I just pass by. But about what Senshi said—"where to plant your feet and where to flow"—I feel like I haven't reached that point yet. I'm still rougher than that, maybe not even worried enough to get there.
 
-**Q: So, tell us about expectations for the actual event day. With bands this close in relationship gathering, what does Akatsuki want to show as Arlequin?**
+**Q: So, let's hear about your thoughts going into the event day. Bands with very deep relationships have gathered, including DEZERT. What kind of Arルカン do you want to show?**
 
-Akatsuki: I want to do a live where Chiaki can really feel that "don't you have more to say?" kind of thing from <VISUAL SCARLET>. I want to reach a level where I can convey my own message. Honestly, I think the sold-out tickets are just because of the bands performing. Even accounting for the relationship with us being part of it, that's probably the main factor, but I have no intention of just accepting what's been given to us. Even toward DEZERT, it might sound grandiose, but I want to return something to you guys before I die. Selfishly. Rather than something specific, I want us to do what we need to do and become the kind of presence that can create a cool event standing shoulder to shoulder again. I've decided that's what we'll be, so I want to show both what we can show that day and the future we're seeking after. The other bands too—some give words up close, some watch from a distance, some speak through their backs, they've given us various things at different timings. I want to show that we've received those things and we're standing here now with our chests out, and Arlequin is a band doing that properly. Of course, for the fans who chose this day and this place too.
+Akatsuki: There's a feeling that I want to create a live where Senshi can really sense that "you've got more to say, right?" thing he mentioned at ＜VISUAL SCARLET＞. I want to get to a level where I can convey my own message. If I'm being honest, the fact that tickets sold out immediately is only because of the power of the bands performing. Even factoring in that people are coming because of our relationships, that's still huge. But I have no intention of just receiving what's been given to me and leaving it at that. Even toward DEZERT, it might sound a bit dramatic, but I want to return something from me before I die. Selfishly. It's not anything specific—it's more that I want to be the kind of presence where we all do what we need to do and can create interesting events standing side by side again. All the other bands have only been called by people who've given us things in various ways at various times—some have offered words up close, some have watched from a distance, some have spoken through their backs. I want to show that we're now standing here with our chests out, having received those things. Of course, also for the fans who chose this day and this place.
 
-*The translation stops here. The full interview continues at the source below.*
+**Q: So it's less about bands clashing fiercely, and more about showing the current Arルカン to members you want to witness it?**
+
+Akatsuki: Everyone will obviously do good lives anyway—that's already established with this lineup. Whether it clashes, I'm not sure, but I think it becomes a multiplication. Some people might feel like the performers at recent events are similar, but as the organizer, there's definitely an intent that it has to be this way. So I want it to come across clearly that that's why this lineup is here.
+
+Senshi: Since I'm on the guest side, I don't have heavy feelings about it. As long as there's fun encounters including the audience, and it becomes a day where we can make good music, that would be nice. Akatsuki said he wanted to return something to DEZERT, but I don't feel like I've given anything at all, so it's a strange feeling. Is it something physical? Like lending a hand when things get rough (laughs)?
+
+Akatsuki: (Laughs).
+
+Senshi: I'm not sure specifically, but I think that way too, and having people you can think that way about is one of the meanings to living a life. I'm happy to be told that, I want to work hard to be thought of that way going forward, and I want to cooperate. I think that's what a band share is. Music played by men in their thirties who've been at this over ten years—there's nothing else it can be. When we were in our early twenties, maybe clashing was the better way to communicate... no wait, we're still clashing now, but doesn't the word "clashing" sound cheap? (laughs).
+
+Akatsuki: Hahahaha!
+
+Senshi: Since we're sharing a bill, at least there's something there, but doesn't "clashing" seem uncool? (laughs). If "clashing" expresses that fun music happens and something occurs through it, then I think that's really good. What'll happen is unknown, which is different from a one-man, so I'm looking forward to it, practicing properly, and planning to take it on.
+
+**Q: As someone who gave feedback at ＜VISUAL SCARLET＞, is there something you're expecting?**
+
+Senshi: Nah nah, what I said back then was "if I were Arルカン's manager" (laughs). I can't talk down from a friend's perspective. If I were a manager, I'd think "even if you don't mean it, you should say something here," but that's the level of how light-hearted I was being. As a bandmate, you can just communicate through your songs.
+
+Akatsuki: I see (laughs). I'll be sure to be a proper human too!
+
+**Q: Finally, if there's any request like "I want you to play this song"?**
+
+Senshi: Nothing particular from me. Whether it's new or old songs, it's Arルカン's music, so feel free to play what you want.
+
+Akatsuki: Then I want you to play "神経と重力" (laughs). I love that one.
+
+Senshi: Got it!
+
+Interview and text by Goto Hiroko
+
+＜Arルカン Presents「束の世界-SONOSEKAI-2026」＞
+March 1st (Sunday) EX THEATER ROPPONGI
+Doors 14:30 / Start 15:30
+
+・Performers
+Arルカン / MUCC / キズ / DEZERT / 甘い暴力
+
+・Tickets
+SOLD OUT
 
 ---
 

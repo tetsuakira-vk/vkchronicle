@@ -13,213 +13,278 @@ source_name: "thefirsttimes.jp"
 
 # FLOW 20th Anniversary Interview
 
-FLOW's journey began with the massive indie hit "贈る言葉" in 2003 and their major label debut track "Blaster," and has now reached its 20th anniversary milestone. The band has evolved from mischievous mixture rockers into clever, versatile pop/rock musicians—rising to prominence in the anime song world, touring repeatedly across North America, South America, and Asia, establishing their unique presence. Their latest album *Voy☆☆☆* stands as both a culmination of this dramatic journey and a starting point for the next chapter. Let's hear from all five members as they look beyond their 20th anniversary.
+FLOW's journey began with the massive indie hit "贈る言葉" in 2003 and their major debut track "ブラスター," and has now reached its 20th anniversary milestone. Having evolved from a rowdy mixture band into a clever, versatile pop/rock band, they've made their mark in the anime music world, undertaken repeated overseas tours across North America, South America, and Asia, and established a truly unique presence. Their latest album 『Voy☆☆☆』 represents both a culmination of their journey and a starting point for new adventures. Let's hear from all five members as FLOW moves beyond their 20th anniversary.
+
+## CONTENTS
+
+- An album that perfectly captures everything unexpected that happened over these 20 years
+- We've made albums with various concepts, but this one is the most varied yet
+- Guys who absolutely don't get girls, getting hyped with the girls
+- (With Tetsuya Takeda) I met him about 20 years ago, and this shoot was our second meeting
+- Looking back, it felt like we were in COVID times. We couldn't do live shows, our activities came to a halt
+- For FLOW, our encounter with anime was absolutely massive and inseparable from who we are
 
 ---
 
-## "Things happened over these 20 years that we never imagined. It's an album that properly brings all of that together"
+**Q: The 20th anniversary album's theme is journey, world, and voyage. It feels perfect for FLOW.**
 
-**Q: The 20th anniversary album's theme is journey, world, and voyage. It really suits FLOW.**
+**TAKE:** Over these 20 years, we've been sailing in the ship called FLOW. Sometimes new members would board, sometimes we'd reach overseas destinations, and with the aim of eventually conquering all five continents, we decided to go with this theme.
 
-**TAKE:** We've been sailing on the FLOW ship for 20 years, and new crewmates have joined us along the way, we've reached overseas, and now we're aiming to conquer all five continents. That's why we decided on this theme.
+**KEIGO:** "Voy" is Spanish for "I'm going." It means "this isn't the end, but we're heading even further." Since COVID is winding down and there's a new beginning atmosphere among us, we put that spirit into the title. Also, if you put "age" where the "☆☆☆" is, it becomes 『Voyage』—literally the album's theme of "journey." Just "age" alone represents the 20 years we've lived and the time ahead of us. Plus, the sound of "Voy" resembles the "Oi! Oi!" that everyone shouts in live houses. Right now, voice participation has been permitted again on our tour, so there's also the meaning of everyone's voices coming back to us. It's a title packed with multiple meanings.
 
-**KEIGO:** "Voy" is Spanish for "let's go" or "I'm heading out." It represents the idea that this isn't the end—there's more ahead. As COVID is clearing up, we all felt this new beginning vibe, so we wanted to capture that "let's go" spirit. Also, if you put "age" in the ★★★ spaces, it becomes "Voyage," which is exactly our album's theme. And "age" itself represents both 20 years and the time yet to come. Plus, "Voy" has a sound similar to what everyone yells at live venues—"Oi! Oi!" Just recently, we've been able to bring back live vocals at our tours, so there's that connection too. It's a title packed with different meanings.
+**Q: The album has 20 tracks, and with bonus tracks it's 21—I was kind of nervous before listening. But it's right around 60 minutes total, so it doesn't feel excessive.**
 
-**Q: Twenty songs total, 21 with the bonus track. I was honestly nervous before listening, but it's exactly 60 minutes—not overly long.**
-
-**TAKE:** We wanted everything to fit on one CD. In the streaming era, we really thought about what it means to package something physically as a CD. We wanted the experience of listening through the entire album to feel like traveling across all five continents—like the flow of the songs gives it meaning. It starts from Oceania.
+**TAKE:** We wanted to keep it to a single CD's worth of content. In the streaming era, we really thought about what it means to package something on CD. We wanted it to feel like a world tour across five continents when listening to it from start to finish—the flow matters. It starts with Oceania.
 
 **Q: That's the first track, the instrumental "Terminal 1"?**
 
-**TAKE:** It's a fusion of German metal and Japanese shamisen. I asked GOT'S to make it with a German metal style.
+**TAKE:** It's a fusion of German metal and Japanese shamisen. I asked GOT'S to make it in the style of German metal.
 
-**GOT'S:** I love German metal. TAKE reworked the guitar phrases into shamisen, and he put it together really well.
+**GOT'S:** I really like German metal. TAKE did a great job converting the guitar phrases to shamisen and tying it all together.
 
-## "We've made albums with all kinds of concepts, but this one has the most variety"
+---
 
-**Q: The five instrumentals from "Terminal 1" to "Terminal 5" really become the key to the album. The music progresses with these sounds symbolizing all five continents scattered throughout.**
+## We've made albums with various concepts, but this one is the most varied yet
 
-**TAKE:** It's like hopping from port to port, airport to airport on a journey. The South American section has bossa nova, Africa has Egyptian-style sounds—it's a world tour you can enjoy through music.
+**Q: So "Terminal 1" through "Terminal 5"—these five instrumental tracks are the album's key, right? They're like symbols of the five continents, and the music progresses through them.**
 
-**KEIGO:** Including the goal of conquering all five continents, I think all the meaning of these 20 years is right here. When we debuted 20 years ago, we never imagined we'd be doing live shows overseas. Things happened over these 20 years that we never imagined. It's an album that properly brings all of that together.
+**TAKE:** It's like hopping from port to port, from airport to airport on a journey. South America has bossa nova, Africa has Egyptian-flavored music—it's like a world tour you can enjoy through sound.
 
-**TAKE:** For casual listeners, there are songs from *Code Geass*, the *Naruto* series' *Boruto*, a collaboration with Afterglow from *BanG Dream!*, an anime pachinko song from *Eureka Seven*—lots of variety. Anime fans should be satisfied with this album too. And for people from Saitama Prefecture, there's even a song from NACK5's winter station campaign.
+**KEIGO:** Including our goal of reaching all five continents, I think all the meaning of these 20 years is contained here. When we debuted 20 years ago, we never imagined we'd be able to do live shows overseas. So many unthinkable things happened over these 20 years, and I think this album properly captures all of that.
 
-**KOHSHI:** That's such a narrow audience (laughs). Just for Saitama residents.
+**TAKE:** For casual listeners, there are songs like the ones from 『Code Geass』, 『BORUTO-ボルト-』 from the 『NARUTO』 series, our collab with Afterglow from 『BanG Dream!』, the パチスロ track from 『Eureka Seven』—there's all kinds of stuff. It's an album that'll satisfy anime fans. There's even a song from NACK5's winter station campaign for Saitama Prefecture.
 
-**IWASAKI:** We've made albums with all kinds of concepts, but this one has the most variety. In a good way, the three years of COVID became nourishment—it became part of us. Our approach to music changed so much over those three years. Because of that, we were able to come this far, and we could see the next version of ourselves.
+**KOHSHI:** That's incredibly narrow (laughs). Just for Saitama residents.
 
-**GOT'S:** There are songs related to countries we've actually visited, and songs imagining places we haven't been yet. I thought, "Wow, we've become a band that can make an album like this." I want to visit the countries we haven't been to yet and complete this album.
+**IWASAKI:** We've made albums with various concepts over the years, but this one is by far the most varied. In a good way, the three years of COVID became fertilizer for us, became something we absorbed. Our relationship with music changed so much during those three years. That's what allowed us to get here, and it's also where we can see the next version of ourselves.
 
-**Q: So Africa and Oceania are the remaining continents?**
+**GOT'S:** There are songs related to countries we've actually visited, and songs imagining places we haven't been yet. I realized, "Oh, we can make albums like this now." I want to visit the countries we haven't been to yet and complete this album.
 
-**GOT'S:** Yeah. Since we made this, we definitely want to aim for that.
+**Q: So you're missing Africa and Oceania?**
 
-## "Absolute losers hanging out and having fun with girls"
+**GOT'S:** Exactly. Now that we've made this, we want to aim for those.
 
-**Q: And the real highlight is the "贈る言葉" 20th anniversary version on the bonus track. It's the first re-recording in 20 years, and the music video with Takeda Tetsuya is amazing.**
+---
 
-**IWASAKI:** Facing this song again, I realized that without it, nothing would have started. For a while after the original release, I carried it like a cross. But we got past that, and now we can wield it as a weapon. I think time helped us digest that. We kept the original energy but brought our current skill level, so it's a more refined, solid performance of "贈る言葉."
+## Guys who absolutely don't get girls, getting hyped with the girls
 
-**GOT'S:** The raw, youthful performance back then had its own charm, right? When we were re-recording, we kept that original vibe but made sure we could show what we've gained over 20 years.
+**Q: And the real highlight is the bonus track—the 20th anniversary version of "贈る言葉." It's been 20 years since the original recording, and the music video with Tetsuya Takeda is incredible.**
 
-**KEIGO:** In the new music video though, there's a scene where Takeda Tetsuya and I are watching the original MV together. Looking back at it now... it's pretty rough (laughs).
+**IWASAKI:** Facing this song again, I realized that nothing would have happened without it. For a while after the original release, it felt like a burden we had to carry. But having overcome that and now being able to wield it as a weapon—I think those 20 years really helped us digest that. We kept the original energy but approached it with our current skills, so it's a version of "贈る言葉" that sounds tighter, more refined than before.
 
-**IWASAKI:** There might be compliance issues with it by today's standards (laughs).
+**GOT'S:** You know, the inexperienced playing back then was good in its own way too. When we re-recorded it, we tried to capture that youthful energy while also showing what we've gained in 20 years.
 
-**KOHSHI:** Absolute losers hanging out and having fun with girls. That's why it's so flaky. You can tell these guys don't pull in the ladies.
+**KEIGO:** But in the new music video, there's a scene where Takeda watches the original MV with us, and man (laughs)—it's pretty rough when you see it again.
 
-**TAKE:** The very first shot of our first-ever MV is us getting in a bath with girls in bikinis.
+**IWASAKI:** Yeah, I think there might be compliance issues if we made something like that now (laughs).
 
-**IWASAKI:** Someone told us to bring swimwear, and we were like, "Why?" (laughs).
+**KOHSHI:** It's these guys who absolutely don't get girls, getting hyped with the girls. That's why it feels so flaky. You can just tell these guys don't get girls.
 
-**Q: (laughs) No other band like that exists.**
+**TAKE:** Our first music video ever, and the very first shot is us getting in a bath with girls in swimsuits.
 
-**TAKE:** It was supposed to be a graduation party. After graduation, at night, with no teachers or parents around—just friends having fun together. That's what we were going for with the concept. But then why do bikini-clad girls show up? (laughs)
+**IWASAKI:** Someone told us to bring swim trunks, and we were like, "What for?" (laughs)
 
-**IWASAKI:** The director was pretty bold about it. Takeuchi Tetsuro.
+**Q: That's... not a thing any other band would do (laughs).**
 
-**TAKE:** That MV taught us what a music video could be. In "贈る言葉," there's a scene where IWASAKI's playing drums and someone's feeding him marshmallows. Then in the next song "Melos," there's the Marshmallow Cheer Dancers. (laughs)
+**TAKE:** It's supposed to be a graduation party, you know? After graduation day, at night when there are no teachers or parents around—it's a scene of friends just having fun together. That's what the arrangement was supposed to capture. But why swimsuit-wearing girls show up (laughs)...
 
-**KEIGO:** Who's supposed to make that connection? (laughs)
+**IWASAKI:** The director was a real bold guy. Tetsuro Takeuchi.
 
-**Q: That's perfect. But I do wonder—if you'd kept that wild style going, where would FLOW be today?**
+**TAKE:** That's where I got my idea of what a music video should be. In "贈る言葉," there's a scene where Iwasaki's playing drums and someone's feeding him marshmallows. Then in the next track "メロス," marshmallow cheerleaders show up.
+
+**KEIGO:** Who was supposed to understand that connection? (laughs)
+
+**Q: It's the best. But honestly, if FLOW had kept that rowdy style going, where would you be now?**
 
 **KOHSHI:** We'd probably be gone (laughs).
 
-**TAKE:** We'd have become real punk. Out of touch with the times, and constantly running into compliance issues.
+**TAKE:** We'd have become real punk. Out of step with the times, constantly running into compliance issues.
 
-**KOHSHI:** Our spirit isn't even punk to begin with. It wouldn't work.
+**KOHSHI:** We weren't even genuinely punk in spirit anyway. It would've been too forced.
 
-**KEIGO:** We probably would've crashed hard and burned out.
+**KEIGO:** We'd have just crashed and burned.
 
-**Q: From the moment you chose "贈る言葉," you were already heading in a different direction from real punk.**
+**Q: Though really, from the moment you chose "贈る言葉," you were already heading in a different direction from real punk.**
 
-**GOT'S:** Back then, we didn't know how to get people to come to our shows. We kept inviting only our friends, so we kept thinking, "How do we get more people?" and that's what led us to "贈る言葉." It felt like, if we don't hit a home run with this, there's no next time. We were fighting for our lives. And it ended up being a massive home run—way more impact than we expected.
+**GOT'S:** Back then, we had no idea how to get an audience. We kept inviting just our friends, and we were like, "How do we get more people?" We thought and thought, and "贈る言葉" was what we came up with. It felt like, "If we don't hit a home run with this, we're done." It was all or nothing. And then it turned into this huge home run—way more impact than we expected.
 
-**TAKE:** Around 370,000 copies, I think? The timing helped too.
+**TAKE:** It sold about 370,000 copies, I think. The timing helped, of course.
 
-**GOT'S:** We got it used as the ending for *CDTV (Count Down TV)*, and that shocked us. Then a week later, "Your Mステ (Music Station) appearance is confirmed!" So... we basically became famous suddenly without really having the skills for it. We still didn't know how to put on a proper live show. We were desperate. But we could only do what we could do, you know?
+**GOT'S:** They used it for 『CDTV』's ending, which already shocked us, and then a week later we're told, "Mステ is confirmed." So yeah, we suddenly got famous without really having the skills for it. We didn't really understand how to present ourselves on stage either—we were just desperately trying. But we did what we could do.
 
-## "We met Takeda Tetsuya about 20 years ago, and this was our second time meeting—and it was during the actual shoot"
+---
 
-**Q: So Takeda, Kinpachi Sensei, was really your benefactor.**
+## (With Tetsuya Takeda) I met him about 20 years ago, and this shoot was our second meeting
 
-**KOHSHI:** We got to repay that debt with the new music video.
+**Q: In that sense, Takeda and Kinpachi Sensei are real benefactors to you.**
 
-**GOT'S:** We met him about 20 years ago, and this was our second time meeting—and it happened to be during the actual shoot. We were sitting in the classroom, waiting for Takeda to come in.
+**KOHSHI:** That's exactly why we got to thank him in the new music video.
 
-**KEIGO:** We wanted it to feel like a documentary.
+**GOT'S:** I'd met him about 20 years ago, and this video shoot was our second meeting ever, and it was the actual filming. We're sitting in a classroom waiting for Takeda to come in.
 
-**TAKE:** We only had the story element of presenting him with a commendation, everything else happened naturally on the spot. The tension was incredible.
+**KEIGO:** We wanted to shoot it documentary-style.
 
-**IWASAKI:** When Takeda first started reading the commendation to TAKE, I just felt this rush—goosebumps all over. And then I was nervous the whole time.
+**GOT'S:** We only had the story decided—handing over a commendation—and everything else happened on the spot. The tension was incredible.
 
-**Q: "We'd like to give you a diligence award and a perfect attendance award." It was such beautiful parting words from Takeda to FLOW, perfect for your 20th anniversary.**
+**IWASAKI:** At first, when Takeda was reading it to TAKE, I just went "wow"—I got goosebumps, and then I was just anxious the whole time.
 
-**TAKE:** All of this—every bit of it—is history we wouldn't have experienced without the FLOW ship. And 20 years later, here we are, and we can still see what's ahead. That's incredibly fortunate.
+**Q: You deserve an effort award and perfect attendance award from him. It was such perfect words from Takeda for FLOW's 20th anniversary.**
 
-**Q: I'm sure you get asked this all the time, but what's the secret to keeping a band going for so long?**
+**TAKE:** None of this would have been possible without the ship called FLOW. For it to carry us here after 20 years, and for us to still be able to see what's ahead—that's incredibly fortunate.
 
-**TAKE:** It's "continuing to do new things," I think. Taking on things we haven't done yet with a sense of freshness.
+**Q: I'm sure you get asked this often: what's the secret to keeping a band going for so long?**
 
-**KOHSHI:** From the start, we've been doing things we love for these 20 years. As long as we don't start hating it, we can keep going. And being the five of us making music together just feels the best. It's obvious, but that's why we've lasted.
+**TAKE:** It's gotta be "continuously doing new things." Approaching things we haven't done yet with fresh eyes.
 
-**KEIGO:** In the beginning, I was so caught up in the moment-to-moment stuff that I didn't understand anything. When we suddenly got famous with "贈る言葉," I didn't even know what I was capable of. My role in the band, what I could contribute—that all became clear over time, through experience. Within these five people, when I realize someone else can do what I can't, that becomes respect. Gradually, we've formed a proper pentagon, shaped by experience. I really feel that.
+**KOHSHI:** From the start, we've been lucky enough to do things we love for these 20 years. As long as we don't come to hate it, we can keep going. Plus, making music with these five specific people just feels the best. It's obvious, but that's probably why we've lasted this long.
 
-**GOT'S:** [continuing] Yeah.
+**KEIGO:** Early on, we were so focused on what was right in front of us, we didn't know left from right. We didn't even understand what we were capable of. After "贈る言葉" suddenly made us famous, it was like... I couldn't even figure out my own role in the band, you know? What could I actually contribute? I think that became clear over time, through experience. I realized what I can't do, others can do. That turned into respect, and gradually we became a proper pentagon—five-sided figure—shaped by experience. I really feel like that's how we were built.
 
-## "Looking back, it felt like the COVID period. No live shows, activities stopped..."
+**Q: By the way, what was the hardest time for FLOW?**
 
-**Q: Speaking of which, what was the hardest time?**
+**KOHSHI:** The hardest was when KEIGO had that accident (December 2005, car accident resulting in injury). That was our first real setback, and I never forgot it.
 
-**KOHSHI:** The hardest was when KEIGO had an accident (December 2005, rear-end collision injury). It was our first real setback. I haven't forgotten that.
+**TAKE:** Looking back, COVID times were pretty tough. We couldn't do live shows, our activities came to a halt.
 
-**TAKE:** Looking back, it felt like the COVID period. No live shows, activities completely stopped.
+**KEIGO:** Yeah, that's true. I think everyone was lost back then.
 
-**KEIGO:** Yeah, it was. Everyone was lost back then.
+**GOT'S:** I wonder why. It would've been fine if we'd just thought, "Let's take a little break."
 
-**GOT'S:** I wonder why. We could've just taken a little break, you know?
+**KOHSHI:** But it got super serious.
 
-**KOHSHI:** It became way too serious.
+**IWASAKI:** We'd been running non-stop. We were in the middle of a tour.
 
-**IWASAKI:** Because we'd been running non-stop. We were in the middle of a tour.
+**KEIGO:** We had to cancel the semi-finals and finals. I just felt an overwhelming sense of guilt.
 
-**KEIGO:** We had to cancel the semifinal and final shows. I just had this overwhelming sense of guilt.
+**KOHSHI:** I mean, I'm the one who got hit, so I shouldn't feel guilty or anything.
 
-**KOHSHI:** It's not my problem—you're the one who got hurt (laughs).
+**KEIGO:** Yeah, but it was my injury that was the reason. That's all I felt at the time.
 
-**KEIGO:** Right, but the reason was my injury. That's all I felt at that time.
+**TAKE:** And then GOT'S was the first to visit me in the hospital. Alone.
 
-**IWASAKI:** [continuing]
+**KEIGO:** He got the date wrong. "It's tomorrow," he said (laughs).
 
-**TAKE:** GOT'S was the first one to go visit me, actually.
+**GOT'S:** We'd decided that all four of us should go together so we wouldn't be a burden, and I was waiting... but nobody showed up. So I figured I'd just go alone. He had this really nice hospital room, and I was like, "Oh, you got a nice place here."
 
-**KEIGO:** Alone.
+**KEIGO:** What did you come for? (laughs) Then he's like, "Oh, I got the date wrong. I'm heading out."
 
-**GOT'S:** I got the date wrong. "It's tomorrow," right? (laughs)
+**GOT'S:** And then I didn't go the next day either.
 
-**TAKE:** We were thinking the four of us should go together so it wouldn't be a burden, and he's waiting... like, "Man, nobody's coming."
+**IWASAKI:** Wait, you guys were supposed to all go together!
 
-**GOT'S:** So I just went by myself. Pretty fancy hospital room too. "Nice place you got here."
+**TAKE:** I still can't believe this band lasted 20 years after that (laughs).
 
-**KEIGO:** What are you doing here? (laughs) Then he's like, "Oops, wrong day. I'm out."
+**Q: That's so like GOT'S. But maybe having one person like that is part of the reason the band survived. You don't really carry a lot of regrets or worries, do you?**
 
-**GOT'S:** And then I didn't show up the next day either (the actual planned visit day).
-
-**IWASAKI:** Wait, we were all supposed to go!
-
-**TAKE:** It's crazy we made it 20 years with stuff like this (laughs).
-
-**Q: That's so GOT'S (laughs). But maybe having someone like that in the band is actually the secret to longevity. You don't really hang onto setbacks or worries, do you?**
-
-**GOT'S:** Not at all. I'm always "it'll work out somehow" type. That's how I've lived my whole life. For the band to keep going, as long as I'm not dealing with something I hate, I'm fine.
+**GOT'S:** Nope. I'm always in "it'll work out somehow" mode. That's how I've lived my whole life. The band keeps going because, as long as I don't hate it, it's all good.
 
 **TAKE:** The only reason he'd ever quit is...
 
-**GOT'S:** Bungee jumping and haunted houses. Those are my top two hate-list items. If either of those became part of my job, I'd quit.
+**GOT'S:** Bungee jumping and haunted houses. Those are my top two hated things. If the band made me do those as work, I'd quit.
 
-**TAKE:** 20 years of band history losing to a haunted house (laughs).
+**TAKE:** So 20 years of band activity would lose to a haunted house (laughs).
 
-**GOT'S:** As long as that doesn't happen, I'm good. Actually, I wonder how rough things must be for people who quit over other stuff.
+**GOT'S:** As long as that doesn't happen, I'm good. Actually, I wonder how much people who quit bands must be suffering. What kind of hard things are they going through?
 
-**Q: Like musical differences or personality clashes?**
+**Q: Right, like musical differences, personality conflicts...**
 
-**GOT'S:** There must be some serious stuff involved, but I honestly don't get it.
+**GOT'S:** It must be something serious, but honestly, I don't really get it.
 
-**Q: Please keep going for a long time. As long as IWASAKI can keep drumming.**
+**Q: Best of luck going forward—as long as Iwasaki can keep drumming.**
 
-**IWASAKI:** Health first. As long as my body can move, I'll take care of it and keep doing this. I know at our age, we probably can't keep doing things the exact same way, but we're figuring out how to compensate elsewhere. I'm having fun drumming right now.
+**IWASAKI:** Health is priority number one. As long as my body can move, I'll keep taking care of myself and giving my all. I know I probably can't do things exactly the same as we age, but I'm already plotting ways to compensate. Right now, I'm just enjoying playing.
 
-**GOT'S:** Should we call it when the people around us say so? Like, "IWASAKI, thanks for everything"?
+**GOT'S:** So when should we cut him loose? Like, "Iwasaki, thanks for your hard work"?
 
-**Q: Huh? What are you talking about? (laughs)**
+**Q: What are you saying? (laughs)**
 
-**KEIGO:** You're not trying to break up the band, are you? (laughs)
+**KEIGO:** Are you trying to break up the band? (laughs)
 
-**TAKE:** But technology's evolving. You could become Mecha-IWASAKI. *Drrrrrrr!*
+**TAKE:** But you know, technology's evolving. We could make Mecha-Iwasaki. Drrrrrr! (makes mechanical sound)
 
-**IWASAKI:** Just my feet becoming mechanical.
+**IWASAKI:** Just my feet would be mechanical.
 
-**KOHSHI:** You wouldn't even be human anymore (laughs).
+**KOHSHI:** He wouldn't even be human anymore (laughs).
 
-**IWASAKI:** I saw a tweet from a drummer in another band yesterday about how someone said Lars from Metallica isn't a good drummer, but his existence is what matters. Without Lars, it's not Metallica. That's the real importance. Maybe it's like that with us—the five of us coming together as FLOW is what matters.
+**IWASAKI:** I saw on some drummer's Twitter yesterday—there's this person who says Lars Ulrich's drumming isn't good, but the point is his existence. Without Lars, Metallica isn't Metallica. That's what matters. Maybe that's the value we need to have—five people coming together as FLOW is what's important.
 
-**Q: That's really it. Seriously.**
+**Q: You're absolutely right. Seriously.**
 
-**TAKE:** I actually thought about this when we went overseas recently. We were talking about how, in a lot of bands, the vocalist stands out front visually, but someone said "with FLOW, all five members stand side-by-side." We hear that in Japan too—it's not like anyone's standing out. It's all five of us being FLOW, so it looks balanced. People overseas say the same thing. Maybe it was Mexico?
+**TAKE:** Actually, we went overseas recently and this came up again. Someone told us, "A lot of bands have the vocalist standing out way in front, but with FLOW, all five members stand side by side." We hear that a lot in Japan too. It's not like anyone's standing out—it's five people making FLOW, so the balance looks good. People overseas think that way too. It was Mexico, I think.
 
-**IWASAKI:** Yeah, they did.
+**IWASAKI:** Yeah, they said that.
 
-**TAKE:** I think that balance between the five of us is reflected in things like that.
+**TAKE:** I think that five-person balance shows up in all sorts of ways.
 
-## "Our encounter with anime is something we can't cut away from FLOW—it's been huge"
+---
 
-**Q: That's the conclusion for these 20 years. So, the album release tour is already underway. The final show is May 11th at Ebisu LIQUIDROOM in Tokyo. And in July, there's a huge live event worthy of the 20th anniversary.**
+## For FLOW, our encounter with anime was absolutely massive and inseparable from who we are
 
-**KEIGO:** It's the biggest place we've ever done, and it's going to be a festival. Our encounter with anime is something we can't cut away from FLOW—it's been huge. We're grateful to every single work, and everyone can enjoy it. Whether people discovered FLOW through anime or through our live shows, these anime songs are also live songs.
+**Q: There we have it—the conclusion of 20 years. The album release tour is already underway, with the final show on May 11th at LIQUIDROOM in Ebisu, Tokyo. Then on July 1st, there's a major live event fitting for a 20th anniversary: at Makuhari Messe International Exhibition Hall, you've got a live with a setlist restricted to anime songs.**
 
-*The translation stops here. The full interview continues at the source below.*
+**KEIGO:** It's the biggest venue we've ever done, so it'll be a real festival atmosphere. For FLOW, our encounter with anime was absolutely massive and inseparable from who we are, so there's gratitude for each individual work. I think everyone can enjoy it. Whether people found FLOW through anime or through live shows before that—anime songs are also live songs, you know? An anime-focused festival seems fitting for a 20th anniversary, so we want to have a celebration with everyone.
+
+**Q: I'm really looking forward to it. And I'm guessing the 20th anniversary celebrations don't end there, right?**
+
+**TAKE:** This year is our 20th anniversary year. The peak of that is the 'Anime-Focused Festival,' and the 20th anniversary year continues through July of next year, so we're planning all kinds of things.
+
+**Q: There's more to come.**
+
+**TAKE:** Yes. We've actually got some firsts planned for FLOW...
+
+But I'm told not to say anything yet (laughs).
+
+**Q: I could see the SACRA MUSIC staff giving you a look just now (laughs). FLOW's 20th anniversary just keeps going. We can't wait.**
+
+**TAKE:** We'll keep doing new things so people don't get bored. Please look forward to it.
+
+---
+
+INTERVIEW & TEXT BY 英夫 Miyamoto
+PHOTO BY 祐希 Ohashi
+
+---
+
+## Release Information
+
+February 22, 2023 ON SALE
+
+**ALBUM『Voy☆☆☆』**
+
+Limited First Edition
+
+Regular Edition
+
+---
+
+## Live Information
+
+**『FLOW 20th ANNIVERSARY LIVE TOUR 2023 "Voy☆☆☆"』**
+
+- 4/1 (Sat) DRUM LOGOS (Fukuoka)
+- 4/2 (Sun) nanba hatch (Osaka)
+- 4/14 (Fri) Matsusaka M'AXA (Mie)
+- 4/21 (Fri) Kobe VARIT. (Hyogo)
+- 4/22 (Sat) Matsue AZTiC canova (Shimane)
+- 4/26 (Wed) Hamamatsu Madoowaku (Shizuoka)
+- 4/30 (Sun) HEAVEN'S ROCK Saitama Shintoshin VJ-3 (Saitama)
+- 5/4 (Thu, National Holiday) PENNY LANE 24 (Hokkaido)
+- 5/11 (Thu) Ebisu LIQUIDROOM (Tokyo)
+
+**『FLOW 20th ANNIVERSARY SPECIAL LIVE 2023 ～Anime-Focused Festival～』**
+
+- 7/1 (Sat) Makuhari Messe International Exhibition Hall
+
+---
+
+## Profile
+
+**FLOW**
+
+A five-member mixture rock band consisting of KOHSHI (Vo), KEIGO (Vo), TAKE (Gu), GOT'S (Ba), and IWASAKI (Dr). Made their major debut in 2003 with the single "ブラスター." They're particularly known for their compatibility with anime works, having created opening themes including "GO!!!" for 『NARUTO-ナルト-』 and "COLORS" for 『Code Geass』. They're also active on the international stage, with over 59 live performances across 19 countries. In August 2021, their track "Sign," the opening theme for 『NARUTO-ナルト-疾風伝』, surpassed 70 million streams on Spotify worldwide, with all their tracks combined exceeding 200 million streams.
+
+FLOW OFFICIAL SITE
+https://www.flow-official.jp
 
 ---
 

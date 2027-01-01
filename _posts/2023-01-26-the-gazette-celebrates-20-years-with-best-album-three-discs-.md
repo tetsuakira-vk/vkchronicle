@@ -11,197 +11,208 @@ source_name: "thefirsttimes.jp"
 
 ---
 
-# the GazettE – 20th Anniversary Best Album Interview
+# the GazettE 20th Anniversary Best Album Interview
 
-the GazettE has completed their 20th anniversary best album, *the GazettE 20TH ANNIVERSARY BEST ALBUM HETERODOXY-DIVIDED 3 CONCEPTS-*. This is a 3-disc set divided into three concepts: "SINGLES," "ABYSS," and "LUCY," containing a massive 47 tracks total. The track selections were made with live performances in mind, and the collection effectively conveys the three musical elements that form the core of the band's sound. In this interview, we spoke with all five members about the album's contents while reflecting on the band's 20-year history.
+the GazettE has completed their 20th anniversary best album『the GazettE 20TH ANNIVERSARY BEST ALBUM HETERODOXY-DIVIDED 3 CONCEPTS-』. This triple album release is divided into three concepts—"SINGLES," "ABYSS," and "LUCY"—and contains a massive 47 tracks. The songs, selected with live performances in mind, effectively convey the three musical elements the band encompasses, both clearly and intensely. Here, we spoke with all five members about the album's contents while reflecting on the band's 20-year history.
 
----
+CONTENTS
 
-## It's Significant That We've Kept Going for 20 Years Without Stopping
+Twenty years of non-stop activity is huge
+Back then, there were almost no bands dropping their tuning and creating heavy sounds like they do now
+We were incorporating and fusing things too. We were doing that kind of thing
+We were trial-and-error trying to figure out how to bring originality
+It's not training, but we had to be able to deliver consistent performances no matter the environment
+"ABYSS" (DISC 2) and "LUCY" (DISC 3) were selected with live performances in mind
+"SINGLES" was arranged to reach people unfamiliar with the GazettE
+Songs with a unique melodic quality that flows through Japanese sensibilities, and songs that work on top of that
+The three discs are balanced and presented like one complete live performance
 
-**Q: This 20th anniversary best album comes as a 3-disc set. Looking back on these 20 years, what impression do you have?**
+## Twenty Years of Non-Stop Activity Is Huge
 
-**Kai (Dr):** Well, reflecting on our activities, I think the fact that we've kept going for 20 years without stopping is really significant. I think it's something only these five could have done, and it's been a fulfilling 20 years. A relationship where you can say anything to each other is rarer than you'd think, and that applies to our work and songwriting too.
+**Q: This best album celebrates your 20th anniversary with a triple album format. Looking back on these 20 years, what impression do you have?**
 
-**Reita (Ba):** Yeah, I don't really have a strong sense that 20 years have passed, but before I knew it, 20 years were gone. Looking back, it's been quite a journey. Especially when we did those long tours—there were times we did 71-show tours, so you'd be counting down how many were left, and it felt like it would never end (laughs). But once it's over, it feels like it flew by.
+Kai: Well, reflecting on our activities, I think being able to keep going non-stop for 20 years is pretty significant. I believe it's something we could only do as these five people, and it's been a fulfilling 20 years. A relationship where you can say anything to each other is rare, and that applies to our work and creative process as well.
 
-**Rei (Gu):** Over these 20 years, we've had our ups and downs and learned a lot, growing as a band through our experiences. I think we've grown most through touring and live performances. We still consider ourselves a live band.
+REITA: Right. I don't really feel like we've been doing this for 20 years, but before I knew it, 20 years had passed. Looking back, it was quite a long journey. Especially when we were doing long tours… there was a time we did 71 shows on tour, so we had this sense of "how many more are left," and it felt like it would never end (laughs). But once it's over, it feels like it flew by.
 
-**Ruki (Vo):** We didn't really have the luxury of looking back while we were actively working, but lately with the best album and the 20th anniversary, we've found ourselves revisiting our roots and reassessing what we've done, then evolving into something new. In terms of actually feeling it, even though we've been doing this for 20 years in the band, I haven't really felt that length of time. Of course, 20 years is a long time, but it really does feel like we just blinked and got here.
+Rei: After 20 years with all its twists and turns, we've learned a lot and grown through experience. More than anything, I think we've grown through touring and live performances. Even now, we consider ourselves a live band.
 
----
+RUKI (Vo): While we were active, there wasn't much room to look back at the past, but recently with the best album and 20th anniversary, there are more opportunities to revisit our roots, reflect on what we've done, and evolve into something new. We've been doing this for 20 years as a band, but subjectively, I've never felt like it's been that long. The 20-year journey is obviously substantial, but it really feels like before you know it, you know?
 
-## Back Then, There Were Barely Any Bands Playing Heavy Music with Dropped Tuning Like We Do Now
+## Back Then, There Were Almost No Bands Dropping Tuning and Creating Heavy Sounds
 
-**Q: This is a basic question, but what kind of music did the GazettE want to make when you formed in 2002?**
+**Q: This is a basic question, but what kind of music did the GazettE want to create when you formed in 2002?**
 
-**Ruki:** Songs with enka-like melodies and aggressive, high-energy tracks. Most of those were intentionally created for battle-of-the-bands shows at live houses. Of course, there was the trend of the time too. But we had to beat whoever was popular at the live house—that was the initial direction. We were building our own weapons to stand out against different rival bands. Visually too. We always had to surpass whatever bands were popular at the live houses back then. Our motto was to make a lasting impact on everyone in that venue and carry it forward to the next show.
+RUKI: Songs with lyrical, enka-like melodies and aggressive, building-up tracks. I think a lot of those were intentionally created for doing live house shows with other bands. Of course, there was a zeitgeist element too. But we had to win against every other band we played with. We were building our weapons, so to speak. Appearance-wise too. Back then, we always had to surpass the popular bands at the live houses. The motto was to definitely make an impact on everyone in that venue and carry that momentum forward.
 
-**Rei:** There were a lot of skilled musicians around us, so we had to keep up. Since our playing wasn't that high-quality technically, we focused on raw energy and production.
+Rei: There were a lot of skilled musicians around us, so we wanted to keep up. Since our playing wasn't that high quality, we were thinking about how to approach it with energy and production value.
 
-**Reita:** Back then, there were basically no bands playing heavy music with dropped tuning like we do now.
+REITA: Back then, there were almost no bands dropping their tuning and creating heavy sounds like they do now.
 
-**Q: So in the early days, you just wanted to beat everyone else no matter what?**
+**Q: So during the early days, the feeling of not wanting to lose to anyone was the strongest?**
 
-**Ruki:** Yeah, it felt like we were in constant battle. Which is the natural mentality, of course.
+RUKI: Yeah, it really felt like we were in battle. That's naturally how it should be in principle.
 
-**Reita:** We were all about the raw energy (laughs).
+REITA: We just had raw momentum (laughs).
 
-**Ruki:** It wasn't really about making music together in harmony—we were kind of cutthroat about it. We were desperate, really. We'd even watch the other bands' soundchecks on the day and change our setlist accordingly.
+RUKI: Rather than everyone trying to get along, I guess you could say it was kind of ruthless, if I'm being blunt. We were just desperate. We'd even change our setlist on the spot after watching the other band's soundcheck.
 
 **Q: What about musical influences?**
 
-**Ruki:** I was mostly influenced by my older brother, so 1990s Visual Kei had a big impact. It was a genre I didn't know about before that. After that, I'd listen to Western music that members of bands I liked were into, and explore whatever they recommended to expand my musical horizons.
+RUKI: I was originally influenced by my older brother, so 90s Visual Kei had a major impact on me. Until then, I didn't know that genre existed. From there, I listened to Western music that members of bands I liked were listening to, and music they recommended, gradually broadening my musical horizons.
 
-**Rei:** We definitely received that influence.
+Rei: We were definitely influenced by that stuff.
 
-**Ruki:** I think everyone in this scene goes through that. After that, we started digging deep into single genres and exploring various styles.
+RUKI: I think everyone goes through that. After that, we'd dive deep into certain genres or listen to all kinds of music.
 
----
+## We Were Taking Things in and Fusing Them—We Were Doing That Kind of Thing
 
-## We Were Taking Things In and Fusing Them Together
+**Q: What about the enka-like influences?**
 
-**Q: When you mention enka influences, what do you mean?**
+RUKI: It happened to be the zeitgeist of our scene, and there was a lot of stuff with enka elements, so we listened to stuff like Anzenchitai.
 
-**Ruki:** At the time, there was a lot of enka elements in what was trendy in our circle, so I'd listen to stuff like Anzen Chitai.
+Kai: We were listening to Sada Masashi and stuff (laughs).
 
-**Kai:** We were listening to Sada Masashi too (laughs).
+Rei (Gu): Visual Kei at that time was incorporating all sorts of things, and fresh bands stood out because of it. We were taking things in and fusing them—we were doing that kind of thing. That's how enka elements matched well with Visual Kei. Lots of other bands were doing it too.
 
-**Rei:** Visual Kei at that time was absorbing all kinds of influences, and new bands were shining because of it. We were doing the same thing—taking things in and fusing them together. Enka elements matched well with Visual Kei, and a lot of bands were incorporating it.
+RUKI: During the period when our genre was everywhere, there was also the mixture style that was popular. There were influences from that. Though I also just naturally liked that genre. We were students, so we were listening to J-POP like everyone else. Visual Kei was just one of those genres. Then as we started doing it, we thought, "wouldn't it be better if it was heavier?" Since we were all listening to similar music, we went through trial and error, and that's how we got here.
 
-**Ruki:** When our genre was popular, mixer stuff was also in the spotlight. That influenced us too. I was already into that genre anyway. We were all students and listened to it the way people listen to J-POP. Visual Kei was just one part of that. As we started playing, the feeling was "wouldn't it be better if it was heavier?" All the members were listening to similar music, so we tried different things and here we are.
+**Q: Was there a particular band that inspired you to push toward the heavier direction?**
 
-**Q: What band made you decide to go in the heavier direction?**
+RUKI: We were listening to various things, so there wasn't a specific catalyst, but at that time it was stuff like Slipknot. Maybe it's cliché, but it's an obvious example.
 
-**Ruki:** We were listening to lots of things, so it wasn't really one specific catalyst. But at the time, bands like Slipknot had an impact.
+Rei: Slipknot's influence was huge. We saw the imagery and when we adjusted the tuning, it was drop B tuning. We thought, "if we drop it this far, this is the sound we get!" We never even thought about dropping that low. We didn't know how to make things heavier, so we were basically just copying what we saw (laughs).
 
-**Rei:** Slipknot's influence was huge. We watched videos, checked the tuning, and found out they were using drop B tuning. We realized, "If you drop it this far, you get this kind of sound!" We never thought of dropping the tuning that much—we didn't know how to make things heavier, so we just copied what we saw (laughs).
+## We Were Trial-and-Error Trying to Figure Out How to Bring Originality
 
----
+**Q: While incorporating various elements, did you have a strong desire to create something with your own originality?**
 
-## We Were Trial-and-Error About How to Create Our Own Originality
+RUKI: Not really in the beginning. We were too busy just doing the band. But we did try to avoid having a strict concept or musical formula.
 
-**Q: While incorporating various elements, did you have a strong desire to create something original?**
+Rei: Still, while incorporating various elements, we were trial-and-error trying to figure out how to bring originality.
 
-**Ruki:** Not really in the beginning. We were too busy just being in a band. But we did try not to lock ourselves into a specific concept or musical formula.
+**Q: Then after succeeding with your one-man show at SHIBUYA-AX in 2004, you did the Nippon Budokan in 2006 and the Tokyo Dome in 2010, gradually expanding your venues. Those were climbing years for the band, but what were you thinking during that period?**
 
-**Rei:** Even so, while we were incorporating different elements, we were constantly trial-and-error about how to create our own originality.
+RUKI: We were working hard. But as for whether we felt like we were climbing… I'm not sure. However, we became more strict about music and production than when we started the band.
 
-**Q: Then after your successful one-man show at SHIBUYA-AX in 2004, you had Nippon Budokan in 2006 and Tokyo Dome in 2010. It was a period when you were rapidly climbing. What were you thinking during that time?**
+Kai: I think the rest of us were pretty aware of it. We didn't want to lose to anyone else in the scene, and it was simple—we wanted the tour finale to be at a bigger venue than the last time. That was our motivation back then.
 
-**Ruki:** We were working really hard. As for the sense of climbing, I'm not sure what I was thinking about that. But we became more stoic about music and production than when we started the band.
+REITA: There were a lot of new venues for us, so there was definitely fun in that, but more than that we were desperately clinging on.
 
-**Kai:** I think people around us were pretty aware of what was happening. We didn't want to lose to anyone in the same scene, and simply put, we wanted bigger venues. For us, we wanted each tour finale to be in an even bigger space than the last. That was our motivation back then.
+Aoi (Gu): Right.
 
-**Reita:** Since many venues were new to us, there was a sense of enjoyment, but mostly we felt like we were desperately hanging on for dear life.
+**Q: Regarding overseas performances, you did a European tour in 2007, and you've done world tours several times since then. Did the band have a desire to perform outside of Japan?**
 
-**Q: What about overseas live shows? You did a European tour in 2007 and have done world tours several times since. Did you originally want to perform outside Japan?**
+Rei: Not at all.
 
-**Rei:** Not at all, honestly.
+REITA: When they asked if we wanted to do a live in Europe, that's when we found out we had fans there.
 
-**Reita:** We were asked if we wanted to do a show in Europe, and that's when we learned fans existed overseas.
+## It's Not Training, But We Had to Be Able to Deliver Consistent Performances No Matter the Environment
 
----
+**Q: Do you feel a difference in audience reactions between Japan and overseas?**
 
-## We Have to Be Able to Deliver Consistent Performances No Matter the Environment
+RUKI: I don't think there's anything special about differences, and it's natural since people have listened to different music and have different cultures. To put it simply, in Japan the crowd has a certain way of reacting—people move their heads a certain way, they jump at certain moments. With overseas audiences, at least for us, there aren't those established patterns, and their energy seems more varied. When a Japanese artist does a ballad, the audience listens carefully, but overseas people might sing along at full volume and get excited—that kind of difference, maybe. Of course it varies by country, so you can't generalize.
 
-**Q: Do you feel a difference in how Japanese and overseas audiences react?**
+Rei: Sometimes things don't go as well as they do domestically, so mentally we can't lose. There are equipment barriers too, and things don't always go as planned, but that's what makes it interesting.
 
-**Ruki:** I don't think there's a special difference, and it makes sense anyway since they've listened to different music and have different culture. To put it simply, Japanese audiences have a certain way of moving—head-banging patterns, when to jump, stuff like that. Overseas audiences, at least from our experience, have no set pattern—lots of different styles. Japanese artists can do a ballad and get a respectful listening silence, but overseas audiences might go all-out singing and getting hyped. That's kind of the difference, though of course it varies by country.
+Aoi: It's not like the all-encompassing environment you get in Japan, so in that sense, it's not training, but we have to be able to deliver consistent performances no matter the environment.
 
-**Rei:** Things don't always go as smoothly overseas as they do domestically, so mentally we can't let ourselves lose. There are equipment limitations, and things don't always go as planned, but in a way, that's what makes it interesting.
+**Q: How do overseas audiences receive the GazettE's musicality?**
 
-**Aoi (Gu):** The environment isn't as perfectly set up as it is in Japan. In that sense, while it's not like formal training, we have to be able to deliver consistent performances no matter what kind of environment we're in.
+RUKI: I'm not sure. Maybe they're receiving it as Japanese Visual Kei culture. But when I've done interviews overseas, they have said it's a sound that doesn't come from a lot of places overseas.
 
-**Q: How do overseas audiences receive the GazettE's music?**
+**Q: Has the world tour influenced your songwriting at all?**
 
-**Ruki:** I'm not sure, but maybe they're taking it in as Visual Kei culture from Japan. That said, when we've done overseas interviews, they've mentioned it's a sound that's pretty unique overseas.
+Aoi: Not really. If we were going to be influenced by overseas, then maybe Visual Kei isn't necessary. Visual Kei has its own unique melodies and chord progressions. If we're going to be bound by genre, we might as well not be Visual Kei.
 
-**Q: Has touring overseas influenced your songwriting?**
+**Q: Also, you've appeared at things like 'LOUD PARK 14' and 'KNOTFEST JAPAN 2016'. How did it feel performing at those loud/heavy events?**
 
-**Aoi:** Not really. If we were going to be influenced by overseas trends, we might as well not be Visual Kei. Visual Kei has its own unique melodies and harmonic sense. If we're going to be bound by a genre, we should stick with Visual Kei rather than chase other styles.
+Aoi: It's a genre-specific event, but I thought, "surprisingly, we can pull this off."
 
-**Q: You've also performed at events like 'LOUD PARK 14' and 'KNOTFEST JAPAN 2016.' How did it feel playing at those loud/heavy-focused festivals?**
+REITA: We want fans of all genres to know about us. We really want people to come see our live performances first.
 
-**Aoi:** It was a niche genre event, but we were surprised we could pull it off.
-
-**Reita:** We want fans of all kinds of genres to know about us. More than anything, we really want people to come see us live.
-
-**Ruki:** We're grateful to be invited to festivals with all kinds of bands. We're not trying to match the festival's vibe—we're always thinking about how to be ourselves. We're clear about why we were invited and what role we're filling. In a way, we enjoyed the gap between how we look and how we sound.
-
----
+RUKI: It's also something we're grateful for, being invited to festivals with bands from various genres. Rather than adapting to the festival's color, we always think about how to best present ourselves. We're clear about why we were invited and what role we're meant to play. We do have the feeling that people might enjoy the gap between our appearance and our sound.
 
 ## "ABYSS" (DISC 2) and "LUCY" (DISC 3) Were Selected With Live Performances in Mind
 
-**Q: Let's talk about the best album. What direction did you want to go with the content?**
+**Q: Now let's talk about the best album. What kind of thing did you want to create?**
 
-**Aoi:** We wanted something clear that could represent one of our live shows. Since "ABYSS" (DISC 2) and "LUCY" (DISC 3) are also the titles of our live productions, we selected songs with live performances in mind. We shared the songs online, so it was easy to swap things around when needed.
+Aoi: We wanted to include something that clearly imagines what our live show would be. "ABYSS" (DISC 2) and "LUCY" (DISC 3) were actually live titles, so we selected songs with those live shows in mind. We shared songs on the web with everyone, so swaps were easy, which made it workable.
 
-**Q: Even just listening to "SINGLES" (DISC 1), I was struck by the variety of songs.**
+REITA (Ba): Right.
 
-**Reita:** It's a disc that shows the band's inner conflict, I think. Unlike albums, singles have to express the GazettE of that moment with just one song. But there are things you can't express in just one track, and we're aware of that too when selecting them. You can see the times reflected in the choices.
+**Q: Just listening to "SINGLES" (DISC 1) alone, I was struck by the variety of the songs.**
 
----
+REITA: It's a disc that shows the band's conflicts, I think. Singles are different from albums—a single track has to represent the GazettE of that moment on its own. But there are things that can't really be expressed in just one song, yet we're still selecting them. The era really shows through.
 
-## "SINGLES" Is Crafted to Reach People Who Don't Know the GazettE Yet
+## "SINGLES" Was Arranged to Reach People Unfamiliar With the GazettE
 
-**Q: Every song on "SINGLES" has hooks and catchiness that grab your ear.**
+**Q: Every song on "SINGLES" has ear-catching hooks and catchy qualities.**
 
-**Ruki:** I think the GazettE can be divided into three parts. "SINGLES" is music that's been arranged so it reaches people who don't know the GazettE yet. Rather than pushing our own world view, the priority is to make an impression on as many people as possible who don't know the band, and then mix in the sound we want to show. In contrast, "ABYSS" and "LUCY" showcase the essence—the more niche, fundamental parts of who we are. We often expressed that side on B-sides of singles. At the time, we didn't want people to judge the band based on just one single, so we'd make sure to show different sides. They're all our songs, but when you divide them into three like this, you get this kind of distribution.
+RUKI: I think the GazettE can be divided into three parts. "SINGLES" is music that's been arranged to reach people who aren't familiar with the GazettE as much as possible. Rather than pushing our own unique worldview, the first priority is to leave an impression on as many people as possible who don't know the band, and then we mix in the sound we want to express. In contrast, "ABYSS" and "LUCY" probably show more of the essence—the core, more niche side of things. On single B-sides, we often expressed that side. We didn't want fans' image of the band to be determined by just the single track. They're all our songs, but when divided into three sections, that's how the balance works out.
 
-**Q: So "SINGLES" is filled with songs that serve as entry points to the GazettE.**
+**Q: So "SINGLES" is a collection of entry-point songs for the GazettE. That said, "Filth in the beauty" has an adventurous style that fuses Latin and loud elements.**
 
-**Ruki:** That said, "Filth in the beauty" has that attacking quality where we fused Latin and loud elements.
+RUKI: Right. That was during a transitional period for the band. That song contains lots of elements. Rather than thinking "let's do something radical," we did it as a way to bring out our originality.
 
-**Ruki:** Right. That was a turning point for the band. That song has lots of elements in it. Rather than trying to do something huge, we did it to show our originality.
+## Songs With a Unique Melodic Quality That Flows Through Japanese Sensibilities, and Songs That Work on Top of That
 
----
+**Q: The album contains diverse songs, but they all have a consistent feeling of being quintessentially the GazettE.**
 
-## Songs That Align With the Unique Melodic Sensibilities That Flow Through Japanese People
+RUKI: I think it's all songs with a unique melodic quality that flows through Japanese sensibilities, and songs that work on top of that. That's probably the thing that hasn't changed from before.
 
-**Q: The album has such diverse songs, yet I felt a real consistency running through them all.**
+Kai (Dr): Right.
 
-**Ruki:** I think they're all songs that feature the unique melodic sensibilities that flow through Japanese people, built on that foundation. That's something that hasn't changed from the beginning.
+**Q: And "ABYSS" literally translates to "abyss," and indeed the songs have a notably dark, mellow sound.**
 
-**Q: "ABYSS" literally translates to "abyss," and you can definitely hear dark, mellow sounds throughout.**
+RUKI: They're songs that play an important role in live performances and are things we do in the middle section, but you can't really talk about the GazettE without them. It's like we've concentrated that feeling into one disc.
 
-**Ruki:** These are songs that play important roles in our live sets—the kind we do in the middle section. The GazettE wouldn't be the GazettE without them. We've condensed that into one disc.
+**Q: With songs like these that demand listening, you might expect fatigue to set in partway through, but because each song is rich and takes a different approach, it stays engaging all the way through.**
 
-**Q: When you have many songs like this with a slower, more emotive feel, you might worry about things dragging, but each song is rich and takes a different approach, so it stayed interesting all the way through.**
+Rei: Since they're songs we've built over 20 years, there are various expressions coming through. We didn't originally do these kinds of songs, but through repeated live performances, this became our specialty, it fit the members, and it's kind of bleeding through as the band's core axis, you know?
 
-**Rei:** These songs were built over 20 years, so in that sense, you can really see different facets. We weren't originally a band that played these kinds of songs. As we accumulated live experience, we found this world view suited us, it resonated with the members, and it kind of naturally emerged as the core of the band's identity.
+**Q: The third disc, "LUCY," is self-explanatory—it's an extreme collection of the full-throttle GazettE.**
 
-**Q: The third disc, "LUCY," is almost self-explanatory—it's packed with extreme, full-throttle GazettE tracks.**
+RUKI: Yeah, they're all live songs.
 
-**Ruki:** Yeah, it's all live songs.
+Kai: I thought playing them back-to-back might be exhausting, but we talked about the song order. We arranged them so nothing overlaps, so there's no fatigue and it flows smoothly.
 
-**Kai:** I thought we might get tired listening to it, but we discussed the track order carefully. We arranged them so they wouldn't overlap or feel repetitive, making it easy to listen straight through.
+REITA: There were originally about two more songs, but we cut them. We thought about the balance with "ABYSS" and made sure it was a listenable length. Since a lot of the songs have that explosive chorus quality, you finish listening before you get tired (laughs).
 
-**Reita:** We actually had about two more songs initially, but we cut them. We balanced it against "ABYSS" and made sure the quantity was something you could actually listen to. Since a lot of the songs have that uplifting chorus, you'll finish listening before you get tired (laughs).
+**Q: Even though it's all these explosive songs, the beauty of the GazettE's singing and melodies really stands out.**
 
-**Q: Despite all these explosive, impulsive songs, the beauty of the GazettE's vocals and melodies really stands out.**
+RUKI: Thank you. Live shows are almost entirely heavy songs. But over the years we've added more weapons and keep thinking about different approaches.
 
-**Ruki:** Thank you. Our live shows are basically all heavy songs. But each year we're adding weapons and thinking about different approaches.
+**Q: "LUCY" closes with the song "TOMORROW NEVER DIES." The song itself has modulations and bright, open melodies—it's a unique arrangement.**
 
-**Q: "LUCY" closes with "TOMORROW NEVER DIES." It's uniquely arranged with key changes and bright, open melodies.**
+Kai: Actually, since we play this song at the end of lives, putting it in this position gives a nice sense of closure for the fans, I think.
 
-**Kai:** Since we actually play this song at the end of our live sets, having it in this position gives it a nice sense of closure for the fans.
+RUKI: It's the final song on『TOXIC』(our 5th album), but we were working on the phrases here and there at Zepp NAGOYA. It was work we did in the dressing room right before the live, so I remember hearing the fans' voices while we were working on it.
 
-**Ruki:** It's the last song from *TOXIC* (our 5th album). We were working on the phrasing during our Zepp Nagoya shows, actually. I remember doing the work in the green room right before the show, and we could hear the fans outside—that was something.
+**Q: The song has positive messaging in it too.**
 
-**Q: This song has a positive message, doesn't it?**
+RUKI: Right. There wasn't a song with messaging that was appropriate for ending a live show, so I wanted to properly create one. That's why we still play it last.
 
-**Ruki:** Yeah. We wanted something fitting for a live's ending, something with a message. We felt we needed a song like that and actually wrote it. That's why we still close with it now.
+## The Three Discs Are Balanced and Presented Like One Complete Live Performance
 
----
+**Q: Ending on an uplifting note. So, what's the most important thing you want to convey through this best album?**
 
-## All Three Discs Are Well-Balanced and Present a Full Live Experience
+REITA: The three discs are balanced and presented like one complete live performance. We'd really like people to listen to all three sides and come see us live. At a live show, you can experience all three sides.
 
-**Q: So, through this best album, what's the most important thing you want to convey?**
+INTERVIEW & TEXT BY Ryousuke Arajin
 
-**Reita:** These three discs are distributed with great balance so they feel like one complete live performance. We really want people to listen to all three sides and come see us live. A live show is where you can experience all three of these facets at once.
+Release Information
 
-*The translation stops here. The full interview continues at the source below.*
+2022.12.21 ON SALE
+ALBUM『the GazettE 20TH ANNIVERSARY BEST ALBUM HETERODOXY-DIVIDED 3 CONCEPTS-』
+
+Profile
+
+the GazettE
+Gazette / RUKI (Vo), Rei (Gu), Aoi (Gu), REITA (Ba), Kai (Dr). Formed March 10, 2002. Continuing vigorous live activities centered in Tokyo, they expanded their scale with remarkable momentum. Performed their first Japan Budokan concert in 2006, and proceeded through arena shows before performing at Tokyo Dome in 2010. From 2011 onward, they actively participated in large-scale multi-genre festivals, conducting their first world tour in 2013. Expanding scale in 2016 and 2019, they achieved success across 22 cities in 13 countries worldwide. From that point forward to the present, they continue to expand their field of activity, with their unique worldview highly evaluated both domestically and internationally.
+
+the GazettE OFFICIAL SITE
+https://the-gazette.com
 
 ---
 

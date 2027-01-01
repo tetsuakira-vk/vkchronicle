@@ -13,171 +13,269 @@ source_name: "thefirsttimes.jp"
 
 # CHEMISTRY Interview
 
-CHEMISTRY has released the mini album **BLUE CHEMISTRY** and is currently on their nationwide hall tour **BEGINS** — their first in two years. The CD comes just one year after their previous release "Sparrows" and contains six tracks total: two new songs, two covers, and two self-covers from their **THE FIRST TAKE** appearance. As the band steps into their 24th year, having reached their 23rd debut anniversary on March 7th (Thursday), what does the descriptor "BLUE" attached to CHEMISTRY represent?
+CHEMISTRY has released the mini album **BLUE CHEMISTRY** while currently in the midst of their national tour **BEGINS**, their first hall tour in two years. This CD, coming one year after their previous work "Sparrows," features six tracks total: two new songs, two covers, and two self-covers from their **THE FIRST TAKE** appearance. With their 23rd anniversary coming the day after the release on March 7th (Thursday), stepping into their 24th year, what does the adjective "BLUE" attached to CHEMISTRY represent?
 
-## Contents
+---
 
-**Q: Tell us about your impressions from the nationwide tour that's currently underway.**
+## CONTENTS
 
-**Kawahata Kaname (Kawahata):** Yeah, it's really heating up! For us, it's been a while since we've done a hall tour of this scale — 15 shows across 13 locations nationwide — so we're really enjoying it! The band members have changed and we're doing a new-style approach, and that groove just keeps getting better with each show. It's a good vibe.
+We're having a blast! It's been a while since we've done a hall tour this scale (13 venues, 15 performances nationwide)!
 
-**Dotchin Yoshikuni (Dotchin):** Yeah. Since we're in such a good mood doing the tour, that energy transfers to the audience too, and they're in a good mood as well. Also, after the live ends, we take photos with the band members and post them on SNS, and I think, "Wait, there were only this many people?" The thickness of each individual's sound is really significant. I'm amazed we're producing that much sound with this lineup, especially lately.
+The behind-the-scenes that isn't visible when players are playing, or the feelings leading up to a match—I wanted to bring those out as keywords
 
-**Kawahata:** There's no guitarist, right.
+By adding narrative, I wrote about the true feelings from places that don't get the spotlight
 
-**Dotchin:** Right. Bass, drums, keyboards, and saxophone. We're doing pretty well with just that.
+Constantly searching for dreams that excite you is really important in life too
 
-**Kawahata:** This lineup is becoming more common. Basically it's drums, bass, and saxophone as the core. This time we added keyboards on top of that. We do play some sequences, but right now this setup feels right.
+It felt like R&B-flavored J-POP to me, and I think that's us
 
-**Q: The mini album also centers on small ensemble arrangements, and the two new songs "Play The Game" and "No More" were added to the setlist starting with the March 7th debut anniversary performance. How did the songwriting process start?**
+"Sayonara Itoshi no Baby Blues" was a song where, deep down, I'd raise my fist and think, "hey, this is good"
 
-**Dotchin:** We decided on the mini album contents first. New songs, covers, and **THE FIRST TAKE**. We discussed the overall balance of those three elements at the start.
+As a vocalist, I thought it was worth challenging a Matsuda Seiko song
 
-**Kawahata:** The two **THE FIRST TAKE** tracks are bonus tracks, so we started with how to approach the two main new songs and two covers. First, we decided on the concept of **BLUE CHEMISTRY**.
+It has the meaning of being a start toward our 25th anniversary in 2026
+
+---
+
+## We're having a blast! It's been a while since we've done a hall tour this scale (13 venues, 15 performances nationwide)!
+
+**Q: Tell us about the response from the national tour currently underway.**
+
+**Kawabata Kaname** (hereafter Kawabata): Yeah, the energy is amazing. It's been a while since we've done a hall tour this scale—13 venues, 15 performances nationwide—so we're really enjoying it! With changes in the band members and doing things in a new style, the groove just keeps getting better with each show. It feels great.
+
+**Dotchin Yoshikuni** (hereafter Dotchin): Yeah. Since we're in a good mood doing the tour, that mood transfers to the audience too, and they're in a good mood as well. Also, we take photos with the band members after live shows and post them on SNS, but then I think, "Wait, were there really this few of us?" The thickness of each person's sound is incredible. I'm amazed how we get this much sound with this many people.
+
+Kawabata: We don't have a guitarist, after all.
+
+Dotchin: Right. Just bass, drums, keyboards, and saxophone. It's impressive how well we pull it off with this lineup.
+
+Kawabata: Yeah, this setup's becoming more common. Basically it's drums, bass, and saxophone as the foundation. This time we added keyboards. We use sequences where appropriate, but maybe this is just what works best for us right now.
+
+**Q: The mini album also centers on small ensemble arrangements, but the two new songs, "Play The Game" and "No More," were added to the setlist starting with the performance on March 7th, your debut anniversary. Where did the songwriting process start?**
+
+Dotchin: We decided the content for the mini album first. New songs, covers, and **THE FIRST TAKE**. We discussed the overall balance of all that initially.
+
+Kawabata: The two songs from **THE FIRST TAKE** were bonus tracks, so we started by figuring out what to do with the main two new songs and the two covers. I think deciding on the "BLUE CHEMISTRY" concept came first.
+
+---
 
 **Q: How would you describe that concept?**
 
-**Dotchin:** I think it's good to imagine things that "BLUE" brings to mind. In terms of music, it could be jazzy things, shadows, melancholy, blueness... I hope everyone feels their own interpretation.
+Dotchin: I think it's good to focus on what you associate with "BLUE." Musically speaking, jazzy elements, shadows, melancholy, blueness... I'd like people to feel these things in their own way.
 
-**Q: So it doesn't have just one meaning.**
+**Q: So it's not one single meaning. "Play The Game" has the lyric "always searching for that indescribable thrill," so I felt an adult sense of youth, and it became the theme song for J SPORTS STADIUM 2024 baseball broadcasts.**
 
-**Kawahata:** Right.
+Dotchin: At the demo stage, we decided the three of us would collaborate. Initially we each threw out keywords, and then Matsuo (Kiyoshi) put it all together.
 
-**Q: "Play The Game" has the lyric "Always searching for a thrill that can't be put into words," so I felt an adult sense of youth in it. And it's become the theme song for **J SPORTS STADIUM 2024 Baseball Broadcast**.**
+---
 
-**Dotchin:** At the demo stage, we decided to co-write with three people. We each threw out keywords first, and Matsuo (Kiyoshi) compiled them.
+## The behind-the-scenes that isn't visible when players are playing—I wanted to bring out the feelings leading up to a match as keywords
 
-**Q: What feelings did you each put into it?**
+**Q: What feelings did each of you put into it?**
 
-**Kawahata:** I'm not that knowledgeable about baseball, but I work out regularly. So I wanted to write from the perspective of what I'd think if I were an athlete — not just baseball players. When I'm working out, I feel anxious sometimes. There are good parts and bad parts. Just doing workouts is genuinely pretty harsh. What matters is what you're doing it for. I realized you're doing it to move forward to the next thing, so I just poured that out. I wanted to highlight the behind-the-scenes that you don't see when players are actually playing — the feelings heading into a game. I wrote it right after I finished training.
+Kawabata: I'm not that knowledgeable about baseball, but I work out constantly. So I wanted to write from the perspective of what an athlete might feel. I feel anxious when I'm working out myself, and there are good and bad aspects. Just doing workouts is actually incredibly tough. What matters is what drives you to do it. I think, "I'm doing this to prepare for what's next," and I just poured that out. I wanted to capture the behind-the-scenes that isn't visible when players are actually playing—the feelings leading up to a match—as keywords. I wrote it right after I finished training.
 
-**Q: Why do you think you're able to keep training?**
+**Q: How do you think you're able to keep training?**
 
-**Kawahata:** For me, the stage is where I play, so in that sense it's exactly the same as baseball players. It's a battle of physical strength. When I sing — I'm putting sound to words coming out of my mouth — I have to use my entire body as a speaker and push it to the maximum. If my stamina runs out and I can't convey myself with my whole body, there's nothing I can do. Maybe I keep working out precisely because I do music.
+Kawabata: For me, the place to perform is the stage, so in that sense, I'm exactly like a baseball player. It's about physical endurance. When you sing and put sound to words that come from your mouth, you have to use your entire body as a speaker and maximize its output. Without stamina, you can't convey everything with your whole body. Maybe I keep working out because I'm doing music.
 
-**Q: So there's a similarity between being a vocalist and being an athlete.**
+**Q: There's a similarity between a vocalist and an athlete then.**
 
-**Kawahata:** I think there is. When I'm into it, I train four to five times a week. If I don't do it, I feel off, and not doing it makes me anxious.
+Kawabata: I think so. When I'm committed, I do it four to five times a week. If I don't do it, I feel uneasy. Not doing it makes me anxious.
 
-**Q: What feelings did you contribute, Dotchin?**
+---
 
-**Dotchin:** First, I thought about what emotional state the song's main character was in. My first impression hearing the song was that it was bright, so if I just put bright words on top of it, it would feel shallow. So, in order to give it narrative depth, I wrote from the honest perspective of what's in the shadows, the unseen side. If they picked up on that, I felt I could sing it too. Also, since it'll be broadcast on the baseball broadcast and I love baseball, I wanted baseball players to hear it.
+## By adding narrative, I wrote about the true feelings from places that don't get the spotlight
 
-**Q: It'll probably play at the stadium during pre-game practice, right?**
+**Q: What feelings did you put forward, Dotchin?**
 
-**Kawahata:** Yeah, hopefully it will.
+Dotchin: First, I thought about what kind of energy the song's main character has. My initial impression of the song was bright, so if I just put bright words on top of that, it would be shallow. So for the sake of narrative, I wrote a lot about the true feelings from places that don't get the spotlight. I thought if that could be captured, I could sing it too. Also, since it'll be broadcast on the network and I love baseball, I really wanted baseball players to hear it.
 
-**Dotchin:** If our song happens to be playing as background music while they're doing batting practice, I hope not just that it's a refreshing song, but that the meaning of the words really resonates with them.
+**Q: I imagine it'll play at the stadium during batting practice before games?**
 
-**Q: When Matsuo's version came back, what did you think?**
+Kawabata: Right. I'd love for it to play.
 
-**Dotchin:** The lyric that stuck with me was "Expectations I've carried since birth." Some people love baseball, get support from their parents, and work toward becoming professional. There are all kinds of situations. The draft period has so much drama. Some people want to make it professional to earn money and make life easier for parents who sacrificed for them. There are all these different circumstances, but I was writing hoping the lyrics would apply broadly to everyone, so I felt they'd distilled what we were both thinking into concise words.
+Dotchin: If our song played as BGM during batting practice, I hoped it wouldn't just be a refreshing song, but that the meaning of the words would resonate with them.
 
-**Kawahata:** Yeah. It really stuck with us. "The loneliness that haunts the path to glory" — that's exactly what I was thinking. I wanted to sing about that invisible effort, so I thought Matsuo really came through.
+**Q: When you saw what Matsuo put together, what did you think?**
 
-**Q: There's the phrase "I want to chase my dreams." For you two, who've been together 23 years since debuting, how do you feel about the word "dreams"? I'd like to hear about dreams after your dreams have come true, or dreams in your adult life now.**
+Dotchin: The lyric that stands out to me is "expectations I've carried since birth." There are various situations—some people whose parents support them in becoming pro, but there are many forms it takes. There's drama during draft season, right? Some people want to make money as pros to support their parents who made sacrifices. I think there are various circumstances, and I wanted lyrics that would apply to everyone in those situations. When I saw it, I felt like they'd captured what we were both thinking in concise words.
 
-**Dotchin:** I have plenty of simple dreams. Personally, I don't think there's any shame in going full circle and singing about dreams again. I think having simple dreams makes you genuinely happy. For example, I have dreams like "I want to learn to do this" or "I want to be able to draw." I think constantly searching for dreams that excite me is really important in life.
+Kawabata: Right. It really stuck with us. "The loneliness that haunts the path to glory"—that's exactly what I was thinking. I wanted to sing about that invisible effort, so I thought Matsuo really nailed it.
 
-**Kawahata:** I have dreams too, plenty of them. I think there are still tons I haven't fulfilled. A dream is basically a goal, right? When we debuted, I learned that you won't achieve anything without taking action. Getting my large motorcycle license when I was 40 — that was all a dream of mine. I want to live somewhere warm, I want to live overseas — figuring out what I need to do for that, those are goals and dreams. Having them is absolutely better than not having them as a person. We don't know how long we'll live, but basically I'm always thinking, "What do I need for my dreams and goals?"
+---
 
-**Q: How was the recording for "Play The Game"?**
+## Constantly searching for dreams that excite you is really important in life too
 
-**Kawahata:** It was fun to sing. They picked up on the keywords we threw out, so I could sing really comfortably and talk myself through it. Lines like "Hold your head high" and "Time has already started running" — I had plenty of parts where I could really reinforce those messages to myself.
+**Q: There's the phrase "want to chase dreams," but 23 years have passed since you two achieved your dream of debuting. How do you feel about the word "dream" now? I'd like to hear about dreams after your dreams have come true, and about dreams in your current adult life.**
 
-**Dotchin:** ...I can't really remember it, honestly.
+Dotchin: We have plenty of simple dreams. Personally, having come full circle, I don't think there's anything embarrassing about singing about dreams again. Maybe having simple dreams is what makes us happy? For example, I think, "I wish I could do this," or "I wish I could paint," and I have various dreams. I think constantly searching for dreams that excite you is really important in life.
 
-**Kawahata:** He doesn't remember much (laughs).
+Kawabata: I have dreams too, plenty of them. I think there are so many that haven't come true yet. Dreams are basically goals, right? When we debuted, we learned that nothing comes true without action. At 40, I got my large motorcycle license for a bike I wanted to ride—that was all my dream. Thinking about living somewhere warm, living overseas, what would I need to do for that? That's both a goal and a dream. Having it is definitely better than not having it as a person. We don't know how long we'll live, so I'm always thinking, "What do I need for my dreams and goals?"
 
-**Dotchin:** I think it wrapped pretty quickly.
+---
+
+## R&B-flavored J-POP—that's what it felt like, and I think that's us
+
+**Q: How was the recording? It has a refreshing funk sound.**
+
+Kawabata: It was fun to sing. They picked up on the keywords we threw out, so I could sing really comfortably and talk to myself through it. "Hold your head high," "Time has already started running"—the idea that time keeps flowing even after you've started moving. I could really tell those things to myself, so there were a lot of parts I could affirm.
+
+Dotchin: ...I kind of remember it and kind of don't.
+
+Kawabata: Apparently he doesn't remember much (laughs).
+
+Dotchin: I think we just wrapped it up quickly.
 
 **Q: (laughs) How was the MV shoot?**
 
-**Dotchin:** We borrowed a baseball stadium for the shoot. It was a nice facility. The people there said, "Use it anytime." But it was cold.
+Dotchin: We borrowed a baseball stadium to shoot, and it was a nice one. The stadium staff said "feel free to use it anytime." But it was cold.
 
-**Kawahata:** Really cold. There were lip-sync scenes we shot in the studio, and scenes shot at the stadium with a drone at sunset. And in the night scenes, there are baseball players, but we discussed how much screen time they should get. Initially there was more.
+Kawabata: Really cold. We had lip-sync scenes in the studio and scenes shot with a drone at the stadium at sunset. Then there were night scenes with baseball players, and we talked quite a bit about how much of those scenes we needed. At first there was more. But we thought it was getting a bit too baseball-heavy. However, since this will air for a year on baseball broadcasts, we figured we should keep the baseball imagery clear. That's what we discussed while making it.
 
-**Dotchin:** But it felt a bit too baseball-focused.
+Dotchin: The actual camera time went by in a flash. But the staff worked from morning to night, so it must have been tough. That baseball player—the pitcher is a former high school baseball player who's an actor now, and the catcher was a professional catcher from an independent league. It was really fun playing catch with both of them.
 
-**Kawahata:** But since it'll air for a year on the baseball broadcast, we wanted to make sure the baseball imagery was clear. We discussed that balance while filming.
+---
 
-**Dotchin:** The actual camera time went by incredibly fast. Though the staff worked from morning to night, so it must have been tough for them. The baseball players were interesting — the pitcher is a former high school baseball player who's also an actor, and the catcher is a professional catcher from an independent league. Getting to play catch with both of them was really fun.
+**Q: Dotchin, you've done the ceremonial first pitch before, haven't you?**
 
-**Q: Dotchin, you've thrown out the first pitch before, haven't you?**
+Dotchin: I've sung the national anthem three times, but CHEMISTRY hasn't done a ceremonial first pitch yet.
 
-**Dotchin:** I've sung the national anthem three times, but CHEMISTRY hasn't done a first pitch yet.
+Kawabata: We haven't. We should do a ceremonial first pitch!
 
-**Kawahata:** Not yet. We should do a first pitch.
+**Q: This season, with this song and all, I'm looking forward to either a first pitch or national anthem.**
 
-**Q: I'm looking forward to a first pitch or national anthem performance this season, especially with this song.**
+Dotchin: My arm's been getting worse (laughs), so if I could do it, I'd want to "Play The Game" while I still can!
 
-**Dotchin:** My pitching arm's getting weaker, so if we do get the chance, I'd want to "Play The Game" sooner rather than later (laughs).
+---
+
+## R&B-flavored J-POP—that's what it felt like, and I think that's us
 
 **Q: What was the theme for the other new song?**
 
-**Dotchin:** We left that one to Matsuo, but the recording session was the day after we shot the "Play The Game" MV.
+Dotchin: We left it to Matsuo, but we recorded it the day after we shot the "Play The Game" MV.
 
-**Kawahata:** That's right! I was practicing during breaks.
+Kawabata: Was it!? I was practicing during break.
 
-**Dotchin:** During recording, the conversation with Matsuo shifted a bit to the Isley Brothers. He mentioned whether we should add some Isley-ish electric guitar to the arrangement. So I tried singing a phrase in the verses that sounds like something the Isley Brothers would do. I think he also wrote it imagining us two singing a breakup song. We focused on understanding that world quickly and how we could both approach the song together.
+Dotchin: During recording, Matsuo and I got talking about The Isley Brothers a bit. He was like, "Should we throw in some Isley-style electric guitar in the arrangement?" So I even sang a phrase or two that sounds like something The Isley Brothers would do in my verse. Then, I think we were asked to imagine it as two people singing a breakup song, so we focused on understanding that world quickly and figuring out how we'd both lean into the song and deliver our voices.
 
-**Kawahata:** It's completely different from "Play The Game" — it's a slow R&B number. I heard the word "Isley" mentioned, and I could see how Matsuo picked up on that vibe, but I didn't feel it was pure R&B. While singing, I realized it's more R&B-flavored J-POP, and I think that's more like us. It's something Matsuo's been telling us since our debut days, so as we sang this style, it started to click more and more.
+Kawabata: Unlike "Play The Game," this is a slow R&B number, right? I heard the word "Isley," and I could see how Matsuo envisioned that vibe, but personally it didn't feel like pure R&B to me. While singing, I really felt—R&B-flavored J-POP. And I think that's us. Matsuo's been saying this kind of thing about us since our debut, so as I sing in this world, I keep thinking, "Ah, I get it." There were a lot of parts that clicked for me.
 
-**Q: What would you say the "world" of this song is?**
+---
 
-**Kawahata:** The main character in this song has definitely fallen hard. Even knowing the other person doesn't love them anymore, they can't leave. That kind of bittersweet, feminine side of a man — that's R&B-like, in a way. But it's not just that. I wanted to deliver the expansive feeling of the chorus, that impulse to move forward, with good vibes.
+**Q: What's the "world" of this song that you're both describing?**
 
-**Dotchin:** The lyric I've grown to love most — the part I sing — is "Mismatched is fine, irregular is fine, as long as I'm with you." It's from the perspective of someone who's been hurt. But in romance, I don't think you can just say the other person is entirely wrong. Maybe there was something wrong with me too. I don't know.
+Kawabata: The main character of this song is probably deeply in love. Even knowing the other person doesn't like them anymore, they can't leave. That kind of bittersweet, slightly feminine side of a man is kind of R&B-like. But it's not just that—in the expansive chorus, I wanted to deliver the feeling of moving forward with good vibes.
 
-**Q: But "you" probably cheated the whole time. And "I" only realized it while unable to leave, but finally broke it off myself.**
+Dotchin: The lyrics I love most in this song—the part I'm singing—is "it's okay to not match, it's okay to be uneven, as long as I'm with you." It's like being on the receiving end of damage. But in romance, I don't think you can say the other person is entirely at fault. Maybe there was something I did wrong too. I don't know though.
 
-**Dotchin:** (laughs) So this guy's a real jerk.
+**Q: But your "you" probably cheated the whole time, right? "I" noticed but couldn't break up, and finally decided to end it myself.**
 
-**Kawahata:** But then the other person cries first (laughs).
+Dotchin: Ahahaha. This guy's bad news.
 
-**Q: This is definitely CHEMISTRY — a truly masculine breakup song.**
+Kawabata: But then they're the one who cries first (laughs).
 
-**Kawahata:** We're happy people say that about it.
+**Q: This is the kind of breakup song you can call quintessentially CHEMISTRY—a man's breakup song.**
+
+Kawabata: We're happy you see it that way.
 
 **Q: How was the vocal recording?**
 
-**Kawahata:** It came together pretty smoothly.
+Kawabata: It went smoothly.
 
-**Dotchin:** We nailed it right away!
+Dotchin: We just nailed it!
 
-**Q: (laughs) You also cover two songs with jazzy arrangements that really fit the "BLUE CHEMISTRY" concept. There's a mature, sophisticated feel to it.**
+**Q: (laughs) You're also doing two covers, and they have jazz arrangements that really fit the "BLUE CHEMISTRY" concept.**
 
-**Kawahata:** Right. It's got an adult, jazzy vibe, and I think because of where we are in life now, we can sing these songs in a way that carries our experience, adding depth. We all suggested songs, and we picked a famous Matsuda Seiko song that everyone knows, and Yoshikuni chose the other one.
+Kawabata: Exactly. It has an adult, jazzy mood, but I think it's something we can really sing now because of our age. There's a depth that comes from all our experience. We all threw out suggestions for the song choices, and we're singing one of Matsuda Seiko's famous songs that everyone knows, and another one that Yoshikun picked.
 
-**Dotchin:** We've been doing that one live for a while. It's live-exclusive first, actually. We did it on the fanclub tour.
+Dotchin: We've been doing it live for a while now. This one premiered live actually. We did it during fanclub tours. That's when we'd already decided to include it.
 
-**Kawahata:** Yeah, we settled on it and started doing it.
+Kawabata: Right. We started doing it once we decided.
+
+---
+
+## "Sayonara Itoshi no Baby Blues" was a song where, deep down, I'd raise my fist and think, "hey, this is good"
 
 **Q: Why did you choose Ando Hideki's "Sayonara Itoshi no Baby Blues"?**
 
-**Dotchin:** I actually knew it already and loved it. When I'm thinking about setlists for my solo lives, it's always been among the possibilities. But one time when I rehearsed it solo, it didn't quite fit. I thought, "Hmm, that's not what I calculated. This might be more interesting with two voices." Since Ando Hideki's cover came from a tradition with Suzuki Masayoshi, genealogically speaking, we'd fit right in. And really, it comes down to the power of the song itself. It's a song where my heart genuinely says, "Yeah, this is good" — where my fist goes up. I wanted to convey that gut feeling to Kaname clearly, and I thought doing it as a duo would be a successful approach. Recording a song you've never done before is fine, but honestly, it's better to be practiced from live shows. So we did it at the fanclub tour first.
+Dotchin: I just knew it from way back and it was a song I liked. Even when I was planning setlists for my solo lives, it was always among the songs I considered. But when I did one rehearsal alone, something didn't feel right. I thought, "Hmm, my calculations were off. This might be more interesting with two voices." There's that lineage from Ando Hideki through Maruten (Suzuki Masahide)'s cover too, so it makes sense for us in that context. And really, it's the power of the song itself. Even if it's an old song, deep down I'd raise my fist and think, "hey, this is good." I wanted Kaname to understand that fist-raising feeling and deliver it clearly. As for singing it as a duo, I think this is a successful pattern. Recording something new is great, but honestly it's better to have practiced it live first. That's why we did it during fanclub tours first.
 
-**Q: I thought you chose it because Ando is the "Downtown Hero" of Adachi Ward, and you're from nearby Katsushika.**
+**Q: Ando is the "Downtown Hero" of Adachi Ward, so I thought maybe Kawabata, being from neighboring Katsushika Ward, chose it.**
 
-**Kawahata:** Huh? Is that so!? For real? So he's from Adachi. I actually heard it at a Marty Martin live. I love this style too, so I definitely thought it was amazing.
+Kawabata: Huh? Really!? Seriously? Adachi Ward? I'd heard it at one of Maruten's live shows. I really love that style of music, so I definitely thought it was incredible.
 
 **Q: The arrangement has a jazz piano trio with trumpet.**
 
-**Dotchin:** Actually, it's flugelhorn. The player is Matsui Hidetaro, and he's an interesting guy. I didn't know of him, but I heard he's a young player with incredible momentum. And our drummer is Hatae Takeshi — a senior who toured with us before.
+Dotchin: Actually, it's flugelhorn. The player is Matsui Hidetaro, and he's a really interesting guy. I didn't know him before, but I heard he's a young musician with amazing momentum. On drums is Hatae Ken—he's a senior who toured with us before, so he's been playing it.
 
-**Q: "SWEET MEMORIES" has soprano saxophonist Nakazono Ami, but how did you approach covering a female artist?**
+---
 
-**Kawahata:** When we decided to do covers, we talked with our team staff early on, and Matsuda Seiko came up pretty quickly. We've sung songs from a female perspective before, so we're not resistant to covering women's songs. We've always wanted to eventually sing something by Matsuda Seiko, who everyone knows. She's an idol, but she has incredibly high vocal ability, and that's what people still say about her. I genuinely think that's amazing. As a vocalist myself, I thought tackling a Matsuda Seiko song was a good move, so doing it as a duo now felt right.
+## As a vocalist, I thought it was worth challenging a Matsuda Seiko song
 
-**Dotchin:** Even though it's jazz, when I sing it, it becomes poppier. I think that's our characteristic, so maybe this is the typical example. That's probably good.
+**Q: For "SWEET MEMORIES," soprano saxophonist Nakasono Ami joins you. How did you approach covering a female artist?**
 
-**Q: "No More," "Sayonara Itoshi no Baby Blues," and "SWEET MEMORIES" are all adult love ballads. Is CHEMISTRY going to keep singing adult love songs?**
+Kawabata: When we decided to do covers, we talked with our whole team staff, and Matsuda Seiko came up pretty early. We sing songs from a female perspective too, so we don't have resistance to covering female artists. We've always wanted to sing one of Matsuda Seiko's famous songs that everyone knows. Seiko is an idol, right? But she has incredible vocal ability, and people still talk about it constantly. That's amazing, honestly. As a vocalist myself, I thought it was worth challenging a Matsuda Seiko song, and doing it as a duo at this timing felt right.
 
-**Dotchin:** Who knows? We're not going to get all lovey-dovey, right? Not like "I'm the king of love songs" or anything like that.
+Dotchin: Even though it's jazzed up, when I sing it, it comes out sounding poppy. I think that's our characteristic, so this is the typical example of that. In that sense, I think it turned out well.
 
-**Kawahata:** Right, not exactly. But doing a jazzy arrangement concept like this and singing love songs over and over is one approach. And we don't hate love songs at all. So yeah, it's a possibility.
+**Q: "No More," "Sayonara Itoshi no Baby Blues," and "SWEET MEMORIES" are all adult love ballads. Is CHEMISTRY going to be singing adult love songs going forward?**
 
-*The translation stops here. The full interview continues at the source below.*
+Dotchin: I wonder about that. Are we going to get that lovey-dovey? (laughs) It's not like we're "the king of love songs" like Maruten is.
+
+Kawabata: Right, we're not. But doing love songs with jazzy arrangements as a concept like this time is one approach. And I don't dislike love songs at all. So yeah, it could work.
+
+**Q: Including the two one-take recordings from THE FIRST TAKE, this is a six-track release. "You Go Your Way" is a breakup song, and Skoop On Somebody, pioneers of vocal R&B, provided "My Gift to You," which has the lyric "grown up and lost sight of my dreams." Everything feels connected.**
+
+Dotchin: The whole album definitely has that "blue" feeling throughout.
+
+Kawabata: So I think there are different ways to listen to it. We have new songs, new covers, and THE FIRST TAKE. I'd be really happy if people enjoy it in all kinds of settings.
+
+---
+
+## It has the meaning of being a start toward our 25th anniversary in 2026
+
+**Q: And the tour continues. What are your thoughts on the future?**
+
+Kawabata: Everything we've done so far has been great every single time, so I just want to keep having fun with it.
+
+Dotchin: The tour title "BEGINS" means beginning, and while we're not too far ahead in thinking, it has the meaning of being a start toward our 25th anniversary in 2026. From here, I want to keep building excitement with all our fans.
+
+Kawabata: That said, we haven't decided anything about the 25th anniversary yet. Like BAD HOP at the Tokyo Dome or something!?
+
+Dotchin: Ahahaha.
+
+Kawabata: Doing something we've never done before becomes a goal too, and maybe that's good. Rather than just letting the 25th anniversary happen, having a proper theme to aim for gets us motivated and fired up, I think. I'd like to think about what we want to do with that as our target, but first I want us to push through and finish this tour strong.
+
+INTERVIEW & TEXT BY Nagahori Atsuo
+
+---
+
+## Release Information
+
+ON SALE 2024.3.6
+MINI ALBUM **BLUE CHEMISTRY**
+Limited First Edition
+
+Regular Edition
+
+---
+
+## Live Information
+
+CHEMISTRY Hall Tour 2024 "BEGINS"
+https://chemistry-official.net/s/a001/page/schedule_article#id51256
+
+---
+
+## Profile
+
+**CHEMISTRY**
+
+Vocal duo consisting of Dotchin Yoshikuni and Kawabata Kaname. Selected from approximately 20,000 candidates in the male vocalist audition for the TV program "ASAYAN," they debuted as the vocal duo "CHEMISTRY" with the single "PIECES OF A DREAM" on March 7, 2001. Their debut single achieved the remarkable feat of entering the top 10 for 16 consecutive weeks, becoming a million seller. Their first album "The Way We Are" sold 3 million copies. That same year they made their debut appearance on the NHK Kohaku Uta Gassen. "CHEMISTRY" became synonymous with vocal duos, and with total CD sales of 18 million copies, they became a representative artist of Japan. They announced a hiatus in April 2012 but resumed activities in March 2017 after approximately five years. They will celebrate their 25th anniversary in 2026.
+
+CHEMISTRY Official Site
+https://chemistry-official.net/
 
 ---
 
