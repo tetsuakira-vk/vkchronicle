@@ -8,8 +8,6 @@ image: "https://images.weserv.nl/?url=https%3A%2F%2Fwww.club-zy.com%2Fs3%2Fskiya
 related_posts:
   - title: "The THIRTEEN Announce 2027 Comeback Shows & 11th Anniversary Live"
     url: "https://vkchronicle.com/2026/12/the-thirteen-announce-2027-comeback-shows-11th-anniversary-l/"
-  - title: "SiM Announce First 47-Prefecture Tour in 14 Years for 2027"
-    url: "https://vkchronicle.com/2026/12/sim-announce-first-47-prefecture-tour-in-14-years-for-2027/"
   - title: "BUCK∞TICK Announce New Single & Massive 40th Anniversary Plans for 2027"
     url: "https://vkchronicle.com/2026/12/buck-tick-announce-new-single-massive-40th-anniversary-plans/"
 ---

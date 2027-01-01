@@ -10,8 +10,6 @@ related_posts:
     url: "https://vkchronicle.com/2026/12/sadies-marry-announce-december-revival-performance/"
   - title: "Royz to Play First Arena Show at Toyota Arena Tokyo"
     url: "https://vkchronicle.com/2026/12/royz-to-play-first-arena-show-at-toyota-arena-tokyo/"
-  - title: "STARGLOW Launch Osaka Mall Campaign & Arena Tour 2027"
-    url: "https://vkchronicle.com/2026/12/starglow-launch-osaka-mall-campaign-arena-tour-2027/"
 ---
 
 Having wrapped their nationwide "Let's Keep Living" tour, DEZERT is gearing up for something conceptually ambitious: a two-night special event at LINE CUBE SHIBUYA this April that explores life and death through contrasting visual and sonic presentations.

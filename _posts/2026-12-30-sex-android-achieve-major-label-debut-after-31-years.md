@@ -10,8 +10,6 @@ related_posts:
     url: "https://vkchronicle.com/2026/12/slapsly-s-chiyu-leaves-agency-launches-fresh-era/"
   - title: "The THIRTEEN Announce 2027 Comeback Shows & 11th Anniversary Live"
     url: "https://vkchronicle.com/2026/12/the-thirteen-announce-2027-comeback-shows-11th-anniversary-l/"
-  - title: "SiM Announce First 47-Prefecture Tour in 14 Years for 2027"
-    url: "https://vkchronicle.com/2026/12/sim-announce-first-47-prefecture-tour-in-14-years-for-2027/"
 ---
 
 Three decades into their career, SEX-ANDROID have just crossed a milestone many bands never reach: a major label deal. The Tokyo punk rock outfit, who've built a cult following through decades of underground and independent releases, officially announced their major debut this week—a rare achievement for a group that's been quietly carving out their own path since 1993.

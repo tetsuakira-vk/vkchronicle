@@ -6,8 +6,6 @@ labels: ["Visual Kei", "News", "Album Release", "Tour Announcement", "vistlip", 
 source: "https://barks.jp/news/1111944"
 image: "https://images.weserv.nl/?url=https%3A%2F%2Fnew-img.barks.jp%2Fwp-content%2Fuploads%2F2026%2F11%2F27190816%2Fvistlip_%25E3%2582%25A2%25E3%2583%25BC%25E5%2586%2599-1024x682.jpg&w=800&output=jpg"
 related_posts:
-  - title: "MAZZEL Announce Debut Dome Tour for Spring 2027"
-    url: "https://vkchronicle.com/2026/12/mazzel-announce-debut-dome-tour-for-spring-2027/"
   - title: "Chanty Drops \"微熱\" Music Video, Launches 2027 Tour"
     url: "https://vkchronicle.com/2026/12/chanty-drops-music-video-launches-2027-tour/"
   - title: "HALLEY Share \"Where I Belong\" Live Video, Asia Tour Announced"

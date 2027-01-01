@@ -21,7 +21,7 @@ image: "https://images.weserv.nl/?url=https%3A%2F%2Fwww.club-zy.com%2Fs3%2Fskiya
 
 <h3>Arena Ascensions and International Ambitions</h3>
 
-<p>The scene's commercial confidence reached new peaks as mid-tier acts announced major venue upgrades. <a href="https://vkchronicle.com/2026/12/royz-to-play-first-arena-show-at-toyota-arena-tokyo/">Royz will play their first arena show at Toyota Arena Tokyo</a>, while <a href="https://vkchronicle.com/2026/12/mazzel-announce-debut-dome-tour-for-spring-2027/">MAZZEL announced their debut dome tour for spring 2027</a>—a stunning leap for the young act. <a href="https://vkchronicle.com/2026/12/chevon-release-na-ma-ra-mv-announce-2027-arena-tour/">Chevon announced a 2027 arena tour</a>, and <a href="https://vkchronicle.com/2026/12/starglow-launch-osaka-mall-campaign-arena-tour-2027/">STARGLOW launched an arena tour for 2027</a>. On the international front, <a href="https://vkchronicle.com/2026/12/fate-brings-six-vk-acts-to-rome-s-rock-in-roma-2027/">FATE ∞ brings six VK acts to Rome's Rock in Roma 2027</a>, cementing Visual Kei's expanding global footprint. <a href="https://vkchronicle.com/2026/12/halley-share-where-i-belong-live-video-asia-tour-announced/">HALLEY shared a live video for "Where I Belong" and announced an Asia tour</a>, exemplifying the genre's regional reach beyond Japan.</p>
+<p>The scene's commercial confidence reached new peaks as mid-tier acts announced major venue upgrades. <a href="https://vkchronicle.com/2026/12/royz-to-play-first-arena-show-at-toyota-arena-tokyo/">Royz will play their first arena show at Toyota Arena Tokyo</a>. On the international front, <a href="https://vkchronicle.com/2026/12/fate-brings-six-vk-acts-to-rome-s-rock-in-roma-2027/">FATE ∞ brings six VK acts to Rome's Rock in Roma 2027</a>, cementing Visual Kei's expanding global footprint. <a href="https://vkchronicle.com/2026/12/halley-share-where-i-belong-live-video-asia-tour-announced/">HALLEY shared a live video for "Where I Belong" and announced an Asia tour</a>, exemplifying the genre's regional reach beyond Japan.</p>
 
 <h3>Reunions, Farewells, and Roster Shifts</h3>
 
@@ -38,7 +38,6 @@ image: "https://images.weserv.nl/?url=https%3A%2F%2Fwww.club-zy.com%2Fs3%2Fskiya
 <li><a href="https://vkchronicle.com/2026/12/dezert-close-15th-anniversary-tour-with-yuletide-catharsis/">DEZERT closed their 15th anniversary tour</a></li>
 <li><a href="https://vkchronicle.com/2026/12/d-espairsray-announce-first-japan-tour-in-17-years/">D'ESPAIRSRAY announced their first Japan tour in 17 years</a></li>
 <li><a href="https://vkchronicle.com/2026/12/sex-android-achieve-major-label-debut-after-31-years/">SEX-ANDROID achieved major label debut after 31 years</a></li>
-<li><a href="https://vkchronicle.com/2026/12/sim-announce-first-47-prefecture-tour-in-14-years-for-2027/">SiM announced their first 47-prefecture tour in 14 years for 2027</a></li>
 <li><a href="https://vkchronicle.com/2026/12/lynch-announce-zepp-tour-2027-with-new-visual/">lynch. announced Zepp tour 2027</a></li>
 </ul>
 

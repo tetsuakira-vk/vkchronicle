@@ -8,8 +8,6 @@ image: "https://images.weserv.nl/?url=https%3A%2F%2Fwww.club-zy.com%2Fs3%2Fskiya
 related_posts:
   - title: "vistlip Announce 10th Album DIORAMA & 20th Anniversary Tour"
     url: "https://vkchronicle.com/2026/12/vistlip-announce-10th-album-diorama-20th-anniversary-tour/"
-  - title: "MAZZEL Announce Debut Dome Tour for Spring 2027"
-    url: "https://vkchronicle.com/2026/12/mazzel-announce-debut-dome-tour-for-spring-2027/"
   - title: "Chanty Drops \"微熱\" Music Video, Launches 2027 Tour"
     url: "https://vkchronicle.com/2026/12/chanty-drops-music-video-launches-2027-tour/"
 ---

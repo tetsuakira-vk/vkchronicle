@@ -8,8 +8,6 @@ image: "https://images.weserv.nl/?url=http%3A%2F%2Fvijuttoke.com%2Fcontents%2Fwp
 related_posts:
   - title: "Sadie's 'PANDRA' Marks Bold New Chapter With First Full-Length in 12 Years"
     url: "https://vkchronicle.com/2026/12/sadie-s-pandra-marks-bold-new-chapter-with-first-full-length/"
-  - title: "MAZZEL Announce Debut Dome Tour for Spring 2027"
-    url: "https://vkchronicle.com/2026/12/mazzel-announce-debut-dome-tour-for-spring-2027/"
   - title: "FATE ∞ Brings Six VK Acts to Rome's Rock in Roma 2027"
     url: "https://vkchronicle.com/2026/12/fate-brings-six-vk-acts-to-rome-s-rock-in-roma-2027/"
 ---
