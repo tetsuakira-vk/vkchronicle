@@ -7,5 +7,6 @@ permalink: /robots.txt
 User-agent: *
 Disallow: /label/?
 Disallow: /label?
+Disallow: /robot/
 
 Sitemap: {{ site.url }}/sitemap.xml
