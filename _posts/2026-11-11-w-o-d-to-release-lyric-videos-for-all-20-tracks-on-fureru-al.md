@@ -14,7 +14,6 @@ related_posts:
   - title: "GLAY Launch \"EXOFIRE\" Arena Tour, Announce Taiwan Return"
     url: "https://vkchronicle.com/2026/11/glay-launch-exofire-arena-tour-announce-taiwan-return/"
 ---
-
 w.o.d. is pulling out all the stops for their upcoming double album, and fans are in for a treat with an innovative rollout strategy centered around Instagram.
 
 The Tokyo-based Visual Kei act has announced that all 20 tracks from their forthcoming album *Fureru* (Touch) will receive dedicated lyric videos, rolling out simultaneously on November 18, 2026 — the album's official release date. But here's the creative twist: each song gets its own dedicated Instagram account within the "Fureru_files" folder structure currently visible on w.o.d.'s official Instagram. These aren't just standard lyric videos either. Each track-specific account will host handwritten lyrics, exclusive audio snippets you won't hear anywhere else, and exclusive photographs. It's a brilliant way to deepen fan engagement and give people a reason to explore beyond the album itself.
@@ -28,5 +27,3 @@ The Tokyo-based Visual Kei act has announced that all 20 tracks from their forth
 The tracklist spans two discs and includes previously released singles like "ふれる" (Fureru) and "Feelin'" alongside new material like "DIVE," "TOKYO CALLING," "NON-FICTION," and "YOLO."
 
 To celebrate the release, w.o.d. is hosting a one-day pop-up event on November 23 at an undisclosed venue. Anyone presenting a physical copy of *Fureru* gains free entry to exclusive displays and limited merchandise. They're also launching a nationwide 19-venue one-man tour titled "ONE-MAN TOUR 2027 'Fureru'" — fanclub pre-orders are currently open.
-
-![Special bonus items](https://images.weserv.nl/?url=https%3A%2F%2Fnew-img.barks.jp%2Fwp-content%2Fuploads%2F2026%2F11%2F04210147%2F%25E3%2581%25B5%25E3%2582%258C%25E3%2582%258B_%25E7%2589%25B9%25E5%2585%25B8%25E7%2594%25BB%25E5%2583%258F%25E2%2591%25A1%25E4%25B8%2580%25E8%25A

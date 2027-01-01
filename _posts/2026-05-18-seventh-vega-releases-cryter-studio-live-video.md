@@ -14,7 +14,6 @@ related_posts:
   - title: "Plastic Tree Launch \"Strange Fruits\" Anniversary Show in 2026"
     url: "https://vkchronicle.com/2026/05/plastic-tree-launch-strange-fruits-anniversary-show-in-2026/"
 ---
-
 Seventh Vega is treating fans to an intimate peek behind the curtain with their "7thStudio #2" Studio Session Movie Project, rolling out exclusive studio live footage across three specially chosen dates this month.
 
 The Tokyo-based Visual Kei outfit is staggering the release of three studio performance videos throughout May, dropping one track each on the 7th, 17th, and 27th—deliberately selecting dates containing the number 7, a nod to the band's name. The project kicked off on May 7 with "卵と牛乳とレコード" (Eggs, Milk, and Records), a track that won fan votes through Seventh Vega's official newsletter community.
@@ -28,6 +27,3 @@ The production values behind these videos are clearly stellar, with Tatsuya Kawa
 ![Studio session announcement](https://images.weserv.nl/?url=https%3A%2F%2Fnew-img.barks.jp%2Fwp-content%2Fuploads%2F2026%2F05%2F07184932%2F2026.05.07_20%25E6%2599%258230%25E5%2588%2586%25E8%25A7%25A3%25E7%25A6%2581_7thSense_%25E5%2591%258A%25E7%259F%25A5%25E7%2594%25BB%25E5%2583%258F_FIX-724x1024.jpg&w=800&output=jpg)
 
 Fans won't have to wait long for the final reveal. The third and final studio live video drops May 27 at 7 PM JST—though the band is keeping the track selection under wraps for now. All videos are available on Seventh Vega's official YouTube channel, so head there to catch what you've missed and stay tuned for the grand finale of "7thStudio #2."
-
-TITLE: Seventh Vega Releases "Cryter" Studio Live Video
-LABELS: News, Studio Session, Seventh Vega, Live Performance

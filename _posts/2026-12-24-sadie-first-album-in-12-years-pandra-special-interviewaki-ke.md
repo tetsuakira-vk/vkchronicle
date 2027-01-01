@@ -7,7 +7,6 @@ labels: ["Interviews", "Translated Interview", "Sadie"]
 source_url: "https://barks.jp/news/1112036"
 source_name: "barks.jp"
 ---
-
 *This interview was originally published in Japanese on [barks.jp](https://barks.jp/news/1112036). Translated by VK Chronicle.*
 
 ---
@@ -139,8 +138,7 @@ Catalog #: TMZR-1048 / ¥6,000 (tax included)
 CD (10 tracks) + MCARD (individual & group artwork, 6 types total, 1 random card included)
 Specifications: Three-flap slipcase, 36-page booklet
 
-**CD Track List**
-01.
+*The translation stops here. The full interview continues at the source below.*
 
 ---
 

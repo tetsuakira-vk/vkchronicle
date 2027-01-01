@@ -7,7 +7,6 @@ labels: ["Interviews", "Translated Interview", "BabyKingdom"]
 source_url: "https://barks.jp/news/1048205"
 source_name: "barks.jp"
 ---
-
 *This interview was originally published in Japanese on [barks.jp](https://barks.jp/news/1048205). Translated by VK Chronicle.*
 
 ---
@@ -148,7 +147,9 @@ This work was created with the theme of "discovering happiness hidden in everyda
 
 **Q: Not at all. Very educational, thank you.**
 
-**Shiki:** The kind of focused, concentrated sound I was aiming for—that pinpointed frequency—was essential for this song. Figuring out how to coexist with my desired sound and what BabyKingdom wants to express is something I
+**Shiki:** The kind of focused, concentrated sound I was aiming for—that pinpointed frequency—was essential for this song.
+
+*The translation stops here. The full interview continues at the source below.*
 
 ---
 

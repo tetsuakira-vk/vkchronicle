@@ -7,7 +7,6 @@ labels: ["Interviews", "Translated Interview", "ClariS"]
 source_url: "https://www.thefirsttimes.jp/interview/0000352415/"
 source_name: "thefirsttimes.jp"
 ---
-
 *This interview was originally published in Japanese on [thefirsttimes.jp](https://www.thefirsttimes.jp/interview/0000352415/). Translated by VK Chronicle.*
 
 ---
@@ -192,7 +191,7 @@ ClariS has released their new single "ふぉりら." Coming three months after t
 
 **Clara:** I get dyed over immediately! "This bangs style looks good," "I like the angle of your eyebrows today"—you say things like that. I take it seriously and end up getting dyed more and more Karen colors, so I relate to this a lot. It's not just romance, but singing this song made me think about Karen a bit.
 
-**Karen:** While listening to Clara talk just now, I was wondering if I'm also the type to get dyed
+*The translation stops here. The full interview continues at the source below.*
 
 ---
 

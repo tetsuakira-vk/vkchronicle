@@ -15,7 +15,6 @@ related_posts:
   - title: "Necrytalkie Release \"Bibibibeat,\" Debut Animated MV"
     url: "https://vkchronicle.com/2026/12/necrytalkie-release-bibibibeat-debut-animated-mv/"
 ---
-
 After two decades of building one of Visual Kei's most conceptually ambitious solo careers, ASAGI is marking the milestone with *Opera Omnia*—a lavish 6-disc complete best compilation that distills two decades of artistic evolution into a single sweeping statement.
 
 The jacket artwork alone is worth the price of admission: a sprawling visual collage that merges costumes from past releases, characters spanning ASAGI's narrative universe, and fantastical imagery into what the artist describes as an "epic scroll painting" of their entire solo catalog. It's quintessentially ASAGI—where Eastern and Western aesthetics collide, light wars with shadow, and ornate grandeur brushes against ethereal mystery.
@@ -27,5 +26,3 @@ Pre-orders are now live through the official Rosen Kranz Shop, with several tier
 A full tour schedule runs from December through February 2027, anchored by legendary support musicians including HIRO (La'cryma Christi), guitarist ギル (Angelo, ex-Vidoll), and rotating bassists 亜季 and YUCHI. The tour culminates in a final show at BLAZE GOTANDA (February 20–21) and a special "Neko no Me" live session on February 22.
 
 The 20th Anniversary Special Set is strictly limited and may sell out early, so if you're considering it, don't wait. Head to the official Rosen Kranz Shop to explore purchase options and event details. For the complete rundown of setlists, guest musicians, and even a song compatibility quiz, visit the anniversary campaign site through GOD CHILD RECORDS.
-
-TITLE: ASAGI Unveils "Opera Omnia" for 20th Anniversary Milestone

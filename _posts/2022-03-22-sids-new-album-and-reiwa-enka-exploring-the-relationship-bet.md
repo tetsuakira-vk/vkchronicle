@@ -7,7 +7,6 @@ labels: ["Interviews", "Translated Interview", "SID"]
 source_url: "https://www.thefirsttimes.jp/interview/0000093940/"
 source_name: "thefirsttimes.jp"
 ---
-
 *This interview was originally published in Japanese on [thefirsttimes.jp](https://www.thefirsttimes.jp/interview/0000093940/). Translated by VK Chronicle.*
 
 ---
@@ -180,9 +179,7 @@ Mao: Going back to what I mentioned at the start—bands were doing kayōkyoku-l
 
 Mao: Exactly. But that's not what's good about kayōkyoku. The appeal is quiet playing and subtle singing, but nobody's doing that. It was hard to find members who could. But this lineup can do it. That became one of our biggest weapons. This time, looking at that again was really good.
 
-## A Perfect Balance Where Newness and Nostalgia Blend
-
-**Q: Which song in the album do you feel most embodies Reiwa Kayōkyoku
+*The translation stops here. The full interview continues at the source below.*
 
 ---
 

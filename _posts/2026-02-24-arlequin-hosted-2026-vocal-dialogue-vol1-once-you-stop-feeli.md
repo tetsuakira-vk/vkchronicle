@@ -7,7 +7,6 @@ labels: ["Interviews", "Translated Interview", "Akatsuki"]
 source_url: "https://barks.jp/news/1046014"
 source_name: "barks.jp"
 ---
-
 *This interview was originally published in Japanese on [barks.jp](https://barks.jp/news/1046014). Translated by VK Chronicle.*
 
 ---
@@ -114,7 +113,7 @@ Akatsuki: I'm more of a person who looks at SNS, but the thing is, I don't liste
 
 Akatsuki: I want to do a live where Chiaki can really feel that "don't you have more to say?" kind of thing from <VISUAL SCARLET>. I want to reach a level where I can convey my own message. Honestly, I think the sold-out tickets are just because of the bands performing. Even accounting for the relationship with us being part of it, that's probably the main factor, but I have no intention of just accepting what's been given to us. Even toward DEZERT, it might sound grandiose, but I want to return something to you guys before I die. Selfishly. Rather than something specific, I want us to do what we need to do and become the kind of presence that can create a cool event standing shoulder to shoulder again. I've decided that's what we'll be, so I want to show both what we can show that day and the future we're seeking after. The other bands too—some give words up close, some watch from a distance, some speak through their backs, they've given us various things at different timings. I want to show that we've received those things and we're standing here now with our chests out, and Arlequin is a band doing that properly. Of course, for the fans who chose this day and this place too.
 
-**Q: So rather than bands clashing intensely, this is about showing Arlequin now, with members
+*The translation stops here. The full interview continues at the source below.*
 
 ---
 

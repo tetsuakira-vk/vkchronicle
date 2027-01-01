@@ -7,7 +7,6 @@ labels: ["Interviews", "Translated Interview", "D'ESPAIRS RAY"]
 source_url: "https://barks.jp/news/1066817"
 source_name: "barks.jp"
 ---
-
 *This interview was originally published in Japanese on [barks.jp](https://barks.jp/news/1066817). Translated by VK Chronicle.*
 
 ---
@@ -114,8 +113,6 @@ From their disbandment in June 2011 to their revival——the members spoke dire
 
 **Q: How did it feel actually playing it?**
 
-
-
 **TSUKASA:** This is about the live, not recording, but the A-melody felt a bit slow even though it's two-beat, but when the chorus opened up, it felt really right. I felt like I was able to play it with this expansive atmosphere that conveys what D'ESPAIRSRAY will be going forward.
 
 **Q: ZERO, what's your perspective on the revival's first single "RAPTURE"?**
@@ -136,7 +133,9 @@ From their disbandment in June 2011 to their revival——the members spoke dire
 
 **HIZUMI:** Time efficiency went up, right (laughs).
 
-**Karyu:** Earlier ZERO was talking about "each person taking responsibility for their own sound." Back then I chose all the takes myself. Now it's more about deleg
+**Karyu:** Earlier ZERO was talking about "each person taking responsibility for their own sound." Back then I chose all the takes myself.
+
+*The translation stops here. The full interview continues at the source below.*
 
 ---
 

@@ -9,7 +9,6 @@ source_name: "barks.jp"
 redirect_from:
   - /2026/12/kisaki-reflects-on-50-years-i-ll-be-a-musician-until-i-die/
 ---
-
 *This interview was originally published in Japanese on [barks.jp](https://barks.jp/news/1108068). Translated by VK Chronicle.*
 
 ---
@@ -112,7 +111,9 @@ KISAKI: Yes. When I read the film's script, the protagonist was going forward to
 
 **Q: Is the insert song an unreleased track?**
 
-KISAKI: When I gave them my albums, they said it would fit the movie better to use songs from the albums, so I'm leaving it to them. The film's theme song is "BRAND NEW CODE," and there's a song called "Brand New World" in *Voice in Sadness*, so the producer got excited about that
+KISAKI: When I gave them my albums, they said it would fit the movie better to use songs from the albums, so I'm leaving it to them.
+
+*The translation stops here. The full interview continues at the source below.*
 
 ---
 

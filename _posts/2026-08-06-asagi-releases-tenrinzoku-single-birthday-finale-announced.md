@@ -15,7 +15,6 @@ related_posts:
   - title: "Sick² Release \"Mouth to Mouth\" Single, Launch Nationwide Tour"
     url: "https://vkchronicle.com/2026/07/sick-release-mouth-to-mouth-single-launch-nationwide-tour/"
 ---
-
 After two decades as a solo artist, ASAGI—the enigmatic vocalist and creative force behind some of Visual Kei's most theatrical and lore-driven projects—has unveiled a work that transcends the typical single release format. "Tenrinzoku" (Celestial Prison) arrived on August 6, 2026, marking not just a musical milestone but a narrative culmination that's been building across his entire 20th-anniversary year.
 
 The conceptual backbone draws from the Jinwu (Golden Crow), a three-legged solar bird from East Asian legend. ASAGI has woven this mythological creature into his sprawling fictional universe, crafting an elaborate epic that intersects with the mythology of his lunar-realm storytelling. The accompanying music video spares no visual extravagance: a throne ignited by solar heat, colossal black wings, countless chains, and meticulously rendered representations of the crow's third leg. The result is a densely layered visual experience designed to reveal new details with each viewing.
@@ -31,13 +30,3 @@ VIP S-tier tickets (¥22,000) come bundled with exclusive collector's items: a l
 The release is now available across all major streaming and download platforms worldwide. General tickets (¥6,600–¥11,000) for the birthday show go on sale August 21 via Pia's ticketing system.
 
 To pre-order or access the single, visit the official link at linkco.re/tmDpvMYz. Tickets are available through the Pia ticketing platform—visit w.pia.jp/t/asagi-2026/ for the general admission sale.
-
-TITLE: ASAGI Announces 20th Anniversary Birthday Show at Spotify O-EAST
-
-LABELS: News, Tour Announcement, ASAGI
-
-CONTENT:
-
-ASAGI has unveiled complete ticketing details for the culmination of his 20-year solo career celebration: a landmark birthday performance at Spotify O-EAST on August 28, 2026. This final "execution" of the "Tenrinzoku" narrative marks the full realization of a conceptual project that has stretched across multiple venues and storytelling mediums.
-
-The tiered ticket structure accommodates various fan levels. VIP D FC (fan club) priority S-tickets at ¥22,000 grant front-row VIP seating plus exclusive merchandise including a limited DVD featuring the "Tenrinzoku" music video with behind-the-scenes material, a personalized "confession card," actual chains from the MV, and a Jinwu feather specimen

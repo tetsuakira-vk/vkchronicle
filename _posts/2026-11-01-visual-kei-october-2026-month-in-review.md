@@ -5,7 +5,6 @@ date: 2026-11-01T14:37:24.548Z
 labels: ["Month in Review", "Visual Kei", "News"]
 image: "https://images.weserv.nl/?url=https%3A%2F%2Fwww.club-zy.com%2Fs3%2Fskiyaki%2Fuploads%2Fckeditor%2Fpictures%2F888740%2Fcontent_iq_sam.jpg&w=1200&output=jpg"
 ---
-
 <h2>October 2026 in Review: Autumn Brings Farewells, Comebacks, and Career Milestones Across the Visual Kei Scene</h2>
 
 <p>October reminded us why Visual Kei endures: a month of bittersweet goodbyes mixed with triumphant returns, genre-pushing new music, and the kind of career moments that define a scene's history.</p>
@@ -26,11 +25,6 @@ image: "https://images.weserv.nl/?url=https%3A%2F%2Fwww.club-zy.com%2Fs3%2Fskiya
 <h3>Collabs & Spin-offs: The Interconnected Web</h3>
 
 <p><a href="https://vkchronicle.com/2026/10/plastic-tree-s-arumura-mucc-s-tatsurou-unite-in-electric-two/">Plastic Tree's Arumura and MUCC's Tatsurou united for an electric two-man show</a>, while <a href="https://vkchronicle.com/2026/10/vinyl-unplugged-shinjuku-shinon-kai-team-for-spring-live/">VINYL unplugged and Shinjuku Shinon-kai teamed for a spring live</a>. <a href="https://vkchronicle.com/2026/10/yui-umbrella-solo-project-announces-emergency-2-man-show/">Yui's solo project 路地裏堂 announced an emergency two-man show</a>, expanding the solo project ecosystem further.</p>
-
-<h3>Also This Month</h3>
-
-<ul>
-<li><a href="https://vkchronicle.com/2026/10/miku-antic-kaf-covers-oxt-s-grateful-story
 
 <p style="margin-top:2em;padding-top:1em;border-top:1px solid rgba(255,255,255,0.08);font-size:0.85rem;color:#999;">
   This roundup covers 53 posts published during October 2026.

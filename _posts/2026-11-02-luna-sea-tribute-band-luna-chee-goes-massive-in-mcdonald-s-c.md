@@ -16,7 +16,6 @@ related_posts:
   - title: "IQ99 Drop First Halloween Song 'Oh!透明大作戦' MV"
     url: "https://vkchronicle.com/2026/10/iq99-drop-first-halloween-song-oh-mv/"
 ---
-
 LUNA SEA's official tribute band LUNA CHEE is back and bigger than ever. The group returns for a new McDonald's commercial campaign launching November 3, 2026, but this time they've evolved from a novelty act into a full-scale 100-piece ensemble that captures something genuinely spectacular about Visual Kei's theatrical DNA.
 
 For those unfamiliar: LUNA SEA stands as one of Visual Kei's most influential acts, their 1990s output defining the genre's gothic elegance and musical sophistication. LUNA CHEE initially emerged as a playful homage, with child actor Kato Seishiro channeling frontman RYUICHI's iconic aesthetic for McDonald's "Cheese Cheese" menu promotion last year. The concept was simple but effective—fast food branded through Visual Kei reverence.
@@ -29,4 +28,4 @@ The shoot itself became legendary territory. LUNA SEA's bassist J made a surpris
 
 ![CM promotional visual](https://images.weserv.nl/?url=https%3A%2F%2Fnew-img.barks.jp%2Fwp-content%2Fuploads%2F2026%2F11%2F02141537%2F%25E3%2583%2581%25E3%2583%25BC%25E3%2583%2581%25E3%2583%25BC%25E3%2580%258C%25E3%2581%25BF%25E3%2582%2593%25E3%2581%25AA%25E3%2581%25A7%25E3%2583%25AB%25E3%2583%258A%25E3%2583%2581%25E3%2583%25BC%25E3%2580%258D%25E7%25AF%2587%25EF%25BC%258830%25E7%25A7%2592%25EF%25BC%2589CM%25E3%2582%25AB%25E3%2583%2583%25E3%2583%25889-1024x576.jpg&w=800&output=jpg)
 
-The accompanying "Cheese Cheese" menu promotion runs through late November, featuring items like the "Cheese Cheese Double Cheese Burger" and "Cheese Cheese Teriyaki Chicken Juicy Mac"—the branding pun working overtime. McDonald
+The accompanying "Cheese Cheese" menu promotion runs through late November, featuring items like the "Cheese Cheese Double Cheese Burger" and "Cheese Cheese Teriyaki Chicken Juicy Mac"—the branding pun working overtime.

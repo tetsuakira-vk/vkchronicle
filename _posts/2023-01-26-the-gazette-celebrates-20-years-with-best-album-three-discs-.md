@@ -7,7 +7,6 @@ labels: ["Interviews", "Translated Interview", "the GazettE"]
 source_url: "https://www.thefirsttimes.jp/interview/0000238592/"
 source_name: "thefirsttimes.jp"
 ---
-
 *This interview was originally published in Japanese on [thefirsttimes.jp](https://www.thefirsttimes.jp/interview/0000238592/). Translated by VK Chronicle.*
 
 ---
@@ -202,18 +201,7 @@ the GazettE has completed their 20th anniversary best album, *the GazettE 20TH A
 
 **Reita:** These three discs are distributed with great balance so they feel like one complete live performance. We really want people to listen to all three sides and come see us live. A live show is where you can experience all three of these facets at once.
 
----
-
-**Interview & Text by Ryosuke Aragane**
-
-## Release Information
-
-**2022.12.21 ON SALE**  
-ALBUM *the GazettE 20TH ANNIVERSARY BEST ALBUM HETERODOXY-DIVIDED 3 CONCEPTS-*
-
-## Profile
-
-**the GazettE** – RUKI (Vo), Rei (Gu), Aoi (Gu), Reita (Ba), Kai (
+*The translation stops here. The full interview continues at the source below.*
 
 ---
 

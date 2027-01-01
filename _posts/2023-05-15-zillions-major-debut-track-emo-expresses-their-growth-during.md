@@ -7,7 +7,6 @@ labels: ["Interviews", "Translated Interview", "ZILLION"]
 source_url: "https://www.thefirsttimes.jp/interview/0000278785/"
 source_name: "thefirsttimes.jp"
 ---
-
 *This interview was originally published in Japanese on [thefirsttimes.jp](https://www.thefirsttimes.jp/interview/0000278785/). Translated by VK Chronicle.*
 
 ---
@@ -172,7 +171,9 @@ ZILLION, an 8-member mixed-gender dance vocal group formed from over 5,000 appli
 
 **TYRA:** Also, it's not all in the final video, but there were lots of old cars. We each took photos in front of cars, so we hope fans enjoy the MV behind-the-scenes stuff too.
 
-**KEIJI:** I have a scene where LUNA ties me up with string. We used a fisheye lens placed on the ground shooting from close distance, so I was pretty nervous at first, but the strange world it created was interesting too. I hope people notice that, but this song has very energetic dancing
+**KEIJI:** I have a scene where LUNA ties me up with string. We used a fisheye lens placed on the ground shooting from close distance, so I was pretty nervous at first, but the strange world it created was interesting too.
+
+*The translation stops here. The full interview continues at the source below.*
 
 ---
 

@@ -7,7 +7,6 @@ labels: ["Interviews", "Translated Interview", "ZILLION"]
 source_url: "https://www.thefirsttimes.jp/interview/0000106698/"
 source_name: "thefirsttimes.jp"
 ---
-
 *This interview was originally published in Japanese on [thefirsttimes.jp](https://www.thefirsttimes.jp/interview/0000106698/). Translated by VK Chronicle.*
 
 ---
@@ -251,7 +250,7 @@ PHOTO BY Yuki Ohashi
 
 **Kashin:** Kaora is 16 years old from Toyama Prefecture—an energetic tomboy.
 
-**Kaora:** More like I
+*The translation stops here. The full interview continues at the source below.*
 
 ---
 

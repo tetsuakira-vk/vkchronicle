@@ -5,7 +5,6 @@ date: 2026-10-01T14:56:38.411Z
 labels: ["Month in Review", "Visual Kei", "News"]
 image: "https://images.weserv.nl/?url=https%3A%2F%2Fwww.club-zy.com%2Fs3%2Fskiyaki%2Fuploads%2Fckeditor%2Fpictures%2F880432%2Fcontent_mao.jpg&w=1200&output=jpg"
 ---
-
 <h2>VK Chronicle Month in Review: September 2026</h2>
 
 <p>September proved that Visual Kei's appetite for anniversaries, international expansion, and bold creative reinvention shows no signs of slowing down—and the scene ate well.</p>
@@ -29,7 +28,7 @@ image: "https://images.weserv.nl/?url=https%3A%2F%2Fwww.club-zy.com%2Fs3%2Fskiya
 <li><a href="https://vkchronicle.com/2026/09/annie-s-black-s-lost-album-departure-arrives-on-streaming/">Annie's Black's lost album "departure" arrived on streaming</a></li>
 <li><a href="https://vkchronicle.com/2026/09/dexcore-announce-december-extra-shows-ahead-of-10th-annivers/">DEXCORE announced December extra shows ahead of their 10th anniversary</a></li>
 <li><a href="https://vkchronicle.com/2026/09/nomelon-nolemon-launch-first-headlining-two-man-tour-canvs/">NOMELON NOLEMON launched their first headlining two-man tour, "CANVS"</a></li>
-<li><a href="https://vkchronicle.com/2026/09/arlequin-welcomes-new-drummer-ryo-five-piece-era-begins/">Arlequin welcomed new drummer Ryo</a> and <a href="https://vkchronicle.com/2026/09/mucc-s-yukke-birthday-live-2026-embraces-90s-vk-nostalgia/">
+</ul>
 
 <p style="margin-top:2em;padding-top:1em;border-top:1px solid rgba(255,255,255,0.08);font-size:0.85rem;color:#999;">
   This roundup covers 40 posts published during September 2026.

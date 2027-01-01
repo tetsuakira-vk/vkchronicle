@@ -14,7 +14,6 @@ related_posts:
   - title: "D'ESPAIRSRAY Release \"RAPTURE\" Live DVD, Plan Member Events"
     url: "https://vkchronicle.com/2026/12/d-espairsray-release-rapture-live-dvd-plan-member-events/"
 ---
-
 Petit Brabancon are expanding their official bootleg archive with the fifth installment in their Bootleg Series, centered around their March 2026 Nagoya performance. For fans who've been following the band's meteoric rise, this is essential documentation of their raw live energy as they approach their fifth anniversary.
 
 Petit Brabancon have established themselves as one of Japan's most dynamic contemporary Visual Kei acts, known for their theatrical intensity and genre-defying approach to rock music. The bootleg series model—offering video, audio, exclusive merch, and ticket presale access—has become their signature way of keeping fans invested between major releases.
@@ -36,7 +35,3 @@ The package costs ¥11,000 (approximately $75 USD). Early preorders run December
 **Where to Order**
 
 Head to the official Petit Brabancon store to secure your copy: **petitbrabancon-thou.com**. Follow their official channels for updates on upcoming tour dates and future bootleg releases.
-
-TITLE: Petit Brabancon Release Bootleg Vol.5 with Unreleased "Psychobrain"
-
-LABELS: News, Live Release, Petit Brabancon, Japanese Visual Kei

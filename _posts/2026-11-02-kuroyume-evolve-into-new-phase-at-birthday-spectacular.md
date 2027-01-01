@@ -13,7 +13,6 @@ related_posts:
   - title: "the GazettE Release Demo Tracks During Challenging Period"
     url: "https://vkchronicle.com/2026/10/the-gazette-release-demo-tracks-during-challenging-period/"
 ---
-
 When a band resurrects itself after a decade away, the real test isn't whether they can play the hits—it's whether they can still grow. Kuroyume proved they're doing exactly that on October 30th, delivering a landmark show at Tokyo's Line Cube Shibuya that doubled as both a birthday celebration for vocalist Kiyoharu and a sneak preview of where the band heads next.
 
 Since their dramatic reunion in February 2025, Kuroyume has been on a creative tear. This year alone brought two reworked albums—CORKSCREW 2026 and Drug Treatment 2026—plus an ambitious three-night arena run at Toyota Arena Tokyo. But this particular show felt different. The setlist was bold in a way that suggested the band isn't just reliving past glories; they're actively reshaping their sound for a new era.
@@ -29,5 +28,3 @@ The magic extended to fan favorites. "MARIA" received a fresh arrangement that p
 ![Kiyoharu performing vocals](https://images.weserv.nl/?url=https%3A%2F%2Fnew-img.barks.jp%2Fwp-content%2Fuploads%2F2026%2F11%2F02151402%2F%25E9%259C%2591%25EF%25BD%25BD%25E8%259C%2589%25EF%25A3%25B0%25E7%25B9%25A7%25EF%25BD%25BB%25E7%25B9%259D%25EF%25BD%25AC%25E7%25B9%25A7%25EF%25BD%25AF%25E7%25B9%259D%25E3%2583%25BB261030_mori_0146-1024x683.jpg&w=800&output=jpg)
 
 Most crucially, Kiyoharu announced that both Kato and Kurihara will make partial appearances on the upcoming Kuroyume 2027 Zepp Tour, launching in February. That's not a one-off collaboration—that's the band's future taking shape in real time.
-
-For Western fans watching from afar, this show represents something worth celebrating: a band that could've simply

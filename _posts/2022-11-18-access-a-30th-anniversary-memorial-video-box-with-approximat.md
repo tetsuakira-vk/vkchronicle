@@ -7,7 +7,6 @@ labels: ["Interviews", "Translated Interview", "access"]
 source_url: "https://www.thefirsttimes.jp/interview/0000211494/"
 source_name: "thefirsttimes.jp"
 ---
-
 *This interview was originally published in Japanese on [thefirsttimes.jp](https://www.thefirsttimes.jp/interview/0000211494/). Translated by VK Chronicle.*
 
 ---
@@ -210,7 +209,9 @@ Exactly 30 years since their debut in November 1992. In a music world that under
 
 **Q:** Whether it's sound or image, the original is the same—it's just that data processing methods and speeds have advanced dramatically.
 
-**Asakura:** Of course each era's work has its own charm. When you stumble across old footage on YouTube, the image quality and color palette are unique to their time. Just recently while checking data for a distributed track, I found myself thinking an mp3 file was cool. When releases shifted to distribution, I was really sensitive to the change in sound quality, but each era has its own sound
+**Asakura:** Of course each era's work has its own charm. When you stumble across old footage on YouTube, the image quality and color palette are unique to their time. Just recently while checking data for a distributed track, I found myself thinking an mp3 file was cool.
+
+*The translation stops here. The full interview continues at the source below.*
 
 ---
 

@@ -5,7 +5,6 @@ date: 2026-09-01T12:53:50.823Z
 labels: ["Month in Review", "Visual Kei", "News"]
 image: "https://images.weserv.nl/?url=https%3A%2F%2Fnew-img.barks.jp%2Fwp-content%2Fuploads%2F2026%2F08%2F31144244%2FkurayamisakaLVKV.jpg&w=1200&output=jpg"
 ---
-
 <h2>August 2026 in Review: A Month of Legends, New Blood, and Surprise Comebacks</h2>
 
 <p>August delivered one of the year's most eclectic months for Visual Kei—a perfect storm of veteran acts reclaiming the spotlight, promising newcomers making bold debuts, and the scene's deep archive finally getting its due.</p>
@@ -31,7 +30,7 @@ image: "https://images.weserv.nl/?url=https%3A%2F%2Fnew-img.barks.jp%2Fwp-conten
 <li><a href="https://vkchronicle.com/2026/08/ambition-label-celebrates-2nd-anniversary-with-two-day-event/">Ambition Label celebrated its 2nd anniversary with a two-day event</a></li>
 <li><a href="https://vkchronicle.com/2026/08/d-espairsray-kirito-s-historic-two-man-show-reunites-visual-/">D'ESPAIRSRAY & KIRITO's historic two-man show reunited Visual Kei worlds</a></li>
 <li><a href="https://vkchronicle.com/2026/08/seth-on-moi-dix-mois-evolution-european-return/">Seth discussed Moi dix Mois' evolution and European return</a></li>
-<li><a href="https://vkchronicle.com/2026/08/machine-melts-minds-at-revive-spirits-tour-finale/">machine melted minds at the REV
+</ul>
 
 <p style="margin-top:2em;padding-top:1em;border-top:1px solid rgba(255,255,255,0.08);font-size:0.85rem;color:#999;">
   This roundup covers 48 posts published during August 2026.

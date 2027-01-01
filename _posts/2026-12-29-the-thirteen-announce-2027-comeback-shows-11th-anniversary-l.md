@@ -13,7 +13,6 @@ related_posts:
   - title: "NIGHTMARE Return With First Album in 5 Years: PILGRIM"
     url: "https://vkchronicle.com/2026/12/nightmare-return-with-first-album-in-5-years-pilgrim/"
 ---
-
 The THIRTEEN are stepping boldly into 2027 with two landmark performances that signal a fresh chapter for the Tokyo-based Visual Kei outfit.
 
 For those less familiar with the band, The THIRTEEN have been a fixture in Japan's underground rock scene since their formation in 2016, blending aggressive instrumentation with theatrical presentation—hallmarks of the Visual Kei aesthetic. After over a decade of refining their sound and building a dedicated fanbase, they're ready to prove that the best is still ahead.
@@ -31,7 +30,3 @@ Just over a month later, on March 27, The THIRTEEN will mark their 11th annivers
 The band's trajectory suggests they won't rest on the achievements of their first eleven years. Instead, expect these shows to be a declaration of renewed ambition—a promise that The THIRTEEN's most defining work may still be unwritten.
 
 Both shows open at 5:30 PM, with performances beginning at 6:00 PM. Full ticket details will be announced soon on the band's official channels, so fans should stay tuned to their social media and streaming platforms for further updates and any new material they may release in the lead-up to these shows.
-
-TITLE: The THIRTEEN Announce 2027 Comeback Shows & 11th Anniversary Live
-
-LABELS: News, The THIRTEEN, Live Announcement, Japanese Visual Kei

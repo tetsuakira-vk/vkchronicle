@@ -7,7 +7,6 @@ labels: ["Interviews", "Translated Interview", "ZILLION"]
 source_url: "https://www.thefirsttimes.jp/interview/0000141831/"
 source_name: "thefirsttimes.jp"
 ---
-
 *This interview was originally published in Japanese on [thefirsttimes.jp](https://www.thefirsttimes.jp/interview/0000141831/). Translated by VK Chronicle.*
 
 ---
@@ -156,7 +155,9 @@ INTERVIEW & TEXT BY Hisakatsu Tanaka / PHOTO BY Nobuyuki Seki
 
 **Q: You've been active in both television and YouTube, Kitazawa-san. Do you feel a difference between the two?**
 
-**Kitazawa:** I want to approach it differently so that more people will watch soccer. And environments and grounds alone don't develop soccer players—so I'm always thinking about what needs to be done for that. That
+**Kitazawa:** I want to approach it differently so that more people will watch soccer. And environments and grounds alone don't develop soccer players—so I'm always thinking about what needs to be done for that.
+
+*The translation stops here. The full interview continues at the source below.*
 
 ---
 

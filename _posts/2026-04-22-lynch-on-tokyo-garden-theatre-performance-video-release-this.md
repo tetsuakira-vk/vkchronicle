@@ -7,7 +7,6 @@ labels: ["Interviews", "Translated Interview", "lynch."]
 source_url: "https://barks.jp/news/1062580"
 source_name: "barks.jp"
 ---
-
 *This interview was originally published in Japanese on [barks.jp](https://barks.jp/news/1062580). Translated by VK Chronicle.*
 
 ---
@@ -154,7 +153,7 @@ The two-disc set contains the live performance on one disc, while the other feat
 
 **Akinori:** This might be a bit of a tangent, but until about ten years ago, the music and band scene was cycling through new styles and techniques at breakneck speed, and there was a lot of experimentation with incorporating those things. But lately, I think there are more bands focusing on deepening their own trusted style. Rather than chasing newness, there's more of a focus on confronting yourselves and asking, "Is this really necessary for us?"
 
-**Q: Just as the year-end live captured in this video was a summary of the 20th anniversary arc, the next album should demonstrate how lynch. moves forward based on everything that's come before. And
+*The translation stops here. The full interview continues at the source below.*
 
 ---
 

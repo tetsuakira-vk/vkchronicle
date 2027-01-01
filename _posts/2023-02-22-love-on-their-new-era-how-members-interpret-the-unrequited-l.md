@@ -7,7 +7,6 @@ labels: ["Interviews", "Translated Interview", "=LOVE"]
 source_url: "https://www.thefirsttimes.jp/interview/0000249252/"
 source_name: "thefirsttimes.jp"
 ---
-
 *This interview was originally published in Japanese on [thefirsttimes.jp](https://www.thefirsttimes.jp/interview/0000249252/). Translated by VK Chronicle.*
 
 ---
@@ -158,7 +157,7 @@ source_name: "thefirsttimes.jp"
 
 **高松:** I was definitely overeating. They told me to take it easier. It was just that good!
 
-**瀧脇:** (laughs) 花ちゃん (大場) was a flower shop worker, みりに
+*The translation stops here. The full interview continues at the source below.*
 
 ---
 

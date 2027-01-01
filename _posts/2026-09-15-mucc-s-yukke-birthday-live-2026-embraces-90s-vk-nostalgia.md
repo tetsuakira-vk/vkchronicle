@@ -13,7 +13,6 @@ related_posts:
   - title: "TØ-MA Announces Third Single \"BLAZE OUT\" for September 25"
     url: "https://vkchronicle.com/2026/09/t-ma-announces-third-single-blaze-out-for-september-25/"
 ---
-
 MUCC is pulling out all the stops for vocalist YUKKE's 47th birthday celebration this November, and the lineup they've assembled is nothing short of legendary.
 
 The iconic Tokyo Visual Kei act will host **YUKKE (5) 47th BIRTHDAY LIVE "†集会†" (Syūkai)** on November 5th at Yokohama Bay Hall. The cryptic title—featuring those signature dagger crosses—is a deliberate nod to '90s Visual Kei aesthetics that will make longtime fans immediately understand the reference. For those steeped in the golden age of VK, the imagery evokes a very specific time and place in the scene's history, adding layers of meaning to what's already shaping up to be an unmissable event.
@@ -34,5 +33,3 @@ YUKKE has also hinted at special photo installations exclusive to the venue, add
 - **Doors:** 5:00 PM / **Start:** 6:00 PM
 
 Ticket pre-sales via MUCC's official fan club app "朱ゥノ吐+" begin **September 15 at 12:00 PM JST**. Check MUCC's official channels for further ticketing information and lineup confirmations.
-
-TITLE: MUCC's YUKKE Birthday Live 2026 Embraces '90s VK Nostalgia

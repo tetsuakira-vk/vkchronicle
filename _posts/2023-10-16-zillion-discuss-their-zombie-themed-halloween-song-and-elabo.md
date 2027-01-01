@@ -7,7 +7,6 @@ labels: ["Interviews", "Translated Interview", "ZILLION"]
 source_url: "https://www.thefirsttimes.jp/interview/0000336440/"
 source_name: "thefirsttimes.jp"
 ---
-
 *This interview was originally published in Japanese on [thefirsttimes.jp](https://www.thefirsttimes.jp/interview/0000336440/). Translated by VK Chronicle.*
 
 ---
@@ -182,7 +181,9 @@ And with our second major single "Nightmare," we hope our feelings about wanting
 
 **TYRA:** Getting a track from ☆Taku Takahashi was already something to be incredibly grateful for. It felt like a challenge—setting a higher bar than we normally do, something to push ourselves beyond. It's been a time of self-reflection for us, and I think the "Nightmare" production period has really helped us grow. We can't waste this chance. If we keep working steadily, I believe we'll gain one more fan each day, one more person who knows about ZILLION. That's what matters, and I want us to turn this release into positive momentum. We'll keep doing the small things, and we'll carefully seize every opportunity together.
 
-**CASHIN:** Even if we put all our confidence and effort into something, if people don't hear it, it doesn't mean anything. I'm sure that just getting people to listen will give this song real power, so we want to make sure more people hear it and learn about ZILLION. We're going to give
+**CASHIN:** Even if we put all our confidence and effort into something, if people don't hear it, it doesn't mean anything. I'm sure that just getting people to listen will give this song real power, so we want to make sure more people hear it and learn about ZILLION.
+
+*The translation stops here. The full interview continues at the source below.*
 
 ---
 

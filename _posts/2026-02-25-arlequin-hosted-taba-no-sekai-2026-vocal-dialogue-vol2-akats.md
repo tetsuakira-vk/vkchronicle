@@ -7,7 +7,6 @@ labels: ["Interviews", "Translated Interview"]
 source_url: "https://barks.jp/news/1046342"
 source_name: "barks.jp"
 ---
-
 *This interview was originally published in Japanese on [barks.jp](https://barks.jp/news/1046342). Translated by VK Chronicle.*
 
 ---
@@ -128,9 +127,7 @@ Saki: Well... things aren't actually okay (laughs). I've been passing out severa
 
 Saki: I'm okay. Before that I'd also blacked out on the balcony once, but I guess I have convenient timing—I felt cold and managed to move back to my room, then thought "man, it's cold!" and blacked out again in the hallway (laughs). In my own way, I'm managing to scrape by at the edge. After that, all I can do is pour everything I have into the stage, the lyrics, and the songs.
 
-**Q: From what you're describing, it sounds like you're living in that narrow space between stoicism and self-destruction.**
-
-Saki: What I'm aiming for is this: to live through performance arts, to see it through to the end, and then
+*The translation stops here. The full interview continues at the source below.*
 
 ---
 

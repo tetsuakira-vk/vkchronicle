@@ -7,7 +7,6 @@ labels: ["Interviews", "Translated Interview", "=LOVE"]
 source_url: "https://www.thefirsttimes.jp/interview/0000307984/"
 source_name: "thefirsttimes.jp"
 ---
-
 *This interview was originally published in Japanese on [thefirsttimes.jp](https://www.thefirsttimes.jp/interview/0000307984/). Translated by VK Chronicle.*
 
 ---
@@ -200,7 +199,7 @@ The idol group ＝LOVE, produced by Sashihara Rino, has released their new singl
 
 **Sasaki:** Yeah. We found a big hermit crab and got down to its eye level with it. It really felt like we were at the ocean.
 
-**Oba:** It was
+*The translation stops here. The full interview continues at the source below.*
 
 ---
 

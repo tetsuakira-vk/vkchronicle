@@ -13,7 +13,6 @@ related_posts:
   - title: "GLAY Announce 64th Single \"Dirty Hero\" With Anime Tie-In"
     url: "https://vkchronicle.com/2026/08/glay-announce-64th-single-dirty-hero-with-anime-tie-in/"
 ---
-
 A cryptic new act just landed on the Visual Kei radar, and the internet is already spiraling with theories. Meet タマタマ(仮)—a band so shrouded in mystery that even their artist photos consist entirely of... eggs.
 
 Yes, you read that correctly. Every single band member is represented by an egg. No faces. No names. No profiles. Just ovoid shapes and mounting questions about what on earth is happening here.
@@ -29,6 +28,3 @@ But here's where it gets even weirder: the band plans to drop a music video spot
 The burning questions linger: Is the egg motif symbolic? A statement? Pure absurdist humor? Or did someone genuinely just decide to commit to the bit? The official announcement refuses to elaborate, leaving Western fans and Japanese audiences alike in a state of delightful bewilderment.
 
 If you're the type who loves a good mystery—especially one wrapped in Visual Kei's signature theatrical packaging—this is absolutely worth your attention. Head over to **[タマタマ(仮) official X account](https://x.com/tamatamaoffcial)** to keep tabs on the countdown and prepare yourself for whatever September 7th has in store. Mark your calendars now.
-
-TITLE: Mystery Band タマタマ(仮) Emerges in Egg Disguise
-LABELS: News, Mystery Project, Visual Kei Debut, August 2026

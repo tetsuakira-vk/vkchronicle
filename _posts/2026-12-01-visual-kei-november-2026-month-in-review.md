@@ -5,7 +5,6 @@ date: 2026-12-01T09:00:00.000Z
 labels: ["Month in Review", "Visual Kei", "News"]
 image: "https://images.weserv.nl/?url=https%3A%2F%2Fnew-img.barks.jp%2Fwp-content%2Fuploads%2F2026%2F08%2F14113931%2FHumpBack%25E3%2582%25B5%25E3%2583%25A0%25E3%2583%258D%25E3%2582%25A4%25E3%2583%25AB.jpg&w=1200&output=jpg"
 ---
-
 <h2>VK Chronicle: November 2026 Month in Review</h2>
 
 <p><strong>November proved to be Visual Kei's month of milestones—anniversaries, comebacks, and bold new chapters defined a scene that refuses to stand still.</strong></p>
@@ -22,10 +21,6 @@ image: "https://images.weserv.nl/?url=https%3A%2F%2Fnew-img.barks.jp%2Fwp-conten
 <h3>Tours, Live Events & Comebacks</h3>
 
 <p><a href="https://vkchronicle.com/2026/11/glay-launch-exofire-arena-tour-announce-taiwan-return/">GLAY launched their "EXOFIRE" arena tour and announced a return to Taiwan,</a> signaling continued international appetite for the legends. <a href="https://vkchronicle.com/2026/11/kuroyume-evolve-into-new-phase-at-birthday-spectacular/">Kuroyume evolved into a new phase at their birthday spectacular,</a> while <a href="https://vkchronicle.com/2026/11/jet-returns-after-9-years-with-get-born-comeback-tour/">JET returned after nine years with their "Get Born" comeback tour.</a> <a href="https://vkchronicle.com/2026/11/nazare-interview-latin-america-tour-six-years-of-visual-kei/">NAZARE spoke with us about bringing Visual Kei to Latin America,</a> proving the genre's global reach. <a href="https://vkchronicle.com/2026/11/sell-out-shibuya-rex-announce-second-national-tour/">Rising stars 黒蜜 sold out Shibuya REX and announced a second national tour,</a> while <a href="https://vkchronicle.com/2026/11/asty-launch-career-with-sold-out-debut-announce-ambitious-to/">newcomers ASTY launched their career with a sold-out debut and ambitious tour plans.</a></p>
-
-<h3>Beyond Music: Crossovers & Cultural Impact</h3>
-
-<p><a href="https://vkchronicle.com/2026/11/luna-sea-tribute-band-luna-chee-goes-massive-in-mcdonald-s-c/">LUNA SEA tribute band LUNA CHEE went massive in a McDonald's campaign,</a> demonstrating VK's creeping mainstream footprint. <a href="https://vkchronicle.com/2026/11/vivarush-s-emperor-time-lands-tasuketsu-anime-opening/">VIVARUSH's "Emperor Time" landed as an anime opening,</a> and <a href="https://vkchronicle.com/2026/11/t-m-revolution-returns-with-tetsuo-komuro-for-gundam-seed-fi/">T.M.Revolution reunited with Tetsuo Komuro for the Gundam SEED film.</a> <a href="https://vkchronicle.com/2026/11/danger-crue-launches-tiktok-live-agency-for-emerging
 
 <p style="margin-top:2em;padding-top:1em;border-top:1px solid rgba(255,255,255,0.08);font-size:0.85rem;color:#999;">
   This roundup covers 49 posts published during November 2026.

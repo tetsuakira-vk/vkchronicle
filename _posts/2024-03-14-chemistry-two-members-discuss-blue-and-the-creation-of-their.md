@@ -7,7 +7,6 @@ labels: ["Interviews", "Translated Interview", "CHEMISTRY"]
 source_url: "https://www.thefirsttimes.jp/interview/0000397140/"
 source_name: "thefirsttimes.jp"
 ---
-
 *This interview was originally published in Japanese on [thefirsttimes.jp](https://www.thefirsttimes.jp/interview/0000397140/). Translated by VK Chronicle.*
 
 ---
@@ -178,7 +177,7 @@ CHEMISTRY has released the mini album **BLUE CHEMISTRY** and is currently on the
 
 **Kawahata:** Right, not exactly. But doing a jazzy arrangement concept like this and singing love songs over and over is one approach. And we don't hate love songs at all. So yeah, it's a possibility.
 
-**Q: Including the two songs you did in one take on THE FIRST TAKE, this mini album has six tracks total, and "You Go Your Way" is also a breakup song. The Skoop On Somebody-provided "My Gift to You," which channels that R&B predecessor spirit, has the lyric "Growing
+*The translation stops here. The full interview continues at the source below.*
 
 ---
 

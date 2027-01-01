@@ -7,7 +7,6 @@ labels: ["Interviews", "Translated Interview", "Metronome"]
 source_url: "https://barks.jp/news/1100681"
 source_name: "barks.jp"
 ---
-
 *This interview was originally published in Japanese on [barks.jp](https://barks.jp/news/1100681). Translated by VK Chronicle.*
 
 ---
@@ -150,7 +149,7 @@ Fukusuke: Thank you. When I was writing it, I wasn't really thinking of it as th
 
 Fukusuke: Even though I wrote it, I really like how it ends. I think only Metronome could end an album with the line "Don't have expectations of me."
 
-**Q: Ha—maybe you're right (laughs). Even with that
+*The translation stops here. The full interview continues at the source below.*
 
 ---
 

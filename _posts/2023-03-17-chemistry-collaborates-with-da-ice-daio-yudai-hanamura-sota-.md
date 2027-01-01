@@ -7,7 +7,6 @@ labels: ["Interviews", "Translated Interview", "CHEMISTRY"]
 source_url: "https://www.thefirsttimes.jp/interview/0000258294/"
 source_name: "thefirsttimes.jp"
 ---
-
 *This interview was originally published in Japanese on [thefirsttimes.jp](https://www.thefirsttimes.jp/interview/0000258294/). Translated by VK Chronicle.*
 
 ---
@@ -156,7 +155,9 @@ That's impressive. Did you talk to Matsuo about anything?
 
 **Q: You're releasing your 39th single, and the day before comes with the milestone of your 22nd anniversary, as you enter your 23rd year.**
 
-**Kawahatake:** I don't know what's ahead, but I want to keep doing live shows consistently. I want to expand possibilities based on this kind of opportunity. I think doing things one step at a time like this helps us see what comes next. For example, it doesn't have to be just music
+**Kawahatake:** I don't know what's ahead, but I want to keep doing live shows consistently. I want to expand possibilities based on this kind of opportunity. I think doing things one step at a time like this helps us see what comes next.
+
+*The translation stops here. The full interview continues at the source below.*
 
 ---
 

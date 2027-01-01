@@ -7,7 +7,6 @@ labels: ["Interviews", "Translated Interview", "Sadie"]
 source_url: "https://barks.jp/news/1111915"
 source_name: "barks.jp"
 ---
-
 *This interview was originally published in Japanese on [barks.jp](https://barks.jp/news/1111915). Translated by VK Chronicle.*
 
 ---
@@ -132,29 +131,7 @@ We'll be bringing you member interviews about this album over three installments
 
 剣: Honestly, yeah! At this point, if 美月 said, "I can't do this anymore," the band would literally stop functioning. I'm getting that much help from him.
 
----
-
-**'PANDRA' Release Date: December 23, 2024**
-
-**【Limited Edition】**
-
-Catalog #: TMZR-1048 / ¥6,000 (tax included)
-CD (10 tracks) + MCARD (individual and group artwork, 6 types total, 1 random card included)
-Three-way back sleeve case, 36-page booklet
-
-**CD Tracklist:**
-1. Valhalla
-2. 悪の花
-3. CRUEL
-4. DEVIL OR ANGEL
-5. Withered rain
-6. BLACK HOLE
-7. UNFAIR
-8. die in obscurity
-9. STAY REAL
-10. 白銀-shirogane-
-
-**MCARD Contents:** "白銀-shirogane-" Music Video, "白銀-shirogane-
+*The translation stops here. The full interview continues at the source below.*
 
 ---
 

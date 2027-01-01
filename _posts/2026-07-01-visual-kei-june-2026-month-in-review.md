@@ -5,7 +5,6 @@ date: 2026-07-01T08:00:14.528Z
 labels: ["Month in Review", "Visual Kei", "News"]
 image: "https://images.weserv.nl/?url=https%3A%2F%2Fnew-img.barks.jp%2Fwp-content%2Fuploads%2F2026%2F06%2F29163212%2F255701_%25E3%2582%25B5%25E3%2583%25A0%25E3%2583%258D_HAPPY-GROOVY.jpg&w=1200&output=jpg"
 ---
-
 <h2>VK Chronicle Month in Review: June 2026</h2>
 
 <p><strong>June proved to be Visual Kei's most electrifying month in years—a perfect storm of legacy revivals, international expansion, festival dominance, and bittersweet farewells that left the scene buzzing with possibility and nostalgia in equal measure.</strong></p>
@@ -22,10 +21,6 @@ image: "https://images.weserv.nl/?url=https%3A%2F%2Fnew-img.barks.jp%2Fwp-conten
 <h3>Archival Releases & Streaming Expansion</h3>
 
 <p>June celebrated Visual Kei's digital future and preserves its past. <a href="https://vkchronicle.com/2026/06/x-japan-revives-classic-mvs-rare-clamp-anime-collaboration-r/">X JAPAN revived classic MVs and a rare CLAMP anime collaboration</a>, while <a href="https://vkchronicle.com/2026/06/oz-classic-best-album-finally-hits-streaming-july-2026/">-OZ-'s classic best album finally hit streaming</a> and <a href="https://vkchronicle.com/2026/06/works-unleash-full-catalog-on-streaming-platforms/">変革works unleashed their full catalog on streaming platforms</a>. <a href="https://vkchronicle.com/2026/06/visual-kei-dj-event-launches-on-twitch-with-dir-en-grey-bugl/">A Visual Kei DJ event launched on Twitch with DIR EN GREY and BugLug</a>, signaling the scene's embrace of new platforms.</p>
-
-<h3>Goodbyes & Transitions</h3>
-
-<p><a href="https://vkchronicle.com/2026/06/exwhyz-share-00-00-before-final-show/">ExWHYZ shared "00:00" before their final show</a>, marking an emotional farewell. <a href="https://vkchronicle.com/2026/06/babykingdom-pause-activities-drummer-toramaru-exits/">BabyKingdom paused activities with drummer Toramaru exiting</a>, while <a href="https://vkchronicle.com/2026/06/kizu-announces-hiatus-in-2027-after-final-album-tour/">Kizu announced a hiatus in 2027 after their final album and tour</a>. Yet transitions also brought renewal: <a href="https://vkchronicle.com/2026/06/d-sire-confirm-ongoing-activities-after-30-year-reunion/">D≒
 
 <p style="margin-top:2em;padding-top:1em;border-top:1px solid rgba(255,255,255,0.08);font-size:0.85rem;color:#999;">
   This roundup covers 55 posts published during June 2026.

@@ -7,7 +7,6 @@ labels: ["Interviews", "Translated Interview", "FLOW"]
 source_url: "https://www.thefirsttimes.jp/interview/0000263247/"
 source_name: "thefirsttimes.jp"
 ---
-
 *This interview was originally published in Japanese on [thefirsttimes.jp](https://www.thefirsttimes.jp/interview/0000263247/). Translated by VK Chronicle.*
 
 ---
@@ -218,7 +217,9 @@ FLOW's journey began with the massive indie hit "贈る言葉" in 2003 and their
 
 **Q: That's the conclusion for these 20 years. So, the album release tour is already underway. The final show is May 11th at Ebisu LIQUIDROOM in Tokyo. And in July, there's a huge live event worthy of the 20th anniversary.**
 
-**KEIGO:** It's the biggest place we've ever done, and it's going to be a festival. Our encounter with anime is something we can't cut away from FLOW—it's been huge. We're grateful to every single work, and everyone can enjoy it. Whether people discovered FLOW through anime or through our live shows, these anime songs are also live songs. For the 20th anniversary
+**KEIGO:** It's the biggest place we've ever done, and it's going to be a festival. Our encounter with anime is something we can't cut away from FLOW—it's been huge. We're grateful to every single work, and everyone can enjoy it. Whether people discovered FLOW through anime or through our live shows, these anime songs are also live songs.
+
+*The translation stops here. The full interview continues at the source below.*
 
 ---
 

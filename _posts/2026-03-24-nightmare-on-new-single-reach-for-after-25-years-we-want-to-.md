@@ -7,7 +7,6 @@ labels: ["Interviews", "Translated Interview", "NIGHTMARE"]
 source_url: "https://barks.jp/news/1057904"
 source_name: "barks.jp"
 ---
-
 *This interview was originally published in Japanese on [barks.jp](https://barks.jp/news/1057904). Translated by VK Chronicle.*
 
 ---
@@ -206,13 +205,7 @@ On March 25th, they're releasing their 33rd single "Reach for" for the first tim
 
 **YOMI:** I was conscious of singing like "the WORLD." During pre-production, I realized that "the WORLD"-ness was the theme, so I deliberately tried to sing in a way that evoked the old "the WORLD." And I really worked hard at bringing attack, punch, and power to the chorus. There's a part where the chorus repeats twice at the end, and if we're in a stuffy live house with low oxygen... I might pass out. Literally collapse.
 
-**Q: You know that the upcoming tour is basically all live houses, right?**
-
-**YOMI:** Yeah. I'll do my best.
-
-**Q: The third track "煽動者" (Instigator) is also composed by Sakito.**
-
-**Sakito:** I wrote this after watching a documentary where Yukio Mishima has a debate with members of the Zengakuren
+*The translation stops here. The full interview continues at the source below.*
 
 ---
 

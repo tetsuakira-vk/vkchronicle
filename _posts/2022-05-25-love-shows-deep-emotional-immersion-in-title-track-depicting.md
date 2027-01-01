@@ -7,7 +7,6 @@ labels: ["Interviews", "Translated Interview", "=LOVE"]
 source_url: "https://www.thefirsttimes.jp/interview/0000124766/"
 source_name: "thefirsttimes.jp"
 ---
-
 *This interview was originally published in Japanese on [thefirsttimes.jp](https://www.thefirsttimes.jp/interview/0000124766/). Translated by VK Chronicle.*
 
 ---
@@ -168,7 +167,7 @@ PHOTO BY Ohashi Yuki
 
 **Takamatsu:** You were energetic from start to finish, and we were constantly laughing our heads off together.
 
-**Takamatsu:** In the MV, Anna goes to all these different places, and we all find Anna and
+*The translation stops here. The full interview continues at the source below.*
 
 ---
 

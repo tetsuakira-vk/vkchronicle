@@ -7,7 +7,6 @@ labels: ["Interviews", "Translated Interview", "Sendai Kargo"]
 source_url: "https://barks.jp/news/1081405"
 source_name: "barks.jp"
 ---
-
 *This interview was originally published in Japanese on [barks.jp](https://barks.jp/news/1081405). Translated by VK Chronicle.*
 
 ---
@@ -232,7 +231,9 @@ Despite being a delivery company, Sendai Kamotsu has entertained audiences with 
 
 **Q: Sati, given that the song's arrangement was pretty locked in, what kind of story did you want to tell with the lyrics for "Jontana"?
 
-**Sati:** The title "Jontana" came first. It's not just because I was mixing Santana and G
+**Sati:** The title "Jontana" came first.
+
+*The translation stops here. The full interview continues at the source below.*
 
 ---
 

@@ -7,7 +7,6 @@ labels: ["Interviews", "Translated Interview", "Sadie"]
 source_url: "https://barks.jp/news/1112468"
 source_name: "barks.jp"
 ---
-
 *This interview was originally published in Japanese on [barks.jp](https://barks.jp/news/1112468). Translated by VK Chronicle.*
 
 ---
@@ -110,7 +109,9 @@ Mao: Totally separate. It's framed as: album tour happens, *then* we enter our 2
 
 **Q: I see. So many people must be eagerly waiting for Sadie's new album. What would you like to say to them?**
 
-Mao: Lots of people are expecting something from a 12-year gap, and a lot of them are musicians, actually. When we dropped "Kaminoke no Hana," we got flooded with messages from peers—it was intense. Musicians know how hard album production is, so they have this weird anticipation and curiosity: after 12 years, what're you gonna make? But honestly, during production we didn't really think about that. We just made it pretty freely and naturally, so in that sense Sadie doesn't get swept away. We're stubborn about our own will, and I think even after 12 years we've shown that same unaffected nature on this album. People have this public image of
+Mao: Lots of people are expecting something from a 12-year gap, and a lot of them are musicians, actually. When we dropped "Kaminoke no Hana," we got flooded with messages from peers—it was intense. Musicians know how hard album production is, so they have this weird anticipation and curiosity: after 12 years, what're you gonna make? But honestly, during production we didn't really think about that. We just made it pretty freely and naturally, so in that sense Sadie doesn't get swept away. We're stubborn about our own will, and I think even after 12 years we've shown that same unaffected nature on this album.
+
+*The translation stops here. The full interview continues at the source below.*
 
 ---
 

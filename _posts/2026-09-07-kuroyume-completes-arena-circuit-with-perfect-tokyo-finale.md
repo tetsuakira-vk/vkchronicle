@@ -13,7 +13,6 @@ related_posts:
   - title: "Hump Back Share \"Soft Cave\" Mini Album Details, Tour Announcement"
     url: "https://vkchronicle.com/2026/09/hump-back-share-soft-cave-mini-album-details-tour-announceme/"
 ---
-
 Kuroyume brought their "The Perfect Days to Die" arena circuit to a triumphant close on September 6 at Tokyo Garden Theater, delivering what fans are calling a flawless night of gothic rock mastery. The legendary duo of vocalist Kiyoharu and bassist Hitoji capped off a remarkable run that included three consecutive nights at Toyota Arena Tokyo in July—their largest arena shows in years.
 
 The 7,000-capacity venue sold out in record time. According to Kiyoharu, tickets moved twice as fast as they did for the band's February 2025 reunion show at the same venue, a testament to the explosive momentum Kuroyume has built since their decade-long hiatus ended earlier this year. Despite rain dampening Tokyo that day, the atmosphere inside was electric from the moment opener "FAKE STAR" hit.
@@ -25,5 +24,3 @@ Backed by a stellar lineup including drummer SATOKO (THE&, FUZZYCONTROL), guitar
 The setlist balanced haunting classics like "MIND BREAKER" and "Walkin' on the Edge" with a relentless closing stretch of five songs that felt like a single tidal wave of sound. Two hours and twenty minutes dissolved in what felt like minutes.
 
 But what lingered longest were Kiyoharu's between-songs remarks. The frontman spoke candidly about aging ("we feel our bodies deteriorating daily"), happiness in their 50s, and the desire to share moments of genuine joy with their audience. He hinted that the forthcoming ZEPP TOUR 2027 (launching February 2027) will mark a new chapter, moving beyond their recent setlist rotation to explore deeper cuts.
-
-![Kuroyume on stage at Tokyo Garden Theater](https://images.weserv.nl/?url=https%3A%2F%2Fnew-img.barks.jp%2Fwp-content%2Fuploads%2F2026%2F09%2F07132446%2F260906_%25E7%25

@@ -5,7 +5,6 @@ date: 2026-06-01T08:00:15.478Z
 labels: ["Month in Review", "Visual Kei", "News"]
 image: "https://images.weserv.nl/?url=https%3A%2F%2Fvkchronicle.com%2Fassets%2Fimages%2Fplaceholder.jpg&w=1200&output=jpg"
 ---
-
 <h2>VK Chronicle's May 2026 Month in Review</h2>
 
 <p>May proved to be Visual Kei's most explosive month in years—a whirlwind of legendary comebacks, surprise debuts, and the kind of scene-wide momentum that reminds us why we fell in love with this genre in the first place.</p>
@@ -26,11 +25,6 @@ image: "https://images.weserv.nl/?url=https%3A%2F%2Fvkchronicle.com%2Fassets%2Fi
 <h3>Anime, Media & Cultural Moments</h3>
 
 <p><a href="https://vkchronicle.com/2026/05/yamikumo-hatred-lands-tv-tokyo-ed-theme/">闇雲's "Hatred" landed a TV Tokyo ED theme</a>, while <a href="https://vkchronicle.com/2026/05/nelke-s-greedy-becomes-japanese-engineering-institute-cm-son/">NELKE's "Greedy!!" became a Japanese Engineering Institute CM song</a>. <a href="https://vkchronicle.com/2026/05/glay-s-hisashi-talks-ragnarok-anime-season-3-collab/">GLAY's HISASHI discussed the Ragnarok Anime Season 3 collaboration</a>, highlighting Visual Kei's expanding cultural footprint.</p>
-
-<h3>Also This Month</h3>
-
-<ul>
-<li><a href="https://vkchronicle.com/2026/05/aura-announce-guitarist-yuichiro-szk-joins-lineup/">AURA announced guitarist Yuich
 
 <p style="margin-top:2em;padding-top:1em;border-top:1px solid rgba(255,255,255,0.08);font-size:0.85rem;color:#999;">
   This roundup covers 60 posts published during May 2026.
